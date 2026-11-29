@@ -111,3 +111,58 @@ The legacy NYPL Repo API documentation states that the service was to be discont
 - NYPL legacy Repo API documentation: https://api.repo.nypl.org/
 - NYPL current Collections API documentation: https://api-collections.nypl.org/docs
 - Third-party GetArchive rendition (discovery aid only): https://nypl.getarchive.net/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia
+
+
+## 2026-11-29 Addendum — NYPL item identity and physical description
+
+### Chinese
+
+本轮再次检索 NYPL 官方 Digital Collections 条目，取得了比 Image ID 更稳定的项目身份信息：
+
+- NYPL item UUID: `908e8c40-004e-0130-f94b-58d385a7bc34`
+- NYPL catalog B-number: `b18005000`
+- Shelf locator: `*OVQ 09-87`
+- Division: Rare Book Division
+- Image ID: `1707705`
+- Physical description: `2, 2, 7, 24 p.`
+- Binding/format note: traditional Chinese double-leaf format.
+- Page layout note: month is engraved at the top; “辛酉拾壹年” at the centre; page number at the bottom; eight lines per half-page; frame approximately 19 × 10.5 cm.
+
+这项物理描述提供了后续图像排序和叶面身份判断的可检验特征。它并不意味着已经取得或检查了原始影像，也不能仅凭第三方缩略图确定某一图像的原书叶码。
+
+新 Collections API 文档确实列出 GET `/search`、GET `/items/{uuid}`、GET `/captures`、GET `/captures/{uuid}/metadata` 等接口。本轮尝试读取新 API 的项目及 capture 路径时，网页读取工具返回 URL inaccessible / Internal Error。这个结果只说明本轮读取工具没有成功访问 API 响应，不证明 API 服务端拒绝访问或项目不存在。
+
+旧 Repo API 的官方文档仍要求注册/认证，并显示其服务停用通知；不要把旧 API 的认证要求直接套用到新 Collections API，也不要把新 API 文档的存在误写成已成功检索目标项目。
+
+### English
+
+The NYPL official Digital Collections record provides a stable item UUID and additional physical-description metadata:
+
+- Item UUID: `908e8c40-004e-0130-f94b-58d385a7bc34`
+- Catalog B-number: `b18005000`
+- Shelf locator: `*OVQ 09-87`
+- Division: Rare Book Division
+- Image ID: `1707705`
+- Physical extent: `2, 2, 7, 24 p.`
+- Format: traditional Chinese double-leaf binding.
+- Layout: month at the top, “辛酉拾壹年” centred, page number at the bottom, eight lines per half-page, and an approximately 19 × 10.5 cm frame.
+
+These details provide testable visual features for future page sequencing and leaf identification. They do not establish that the project has acquired or inspected the original images, nor do they identify the leaf represented by any third-party thumbnail.
+
+The current Collections API documentation lists search, item-detail, capture-list, and capture-metadata endpoints. Attempts in this session to read the item and capture API URLs failed at the web-reading layer with inaccessible/internal-error responses. This is a limitation of this retrieval attempt, not evidence that the API itself denied access or that the item is absent.
+
+The legacy Repo API documentation requires registration/authentication and displays a service-discontinuation notice. Its authentication requirements must not be assumed to apply to the newer Collections API. Conversely, the existence of the new API documentation must not be represented as a successful retrieval of this item.
+
+### Source and status
+
+- Official NYPL item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- Current Collections API docs: https://api-collections.nypl.org/docs
+- Legacy Repo API documentation: https://api.repo.nypl.org/
+
+Updated evidence status:
+- Catalogue item identity and physical description: verified from NYPL record.
+- Current API endpoint documentation: verified.
+- Target resolved through current API: not yet.
+- Official image bytes acquired by this project: no.
+- Capture sequence and leaf mapping: pending.
+- Calendar text transcription: pending.
