@@ -528,3 +528,28 @@ Revised status:
 
 Source: https://publish.sunyata.hk/product/972.html
 
+
+
+---
+
+## 2026-11-29 source-page clarification: Zhongguo Guji Shanben Shumu, Wanli calendar entry
+
+### 中文
+
+本轮重新打开并检索了《中国古籍善本书目·子部》数字化 PDF，定位到“明代万历大统历书目”表格的文字化页面内容。该表列出《大明萬曆十八年歲次庚寅大統曆一卷》，版本著录为明萬曆刻本，表格底部对应标记为“二六五”；相邻条目包括万历十六年戊子、万历十九年辛卯等。
+
+“二六五”可记录为该数字化书目表格中与该条目对应的底部标记。当前可搜索文字层并未证明它是馆藏索书号，也未能仅凭 OCR/网页抽取判断它究竟是条目序号还是原书页码；因此不得把它解释成南京图书馆索书号或具体馆藏编号。它与国家图书馆 FB.108.15(7) 是不同体系的标识，不可互换。
+
+这条书目记录支持“该书名及明万历刻本版本曾被《中国古籍善本书目》著录”，但仍不能独立确认南京图书馆当前实物状态、实体副本身份或原书图像。页面/图版级核验仍需继续。
+
+数字化 PDF：https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+### English
+
+This pass reopened and searched the digitized PDF of Zhongguo Guji Shanben Shumu, Zibu and located the text-extracted “Ming Wanli Datong Calendar bibliography” table. It lists Da Ming Wanli shiba nian suici gengyin Datong li yi juan, with the edition statement “Ming Wanli imprint” and a bottom marker 二六五 associated with the entry. Adjacent entries include Wanli 16 (wùzǐ) and Wanli 19 (xīnmǎo).
+
+The marker 二六五 can be recorded as the marker printed beneath/associated with this entry in the digitized catalogue table. The searchable text layer does not establish that it is a shelfmark, and OCR/text extraction alone does not establish whether it is an entry number or printed page number. It must not be represented as a Nanjing Library call number or item identifier. It is not interchangeable with the National Library of China's FB.108.15(7).
+
+This bibliographic entry supports the existence of a catalogue description for the title and a Ming Wanli imprint. It does not independently confirm the current physical holding, identity of a particular Nanjing Library copy, or access to its original images. Page-image-level verification remains pending.
+
+Source PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
