@@ -166,3 +166,89 @@ Updated evidence status:
 - Official image bytes acquired by this project: no.
 - Capture sequence and leaf mapping: pending.
 - Calendar text transcription: pending.
+
+
+## 2026-11-29 Addendum — 1590 Calendar Catalogue Cross-Records and API Boundary
+
+### Chinese
+
+#### A. 1590 年历书：新增的目录交叉线索
+
+本轮检索到两个古籍目录聚合页，均以《大明萬曆十八年歲次庚寅大統曆》或近似题名著录：
+
+1. 记录 `gj-998872wi`：题名《大明萬曆十八年歲次庚寅大統曆》，版本字段标为“明萬曆十九年（1591）刻本”，下落字段标为“國家圖書館”。
+2. 记录 `gj-1919658yz`：题名《大明萬曆十八年歲次庚寅大統曆一卷》，版本字段标为“明萬曆刻本”，馆藏字段标为“南京圖書館”。
+3. 另一记录 `186654r`：同题名一卷，版本字段标为“明萬曆間刻本”，未在检索摘要中给出可核验的具体馆藏号。
+
+这些是第三方目录聚合页的检索摘要，不是国家图书馆或南京图书馆原始目录记录，也没有提供可供本项目核验的原书影像。不能把它们直接等同于国家图书馆目录中的 `FB.108.15(7)`。
+
+**需要拆开的两个时间字段：**
+- 历书所标示的历年：万历十八年、庚寅、1590；
+- 目录所述的刊刻年代：其中一个聚合记录声称为万历十九年、1591。
+
+二者可能分别描述历书适用年份与实际刊刻年份；也可能反映不同版本或目录转录差异。当前没有原书牌记、刊记或版权页图像来裁定。南京图书馆记录也暂时只能视为另一条候选馆藏线索。
+
+**研究处理决定：**
+- 新增“1591 imprint candidate”记录，不改写1590历书的既有目录身份。
+- 将南京图书馆条目标记为“same-title candidate / copy identity unresolved”。
+- 不将两条第三方聚合记录用作日干支校验数据。
+- 下一步必须取得各馆原始目录详情或实体影像，核对馆藏号、卷册、刊记、叶面版式及序跋。
+
+#### B. NYPL Collections API：当前可确认的边界
+
+再次核对 NYPL 新版 Collections API 文档，可确认其 Swagger/OpenAPI 页面列有：
+- `GET /`
+- `GET /status`
+- `GET /search`
+- `GET /items/{uuid}`
+- `GET /captures`
+- `GET /captures/{uuid}/metadata`
+
+但当前网页检索/读取接口只暴露了端点目录，未能读取 OpenAPI JSON 中各端点的参数定义与响应 schema；对 `/status` 的网页读取也返回不可访问。因此，本轮没有执行带有猜测参数的 API 请求，也没有把读取层错误解释成 API 服务端错误。
+
+还需注意一个迁移文档差异：旧 Repo API 页面仍保留“2026-08-01 停用”通知及旧 API 的注册/认证说明；新 Collections API 使用不同域名和不同的端点文档。现有公开材料不足以证明两套 API 的认证策略、数据覆盖范围或迁移关系完全相同。旧 API 的 token 要求不能直接套用于新 API；新 API 文档存在也不等于已取得目标 item/capture 数据。
+
+**当前结论：**
+- NYPL item UUID `908e8c40-004e-0130-f94b-58d385a7bc34` 与 Image ID `1707705`：仍由官方馆藏记录支持。
+- 新 Collections API 的端点目录：文档层面已确认。
+- 新 API 的目标 item/capture 查询参数及响应 schema：本轮未能读取。
+- 目标 item 经新 API 成功解析：未确认。
+- 官方影像字节、capture UUID、capture 顺序：均未取得/确认。
+
+### English
+
+#### A. Cross-catalogue leads for the 1590 calendar
+
+This search found three third-party catalogue-aggregator entries with the same or a closely matching title:
+
+1. Record `gj-998872wi` describes *Da Ming Wanli 18, Gengyin Datong Calendar* and labels the edition “printed in Wanli 19 (1591),” with the holding institution field set to the National Library of China.
+2. Record `gj-1919658yz` describes a one-volume item with the same title and lists Nanjing Library as the holding institution; its edition field only says “Ming Wanli imprint.”
+3. Record `186654r` gives a similar one-volume title and “Ming Wanli-period imprint,” without a verifiable shelfmark in the indexed snippet.
+
+These are discovery leads from a third-party catalogue aggregator, not original catalogue records from either holding institution and not image evidence. They cannot yet be identified with National Library shelfmark `FB.108.15(7)`.
+
+The calendar year named in the title (1590, Wanli 18, Gengyin) must be kept separate from a catalogue's claimed imprint date (Wanli 19 / 1591). The difference may describe the calendar's applicable year versus its actual printing date, or it may reflect distinct editions or catalogue transcription differences. No imprint, colophon, or original leaf image has been inspected to decide between these possibilities.
+
+The project therefore records a “1591 imprint candidate” and a separate “Nanjing same-title candidate,” both with unresolved copy identity. Neither is accepted as day-stem-branch validation evidence.
+
+#### B. NYPL Collections API: confirmed boundary
+
+The current NYPL Collections API Swagger page lists root/status, search, item-detail, capture-list, and capture-metadata endpoints. However, the current retrieval session could not read the OpenAPI JSON parameter definitions or response schemas, and the web reader could not access the status endpoint. No request with guessed query parameters was issued.
+
+The legacy Repo API page still displays its 2026-08-01 discontinuation notice and legacy registration/authentication instructions. The newer Collections API uses a different hostname and endpoint documentation. Available public evidence does not establish that the two APIs share identical authentication, coverage, or migration behavior. Legacy token requirements must not be assumed to apply to the newer API, and documentation of the newer API is not evidence that the target item or its captures have been retrieved.
+
+Current status:
+- NYPL item UUID and Image ID: supported by the official catalogue record.
+- New Collections API endpoint inventory: confirmed at documentation level.
+- Parameter definitions and response schemas for the target retrieval path: not obtained.
+- Target item resolved through the new API: unconfirmed.
+- Official image bytes, capture UUIDs, and capture sequence: not acquired/confirmed.
+
+### Sources added
+
+- Third-party catalogue lead, National Library holding field and claimed 1591 imprint: https://www.guoxuedashi.com/shumu/gj-998872wi.html
+- Third-party catalogue lead, Nanjing Library holding field: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+- Third-party catalogue lead, Ming Wanli-period imprint: https://www.guoxuedashi.com/shumu/186654r.html
+- Current NYPL Collections API docs: https://api-collections.nypl.org/docs
+- NYPL legacy Repo API docs and deprecation/authentication notice: https://api.repo.nypl.org/
+- NYPL metadata documentation for item and capture URL structure: https://nypl-research.github.io/metadata-documentation/dc/url-structure/
