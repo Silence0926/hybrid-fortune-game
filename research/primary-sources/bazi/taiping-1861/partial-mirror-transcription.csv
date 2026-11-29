@@ -1,0 +1,5 @@
+fragment_id,visible_start_day,visible_start_ganzhi,visible_start_lodge,visible_end_day,visible_end_ganzhi,visible_end_lodge,provider,evidence_status,month_mapping,nypl_capture_uuid,notes
+getarchive-cbef83,6,丁未,井,13,甲寅,角,GetArchive/PICRYL,provisional_derivative_thumbnail,unknown,unknown,Partial visible fragment; no high-resolution NYPL master comparison
+getarchive-3695e8,4,戊子,奎,10,甲午,参,GetArchive/PICRYL,provisional_derivative_thumbnail,unknown,unknown,Partial visible fragment; no high-resolution NYPL master comparison
+getarchive-80190e,4,丙辰,箕,11,癸亥,壁,GetArchive/PICRYL,provisional_derivative_thumbnail,unknown,unknown,Partial visible fragment; no high-resolution NYPL master comparison
+getarchive-bfee76,8,己巳,危,15,丙子,畢,GetArchive/PICRYL,provisional_derivative_thumbnail,unknown,unknown,Partial visible fragment; no high-resolution NYPL master comparison

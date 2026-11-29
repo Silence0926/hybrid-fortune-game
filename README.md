@@ -65,3 +65,8 @@ The repository foundation, initial UI, API shell, shared input contracts, engine
 - [Zi Wei Dou Shu Rule Comparison V0.2](docs/ZIWEI_RULE_COMPARISON_V0.2.md)
 - [Zi Wei Jielan Facsimile Access Note V0.1](docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md)
 - [Architecture Decision Records](docs/decisions/README.md)
+
+
+## Research knowledge base
+
+The repository maintains a cumulative, evidence-labelled research corpus in [research/](research/README.md). Start with the [Research Index](research/INDEX.md) and [Research Method & Data Policy](research/RESEARCH_METHOD_AND_DATA_POLICY.md). The corpus includes source dossiers and explicitly labelled provisional datasets; it distinguishes primary-source inspection from catalogue records, editorial texts, derivative mirrors, and modern reconstructions.
