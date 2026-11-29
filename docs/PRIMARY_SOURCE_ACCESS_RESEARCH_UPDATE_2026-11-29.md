@@ -492,3 +492,39 @@ Third-party lead: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
 | 1861 GetArchive images | Third-party thumbnails/records | Multiple derivative dimensions identified; capture identity and file provenance still unresolved |
 | 1590 Ming calendar | Nanjing Library third-party lead | Rechecked; still no direct Nanjing Library catalogue/image verification |
 
+
+
+---
+
+## 2026-11-29 correction: publisher stock status and bibliographic claim qualification
+
+### 中文
+
+重新直接打开心一堂《紫微斗數捷覽》商品页后，页面正文显示“无货”。此前搜索索引摘要曾显示“有货”，与直接打开的当前页面状态冲突。**本研究记录以本次直接打开的商品页正文为准：当前页面显示无货。** 搜索索引中的“有货”只作为缓存/索引状态差异保留，不得据此声称目前可下单。
+
+商品页仍可确认该出版物的结构：上册为原彩色古籍影印，下册为现代重排点校本；ISBN 9789888317127，2016年出版，两册共436页。出版社称《紫微斗數捷覽》是现存唯一的明刊本紫微斗数古籍、海内孤本。此处必须标为“publisher's bibliographic claim”，目前没有完成跨馆藏联合目录、存世副本调查或版本学研究来独立证明“唯一”这一判断。
+
+研究状态修订：
+- 出版社正式书目页：已核验。
+- 出版社页面当前库存：直接打开显示无货。
+- 搜索索引库存摘要：曾显示有货，与页面正文冲突；不作为当前库存依据。
+- 影印本实体获取：尚未完成。
+- 原刊逐页校勘：pending。
+- “现存唯一明刊本”判断：出版社主张，独立验证 pending。
+
+### English
+
+A direct re-open of the publisher's *Jielan* product page shows “out of stock”. An earlier search-index snippet showed “in stock”, creating a conflict between the indexed summary and the directly opened page. **This research record follows the directly opened page: the current page displays out of stock.** The indexed “in stock” text is retained only as evidence of a cache/index discrepancy and must not be used to claim that the book can currently be ordered.
+
+The product page confirms the publication structure: Volume 1 is an original-colour facsimile; Volume 2 is a modern reset and collated edition; ISBN 9789888317127; published in 2016; 436 pages in two volumes. The publisher describes *Jielan* as the only surviving Ming-imprint Ziwei text and a unique copy in China. This must be labelled as a publisher's bibliographic claim. No independent union-catalogue census, surviving-copy survey, or bibliographical study has yet established the exclusivity claim.
+
+Revised status:
+- Publisher's bibliographic page: verified.
+- Current stock on directly opened page: out of stock.
+- Search-index stock snippet: previously showed in stock; conflicts with page body and is not authoritative for current availability.
+- Physical facsimile acquisition: not completed.
+- Page-by-page collation against facsimile: pending.
+- “Only surviving Ming-imprint copy” claim: attributed to publisher; independent verification pending.
+
+Source: https://publish.sunyata.hk/product/972.html
+
