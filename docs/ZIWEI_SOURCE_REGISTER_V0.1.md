@@ -195,3 +195,8 @@ The collation validator also enforces minimum source inspection depth: a facsimi
 The National Archives of Japan documents that catalogue metadata is available in JSON by appending `.json` to a catalogue URI, and that the IIIF Manifest URI is exposed in the RDF metadata as `rdfs:seeAlso`. The archive also documents that a Manifest URI can be loaded into a compatible IIIF viewer. This gives the next extraction attempt a documented route: retrieve the JSON metadata for the relevant file record, inspect the `seeAlso` Manifest link, then retrieve and parse that exact Manifest. The exact manifest payload is still not recorded in this repository, and the existing manifest identifiers must remain marked `url_accessible` rather than `content_inspected` until that payload is actually inspected.
 
 Official archive documentation: https://www.digital.archives.go.jp/howto/helpKbun_06
+
+
+## 15. 2026-11-29 — 《捷览》原（彩）色影印本出版渠道
+
+A publisher/bookseller listing was verified for the 2016 two-volume Xinyitang publication, ISBN 9789888317127, comprising an original-colour facsimile and a separate collated text. This supersedes earlier wording that no complete facsimile publication route had been identified. It does **not** establish that the project has acquired or inspected the book, nor that a free complete digital scan is available. Register the facsimile and edited text as separate evidence objects; page-level collation remains pending. Details and limits: `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md`.
