@@ -252,3 +252,44 @@ Current status:
 - Current NYPL Collections API docs: https://api-collections.nypl.org/docs
 - NYPL legacy Repo API docs and deprecation/authentication notice: https://api.repo.nypl.org/
 - NYPL metadata documentation for item and capture URL structure: https://nypl-research.github.io/metadata-documentation/dc/url-structure/
+
+
+## 2026-11-29 Addendum — Expanded NYPL Physical Description and Rights Qualification
+
+### Chinese
+
+本轮重新读取 NYPL 官方 Digital Collections 项目页的完整索引记录，补充以下可用于原始影像验真的版式信息：
+
+- 物理尺寸：23 cm。
+- 传统线装双叶形式（Double leaves, in traditional Chinese style）。
+- 版框约 19 × 10.5 cm。
+- 八行；单黑鱼尾；四周单边；白口。
+- 上镌月份；中镌“辛酉拾壹年”；下镌页码。
+- 另含“天王詔旨”，记录说明该部分为朱墨印，八行二十字。
+- NYPL item timeline 标示数字化年份为 2015。
+- 地点字段为 “Nanjing?”，保留问号；不可将其转写为无保留的确定出版地或刊刻地。
+
+这些信息是 NYPL 馆藏记录对该件文献的描述，不是对第三方图像逐项观察所得。后续只有在取得影像后，才能逐项标记“视觉符合 / 不符合 / 无法判断”。
+
+**权利说明的精确处理：** NYPL 页面同时显示 “Free to use without restriction” 的下载界面提示，并在详细 Rights Statement 中说明 NYPL 认为该项目依美国法律属于公有领域，但未判定其在其他国家/地区的版权状态，且其他司法辖区可能并非公有领域。项目文档应保留这两个层次，不应将平台提示扩写为全球范围内的法律结论。
+
+### English
+
+The full indexed NYPL item record adds testable physical features:
+
+- Physical height: 23 cm.
+- Traditional Chinese double-leaf format.
+- Frame approximately 19 × 10.5 cm.
+- Eight lines, single black fish-tail, single border on all four sides, and white mouth.
+- Month engraved at the top, “辛酉拾壹年” at the centre, and page number at the bottom.
+- An additional “天王詔旨” section is described as red-and-black printing, eight lines of twenty characters.
+- The NYPL item timeline records digitization in 2015.
+- The place field reads “Nanjing?”; the question mark must be retained and must not be converted into a definitive place of publication or printing.
+
+These are catalogue descriptions, not visual observations made from the third-party images. Each feature can only be marked visually confirmed after the project obtains and inspects the relevant image.
+
+**Rights qualification:** The NYPL page displays the download-interface label “Free to use without restriction,” while its detailed rights statement says NYPL believes the item is in the public domain under United States law but has not determined its status in other jurisdictions. The project must preserve this distinction and must not turn the interface label into a global legal conclusion.
+
+### Source added
+
+- NYPL official item record with expanded physical description, digitization timeline, place field, and rights statement: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
