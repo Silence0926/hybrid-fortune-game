@@ -655,3 +655,104 @@ The publisher's “only surviving Ming-imprint copy” statement remains an attr
 - Digitised Zhongguo Guji Shanben Shumu, Zibu PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E目_%E5%AD%90%E部_2.pdf
 - Ming calendar index / NLC holding list: https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
 - Publisher product page: https://publish.sunyata.hk/product/972.html
+
+
+---
+
+## 2026-11-29 Addendum — Jiangsu Ancient Books Integrated Digital Resources Platform identified as a direct Nanjing Library access route
+
+### 中文
+
+#### A. 新发现：南京图书馆主导的江苏省古籍数字资源集成平台
+
+本轮找到并核对了南京图书馆（江苏省古籍保护中心）建设的“江苏省古籍数字资源集成平台”。南京大学图书馆的资源介绍说明，该平台由南京图书馆开发，包含古籍数字影像阅览、书目综合检索、展览与活化利用等模块；平台通过“联合目录”检索站内古籍影像和书目条目。该馆说明数字影像可在注册登录后在线阅览。
+
+中国古籍保护网于2024年12月25日发布的介绍进一步给出平台规模：当时平台提供104,807条古籍目录记录；全文影像共5,035部、24,644册、3,272,938页，其中包括1,084部明本。该数据是平台整体资源规模，不代表目标《大明萬曆十八年歲次庚寅大統曆》已被收录，也不代表该书影像可公开下载。
+
+官方平台入口：
+- https://zggj.jslib.org.cn/
+- 南京大学图书馆平台说明：https://lib.nju.edu.cn/info/1444/3958.htm
+- 中国古籍保护网平台规模说明：https://www.nlc.cn/pcab/zx/xw/20241225_2642426.shtml
+
+#### B. 对万历十八年历书的检索状态
+
+本轮已尝试通过公开网页索引检索平台域名及目标书名（“大明萬曆十八年”“大明万历十八年”“萬曆十八年 大統曆”），没有得到平台内目标记录。平台主页也未能由当前网页读取环境直接打开。这些失败只表示本轮检索环境没有取得结果，不能推断平台无此书、平台不可访问或书目记录不存在。
+
+下一步应在平台实际“联合目录”界面内分别检索：
+1. 大明萬曆十八年歲次庚寅大統曆
+2. 大明万历十八年岁次庚寅大统历
+3. 萬曆十八年大統曆
+4. 庚寅大統曆
+5. 南京圖書館馆藏线索及《中國古籍善本書目》相关题名
+
+如命中条目，必须记录平台原始书目字段、馆藏机构、索书号/登录号、影像册数、卷册/叶码和访问权限；先确认是否确为万历十八年庚寅本，再检查原始叶面。平台汇总规模或同名目录条目不能替代逐项核验。
+
+#### C. 当前证据状态更新
+
+- NLC Ming Calendar index: exact 1590 title and shelfmark FB.108.15(7) recorded.
+- Zhongguo Guji Shanben Shumu visual bibliography plate: title and Ming Wanli imprint visually supported; marker 二六五 function unresolved.
+- Jiangsu platform: authoritative institutional access route identified; platform-wide catalogue/image holdings documented; target title not yet found.
+- Nanjing Library specific copy: still not independently matched to a direct catalogue record.
+- Original calendar page image: not acquired.
+- Day stem-branch transcription and date mapping: pending.
+
+### English
+
+#### A. Newly identified route: Jiangsu Ancient Books Integrated Digital Resources Platform
+
+This pass identified the Jiangsu Ancient Books Integrated Digital Resources Platform, developed by Nanjing Library / the Jiangsu Provincial Center for the Preservation of Ancient Books. Nanjing University Library's resource guide describes its modules for digitised-book viewing, bibliographic searching, exhibitions, and knowledge activation. Its “Union Catalogue” searches both digitised holdings and catalogue records. The guide states that readers can view digitised books online after registration and login.
+
+A 25 December 2024 notice from the National Center for the Preservation of Ancient Books reports the platform's scale at that time: 104,807 catalogue records and full-text images covering 5,035 works, 24,644 volumes, and 3,272,938 pages, including 1,084 Ming-dynasty works. These are platform-wide totals. They do not establish that the target Wanli 18 calendar is included or that its images are publicly downloadable.
+
+Official entry point:
+- https://zggj.jslib.org.cn/
+- Nanjing University Library guide: https://lib.nju.edu.cn/info/1444/3958.htm
+- National Center for the Preservation of Ancient Books overview: https://www.nlc.cn/pcab/zx/xw/20241225_2642426.shtml
+
+#### B. Search status for the Wanli 18 calendar
+
+This pass attempted public-index searches restricted to the platform domain using the title variants “大明萬曆十八年”, “大明万历十八年”, and “萬曆十八年 大統曆”. No target record was returned. The platform homepage could not be read by the current web retrieval environment. These are limitations of this search pass; they do not show that the platform lacks the item, that the platform is inaccessible to users, or that no catalogue record exists.
+
+The next operational step is to search the platform's own Union Catalogue interface using these variants:
+1. 大明萬曆十八年歲次庚寅大統曆
+2. 大明万历十八年岁次庚寅大统历
+3. 萬曆十八年大統曆
+4. 庚寅大統曆
+5. The title as cited in Zhongguo Guji Shanben Shumu, together with Nanjing Library holding clues.
+
+If a record is found, capture its exact bibliographic fields, holding institution, call number or accession identifier, image/volume count, volume and leaf identifiers, and access conditions. Confirm that it is specifically the Wanli 18 gengyin edition before examining any calendar leaf. Platform-wide statistics or a same-title catalogue entry are not substitutes for copy-level verification.
+
+#### C. Evidence status
+
+- NLC Ming Calendar index: exact 1590 title and shelfmark FB.108.15(7) recorded.
+- Zhongguo Guji Shanben Shumu visual bibliography plate: title and Ming Wanli imprint visually supported; function of 二六五 unresolved.
+- Jiangsu platform: authoritative institutional access route identified; platform-wide catalogue and image holdings documented; target title not yet located.
+- Specific Nanjing Library copy: not yet matched to a direct catalogue record.
+- Original calendar page image: not acquired.
+- Day stem-branch transcription and date mapping: pending.
+
+### Sources
+- Jiangsu Ancient Books Integrated Digital Resources Platform: https://zggj.jslib.org.cn/
+- Nanjing University Library platform guide: https://lib.nju.edu.cn/info/1444/3958.htm
+- National Center for the Preservation of Ancient Books, 2024-12-25: https://www.nlc.cn/pcab/zx/xw/20241225_2642426.shtml
+
+
+---
+
+## 2026-11-29 Addendum — exact-head Actions verification
+
+### 中文
+
+重新查询仓库 main 分支的 Actions 运行列表后，确认最新研究提交 `204370dcba7ddd8d949f426909b8258fb8ed8498` 对应的两项工作流均已完成且成功：
+- CI run `46226456562`: success
+- GitHub Pages deployment run `46226456523`: success
+
+因此，上一版记录中“最新提交尚未发现对应 Actions run”的状态已被后续查询纠正。此状态只适用于该精确 commit SHA，不应外推为未来提交也已通过。
+
+### English
+
+A fresh query of the repository's main-branch Actions runs confirms that both workflows for the exact research commit `204370dcba7ddd8d949f426909b8258fb8ed8498` completed successfully:
+- CI run `46226456562`: success
+- GitHub Pages deployment run `46226456523`: success
+
+This corrects the earlier note that no run had yet been found for the latest commit. The result applies only to this exact commit SHA and must not be extrapolated to later commits.
