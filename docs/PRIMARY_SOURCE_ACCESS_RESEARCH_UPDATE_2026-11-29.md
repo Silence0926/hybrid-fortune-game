@@ -1650,3 +1650,51 @@ Only after image-to-image comparison should records be grouped as duplicate crop
 - GetArchive alternate record advertising 5,428 × 7,230: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-752614
 - GetArchive record advertising 2,883 × 3,840: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-1f2599
 - NYPL official item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+
+
+---
+## Catalogue-number interpretation and live derivative-page cross-check — 2026-11-29 (round 13)
+
+### AY. The *Zhongguo guji shanben shumu* numeral 265 is best interpreted as a catalogue sequence number, not pagination
+
+A fresh visual-indexed rendering of the relevant catalogue table identifies the Wanli 18 (1590) entry as:
+
+- 大明萬曆十八年歲次庚寅大統曆一卷
+- 明萬曆刻本
+- bottom numeral: 二六五 (265)
+
+The same rendered table places the Wanli 16 entry at 264 and the Wanli 19 entry at 266. The consecutive numbering across adjacent catalogue entries strongly supports interpreting 265 as the catalogue's entry/sequence number, rather than a page number or the Nanjing/National Library shelfmark. This resolves the earlier uncertainty about the likely *function* of the numeral, while not turning it into a physical holding identifier.
+
+Evidence limitation: the visual-indexed PDF result exposes a structured description of the page, but this round did not independently download and inspect the original high-resolution PDF page image. Retain the interpretation as **high-confidence catalogue-sequence inference pending direct glyph/page-image inspection**, not a confirmed shelfmark. The previous unsupported 285 inference remains withdrawn.
+
+PDF:
+https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+### AZ. GetArchive page records: current live pages resolve to 2,883 × 3,840, with a 2× upscale option
+
+Three related GetArchive records were opened individually. The live pages currently expose:
+- Original: 2,883 × 3,840
+- Upscale 2×: 5,766 × 7,680
+
+This is important because an earlier search-result snippet had displayed 5,428 × 7,230 for another indexed record. Opening that record redirected to a live page displaying 2,883 × 3,840. Therefore the dimensions in search snippets and the current live page are not stable enough to use as proof of a specific file's pixel dimensions. Do not describe these as verified 5,428 × 7,230 source files, and do not assume that similarly titled records are distinct physical captures.
+
+The three individually opened records are:
+- https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-8c05c9
+- https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-286f4f
+- https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-74e82e
+
+The pages state that the source is NYPL, while also disclaiming that GetArchive/PICRYL is not developed or endorsed by NYPL. No image bytes, checksum, EXIF, or NYPL capture UUID were obtained. These remain derivative access leads only.
+
+### BA. Evidence-state correction
+
+- *Zhongguo guji shanben shumu* numeral: 265 is now best read as the catalogue sequence number, not pagination or shelfmark; direct high-resolution page-image inspection remains pending.
+- NYPL 1861 calendar: multiple GetArchive records were opened, but the current live page metadata shows 2,883 × 3,840 and a 2× upscale. Actual file bytes and page identity remain unverified.
+- NYPL Original/High Res TIFF: still not acquired.
+- No new calendar text or daily ganzhi transcription is approved.
+
+### Sources added in round 13
+- *Zhongguo guji shanben shumu*, 子部 PDF visual-indexed result: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+- GetArchive live page (record 8c05c9): https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-8c05c9
+- GetArchive live page (record 286f4f): https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-286f4f
+- GetArchive live page (record 74e82e): https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-74e82e
+- NYPL official catalogue record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
