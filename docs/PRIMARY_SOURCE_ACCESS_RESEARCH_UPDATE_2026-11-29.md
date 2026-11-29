@@ -756,3 +756,122 @@ A fresh query of the repository's main-branch Actions runs confirms that both wo
 - GitHub Pages deployment run `46226456523`: success
 
 This corrects the earlier note that no run had yet been found for the latest commit. The result applies only to this exact commit SHA and must not be extrapolated to later commits.
+
+
+---
+
+## 2026-11-29 Addendum — exact facsimile locator for the 1590 calendar and collation methodology
+
+### 中文
+
+#### A. 关键进展：国家图书馆出版社目录给出第四册第195页
+
+本轮直接打开国家图书馆出版社的正式产品记录，核实《国家图书馆藏明代大统历日汇编（全六册）》的书目信息：
+- 编者：本社古籍影印室
+- ISBN：978-7-5013-3358-5/K·1421
+- 出版日期：2007-09-11
+- 全六册；出版社产品页当前显示“有书”（仅为该页面当前库存提示，不代表已下单或可跨境配送）
+- 产品简介称全套收录明代正统至崇祯时期《大统历》99种、105册，所收历书均为明刻本。
+
+更重要的是，出版社正式目录明确列出：
+- 第四册第67项：《大明万历十八年（1590）岁次庚寅大统历》
+- 起始页：195
+- 下一项《大明万历二十年（1592）岁次壬辰大统历》起始页：227
+
+因此，我们现在拥有一个直接来自出版社目录的可复核定位：**第四册，目录项67，起始页195**。这与此前国家图书馆藏明代历书目录的馆藏号 FB.108.15(7) 对应的是同一年份、同一题名，但二者属于不同层级的记录：FB.108.15(7) 是原馆藏目录标识；第四册第195页是2007年影印汇编的页码。不得把它们混作同一个编号。
+
+出版社产品页另列“图书文件下载（TXT）”和“目录附件下载”，但本轮没有成功取得历书原始图像或完整电子书。产品页显示有库存，也不等于数字影像开放。
+
+#### B. 影印页与原历叶的映射：重要的校勘方法
+
+汪小虎《颁历授时的半成品——〈大明泰昌元年大统历〉残历考》在讨论《汇编》影印形式时说明：明代民历的包背装原本按月编排，每月一叶；《汇编》采用32开影印时，将原历一叶拆分为两页影印。该文并以泰昌元年残历的月份内容说明，影印本六页月份内容对应原历三叶。
+
+该细节非常重要：未来即使取得《汇编》第四册的扫描，也不能简单将“影印页数”当作“原书叶数”。转录数据库必须分别保存：
+1. 影印汇编页码（facsimile page）
+2. 原历叶序（original leaf sequence）
+3. 原历版面正/反或折页关系（若能判定）
+4. 原图像文件及其哈希
+5. 该页是否为封面、月份节气、方位图、月份日历、纪年表或官职尾页
+
+该文也总结民历常见结构：封面、月份节气、年神方位图、逐月日历，以及纪年/宜忌/钦天监官职等尾页。此结构可作为图像整理时的检查清单，但不能预先假定1590年目标本每一部分都完整保存，仍须逐页观察。
+
+#### C. 版本差异风险：不能只用“同年”作为等同条件
+
+另一项研究指出，存世明代《大统历》存在民历与王历等不同用途版本；《国家图书馆藏明代大统历日汇编》还收录每月一页与每半月一页两种形制，某些年份同年有不同版本，而且宜忌内容可能不同。该研究列出的每半月一页版本年份包括嘉靖十年、十一年，万历十二年、十六年、四十一年、四十四年、四十五年；万历十八年不在其列举名单中。
+
+这只是该研究对《汇编》样本的形制归纳，尚不能替代对1590年本实物/影印页的检查。后续规则建库必须保留版本身份字段，不能把同一公历年或同一岁次下的所有历书自动合并。
+
+#### D. 江苏平台访问方式说明存在不一致
+
+南京大学图书馆资源说明称，读者注册登录后可在线阅览平台古籍影像；苏州大学图书馆的2024年资源介绍则写明“以游客方式登录即可浏览全文”。两份高校图书馆资源说明对访问方式的描述不一致，可能反映不同时间、不同资源模块或平台配置差异。当前不能统一宣称平台所有影像均需注册，也不能宣称所有资源都可匿名浏览。实际权限需在平台具体条目上测试。
+
+#### E. 证据状态更新
+
+- Original NLC shelfmark: FB.108.15(7), recorded in the NLC Ming Calendar index.
+- 2007 official facsimile set: ISBN 978-7-5013-3358-5/K·1421, six volumes, publisher record verified.
+- Exact facsimile locator: Volume 4, item 67, starting page 195; next calendar begins at page 227.
+- Original calendar leaves/images: not acquired.
+- Mapping between facsimile pages and original leaves: methodological description available; target copy not yet collated.
+- Daily stem-branch transcription: pending.
+- Date mapping and computational validation: pending.
+
+### English
+
+#### A. Key progress: the publisher's catalogue gives an exact facsimile locator
+
+The official National Library of China Publishing House product record for *Guojia tushuguan cang Mingdai Datong liri huibian* (six volumes) has been opened and checked. The record identifies:
+- Compiler: the publisher's Ancient Books Facsimile Office
+- ISBN: 978-7-5013-3358-5/K·1421
+- Publication date: 11 September 2007
+- Six-volume set; the publisher page currently displays “有书” (in stock), which is only a page-level stock indication and does not establish an order or international delivery.
+- The publisher describes the set as containing 99 types and 105 volumes of Ming Datong calendars from the Zhengtong through Chongzhen periods, all described as Ming imprints.
+
+Most importantly, the publisher's table of contents lists:
+- Volume 4, item 67: *Da Ming Wanli shiba nian (1590) suici gengyin Datong li*
+- Starting page: 195
+- The next item, the Wanli 20 (1592) calendar, starts on page 227.
+
+We therefore now have a publisher-sourced, reproducible locator: **Volume 4, item 67, starting at page 195**. This corresponds to the same year and title as the NLC catalogue entry FB.108.15(7), but the identifiers belong to different levels: FB.108.15(7) is the original holding-list identifier; page 195 is the pagination of the 2007 facsimile compilation. They must not be conflated.
+
+The publisher page also lists “Book file download (TXT)” and “contents attachment download”, but this pass did not obtain the original calendar images or a complete digital copy. A stock notice is not evidence of digital-image access.
+
+#### B. Mapping facsimile pages to original leaves
+
+Wang Xiaohu's study, “A half-finished calendar promulgation: a study of the damaged *Datong li* for the first year of Taichang”, explains that the Ming civilian calendar was a butterfly/back-wrapped bound book arranged at one original leaf per month. In the 32mo facsimile format used by the compilation, one original calendar leaf was split across two reproduced pages. The article gives an example in which six reproduced monthly pages correspond to three original leaves.
+
+This is a critical collation detail. If scans of Volume 4 become available, reproduced page count must not be mistaken for original leaf count. The transcription database should separately preserve:
+1. Facsimile compilation page number
+2. Original leaf sequence
+3. Original page/verso or folded-leaf relationship, where determinable
+4. Original image file and its hash
+5. Page role: cover, monthly solar-term page, directional diagram, monthly calendar, chronological table, or official colophon/office list
+
+The article also describes a common civilian-calendar structure: cover, monthly solar terms, annual deity-direction diagram, month-by-month calendar, and closing chronological/auspicious-inauspicious/official-name pages. This is a collation checklist, not proof that every component survives in the target 1590 copy.
+
+#### C. Edition risk: the same year does not guarantee the same text
+
+A separate study reports multiple forms and uses of surviving Ming Datong calendars, including civilian and court calendars, and calendars arranged one page per month or one page per half-month. Some years have more than one surviving form, and their almanac annotations can differ. The study's list of half-month-page examples includes Jiajing 10 and 11 and Wanli 12, 16, 41, 44, and 45; Wanli 18 is not among the listed examples.
+
+This is a secondary-study summary of the compilation's sample, not a substitute for examining the 1590 facsimile itself. The rules database must preserve edition identity and must not merge all calendars merely because they share a Gregorian year or sexagenary year.
+
+#### D. Conflicting descriptions of Jiangsu platform access
+
+Nanjing University Library says readers can view platform images after registration and login. Suzhou University Library's 2024 resource guide says the full text can be browsed after entering as a guest. These institutional guides describe access differently. The discrepancy may reflect different dates, resource modules, or platform configurations. We cannot currently claim that all images require registration, nor that all resources are anonymously accessible. Permissions must be tested against the specific platform record.
+
+#### E. Evidence status
+
+- Original NLC shelfmark: FB.108.15(7), recorded in the NLC Ming Calendar index.
+- Official 2007 facsimile set: ISBN 978-7-5013-3358-5/K·1421; six volumes; publisher record verified.
+- Exact facsimile locator: Volume 4, item 67, starting page 195; next calendar starts at page 227.
+- Original calendar leaves/images: not acquired.
+- Facsimile-to-original-leaf mapping: methodological description available; target copy not yet collated.
+- Daily stem-branch transcription: pending.
+- Date mapping and computational validation: pending.
+
+### Sources
+- National Library of China Publishing House, official product and contents page: https://www.nlcpress.com/productview.aspx?id=4027
+- Wang Xiaohu, “颁历授时的半成品——《大明泰昌元年大统历》残历考” (2010 journal article; authorised expanded online publication): https://m.sohu.com/n/482310049/
+- “明代大统历日原来有这么多种，看看你都知道哪些！”: https://wapbaike.baidu.com/tashuo/browse/content?id=dfe13240993d5068bfb97fe9
+- Nanjing University Library, Jiangsu platform guide: https://lib.nju.edu.cn/info/1444/3958.htm
+- Soochow University Library, Jiangsu platform guide: https://library.suda.edu.cn/_t256/5a/6e/c4807a612974/pagem.htm
+- NLC Ming calendar index: https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
