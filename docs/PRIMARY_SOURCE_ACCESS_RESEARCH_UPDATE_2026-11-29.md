@@ -293,3 +293,37 @@ These are catalogue descriptions, not visual observations made from the third-pa
 ### Source added
 
 - NYPL official item record with expanded physical description, digitization timeline, place field, and rights statement: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+
+
+## 2026-11-29 Addendum — Independent Bibliography Entry for the 1590 Datong Calendar
+
+### Chinese
+
+本轮检索并打开了《中国古籍善本书目·子部》数字化 PDF，在其中的“明代万历大统历书目”段落找到目标题名：
+
+- 题名：《大明萬曆十八年歲次庚寅大統曆一卷》
+- 版本著录：明萬曆刻本
+- 条目下方编号：二六五
+- 文献： 《中國古籍善本書目》子部（数字化 PDF 文件封面题签为“中國古籍善本書目／子部／二一”）
+
+这项证据与《國家圖書館藏明代大統曆日彙編》目录是不同的书目来源。前者提供题名和版本类别，后者提供具体的国家图书馆馆藏号 `FB.108.15(7)`。目前可以说两种书目著录相互支持目标题名属于明万历刻本，但不能据此认定二者描述的是同一实体副本；《中國古籍善本書目》该条目未在当前可见文字中提供 `FB.108.15(7)` 馆藏号。
+
+此条目也没有给出“万历十九年（1591）刻”的明确刊年。因此，第三方聚合目录所称1591年刻本应继续作为待核的具体版本信息，不能反向覆盖这项更一般的“明万历刻本”著录。
+
+### English
+
+A digitized copy of *Zhongguo Guji Shanben Shumu, Zibu* (中国古籍善本书目·子部) was opened and inspected. Its section on Ming Wanli Datong calendars includes:
+
+- Title: *Da Ming Wanli 18, Gengyin Datong Calendar, one juan*.
+- Edition statement: Ming Wanli imprint.
+- Entry number printed below the catalogue column: 265.
+- Bibliography: *Zhongguo Guji Shanben Shumu*, Zibu (the digitized PDF cover label reads 中国古籍善本书目 / 子部 / 二一).
+
+This is a distinct bibliographic source from the National Library calendar catalogue. The former records the title and broad edition class; the latter identifies the National Library copy as shelfmark `FB.108.15(7)`. Together they support the bibliographic identity of a Ming Wanli-imprint calendar with this title, but they do not prove that both records describe the same physical copy. The visible entry in *Zhongguo Guji Shanben Shumu* does not provide shelfmark `FB.108.15(7)`.
+
+This bibliography does not specify a Wanli 19 (1591) printing date. The 1591 date in the third-party aggregator therefore remains an unresolved copy-specific catalogue claim and must not overwrite the broader “Ming Wanli imprint” description.
+
+### Source added
+
+- Digitized *Zhongguo Guji Shanben Shumu, Zibu*, section “大明萬曆大統曆書目,” including the Wanli 18 Gengyin entry: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E本書目_%E5%AD%90%E部_2.pdf
+- Relevant extracted catalogue lines: 5003–5016 in the opened PDF text.
