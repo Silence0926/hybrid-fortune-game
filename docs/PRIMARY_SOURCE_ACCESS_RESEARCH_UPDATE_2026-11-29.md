@@ -1521,3 +1521,86 @@ The National Library Ming-calendar index continues to identify the 1590 target a
 - National Central Library rare-books FAQ: https://rbook.ncl.edu.tw/NCLSearch/FAQ
 - Ming-period朔閏 table: https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=ming
 - *Zhongguo guji shanben shumu*, 子部 PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+
+---
+## Institutional image-access routes and catalogue workflow — 2026-11-29 (round 11)
+
+### AQ. National Central Library (Taiwan): image-search workflow verified at the institutional interface
+
+The NCL official FAQ states:
+- Search the title in the **古籍影像檢索系統** first.
+- If a scanned image exists, online viewing is the primary route; the library does not provide in-person consultation for that already-scanned item.
+- If no image exists and there is a research need, the detailed catalogue record provides an **到館調閱古籍** application route. The application requires a research description and explanation of why the physical original is necessary; up to three records may be included in one application.
+- Digital-image licensing can be requested only when a digital image already exists; no-image records are not eligible for that licensing workflow.
+- The FAQ confirms the system can search bibliographic records and view scanned images.
+
+Official FAQ:
+https://rbook.ncl.edu.tw/NCLSearch/FAQ
+
+The linked official **古籍影像檢索** interface was opened and its visible search fields were inspected. The simple-search interface exposes title, pinyin title, creator, edition, book number, image-availability status, and original holding location. This is a concrete search route for the NCL *Ge jie zhi yan* record and for testing whether the item has an image. No search form was submitted in this round; therefore no item-level image availability or access permission is claimed.
+
+Search interface:
+https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1
+
+### AR. Fu Ssu-nien Library: direct rare-book database interface and searchable metadata fields
+
+The official Fu Ssu-nien Library Digital Archives page confirms that its rare-book database offers bibliographic search and full-text image browsing, with metadata including series/single-work structure, volume, juan, and contents. It reports more than 20,000 records in the integrated database.
+
+The live database landing page was opened. Its visible query form separates:
+- Any-word search;
+- Title;
+- Creator and creator dynasty;
+- Subject heading;
+- Edition description and edition type;
+- Accession number;
+- Shelving control number;
+- Call number / shelving number;
+- Physical format/style;
+- Seals.
+
+This gives a reproducible route to test the Qing manuscript record for *Ge jie zhi yan* (barcode 174811) while keeping it distinct from the NCL five-juan Wanli-period printed edition. The field labels are observed from the interface; no search submission or image retrieval occurred in this round.
+
+Official database overview:
+https://dap.ihp.sinica.edu.tw/database/1/
+Live database:
+https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
+
+### AS. NYPL 1861 Taiping calendar: download options are visible, but image acquisition remains blocked
+
+The NYPL item record was re-opened and its metadata still lists five download choices: 760px, 1600px, 2560px, Original, and High Res (TIF format). The record also gives the stable item UUID 908e8c40-004e-0130-f94b-58d385a7bc34 and Image ID 1707705.
+
+This is stronger than a third-party mirror lead: NYPL itself advertises original and high-resolution TIFF download options on the item page. However, the current research environment has not retrieved the TIFF bytes or inspected any NYPL capture image. The previous direct-page access failure remains a limitation of this access route, not evidence that the NYPL image is missing.
+
+Official item:
+https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+
+### AT. Ming dynasty *Mingdai banke zonglu*, volume 8: PDF endpoint opens, but no readable page text was exposed
+
+The volume-8 PDF endpoint was opened successfully as a 97-page PDF resource, but the web extraction returned no readable text lines. This does not resolve the catalogue/OCR discrepancy in which an indexed text string appears to read “戊寅” for the Wanli 18 title. No page-level screenshot or full-resolution glyph inspection was obtained in this round.
+
+Accordingly:
+- Keep the “戊寅” string classified as an unresolved OCR/catalogue transcription conflict.
+- Do not assert that the printed source itself contains a typo.
+- Do not treat it as evidence of an alternative 1590 edition.
+- The calendrical mismatch remains: Wanli 18 (1590) corresponds to 庚寅, while 戊寅 is incompatible with that year designation.
+
+PDF endpoint:
+https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
+
+### AU. Evidence-state update
+
+| Target | New verified result | Still not verified |
+|---|---|---|
+| NCL *Ge jie zhi yan* | Official FAQ and live image-search fields establish a concrete item-image lookup and physical-reading request workflow. | Whether this specific record has a scan; whether its scan is publicly viewable; actual page contents. |
+| Fu Ssu-nien *Ge jie zhi yan* | Live database fields support title/edition/accession/call-number searches; official overview confirms full-image browsing capability. | Whether barcode 174811 can be searched in the accession field; whether the Qing manuscript images can be opened; any textual relationship to the NCL Wanli print. |
+| NYPL 1861 calendar | NYPL item page advertises original and high-resolution TIFF options and provides stable identifiers. | Actual TIFF bytes, capture count, capture sequence, page images, and transcription. |
+| Wanli 18 1590 calendar | Volume-8 PDF endpoint is a 97-page PDF resource. | The “戊寅” glyph in the printed page; the 265 catalogue numeral at full resolution; target calendar leaf images and day-by-day transcription. |
+
+### Sources added in round 11
+- NCL Rare Books FAQ: https://rbook.ncl.edu.tw/NCLSearch/FAQ
+- NCL Ancient Books Image Search: https://rbook.ncl.edu.tw/NCLSearch/Search/Index/1
+- Fu Ssu-nien Library rare-books database overview: https://dap.ihp.sinica.edu.tw/database/1/
+- Fu Ssu-nien Library live database: https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
+- NYPL 1861 item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- *Mingdai banke zonglu*, vol. 8 PDF: https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
