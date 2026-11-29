@@ -1,6 +1,6 @@
 # Research Corpus Index / 研究资料总索引
 
-**Snapshot:** 2026-11-29  
+**Snapshot:** 2026-11-29 (updated research ingestion batch)  
 **Project:** Hybrid Fortune & Destiny Simulation Game
 
 ## 1. Scope and system map
@@ -33,12 +33,15 @@ The five systems are separate traditions. They must not inherit each other's dat
 - [1590 month-start reference table (CSV)](primary-sources/bazi/wanli-1590/modern-month-start-reference.csv)
 - [1861 Taiping calendar dossier](primary-sources/bazi/taiping-1861/RESEARCH_DOSSIER.md)
 - [1861 partial mirror transcription (CSV)](primary-sources/bazi/taiping-1861/partial-mirror-transcription.csv)
+- [1861 observed stem/lunar-mansion fragment (CSV)](primary-sources/bazi/taiping-1861/observed-stem-mansion-fragment.csv)
+- [BaZi engine research and validation map](primary-sources/bazi/BAZI_ENGINE_RESEARCH_AND_VALIDATION_MAP.md)
 - Existing engineering baseline: [BaZi Ruleset V1.0](../docs/BAZI_RULESET_V1.0.md)
 - Existing code research: `packages/engines-bazi/src/` contains day-cycle fixtures, Julian/JDN helpers, historical cross-checks, 1590 and 1861 research candidates, and tests.
 
 ### Zi Wei Dou Shu
 
 - [Textual witnesses and editorial layers](primary-sources/ziwei/JIELAN_TEXTUAL_WITNESSES.md)
+- [Rule extraction and verification map](primary-sources/ziwei/ZIWEI_RULE_EXTRACTION_AND_VERIFICATION_MAP.md)
 - Existing research: `docs/ZIWEI_SOURCE_REGISTER_V0.1.md`, `docs/ZIWEI_RULE_COMPARISON_V0.2.md`, `docs/ZIWEI_RULESET_RESEARCH_V0.1.md`, `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md`
 - Existing implementation research: `packages/engines-ziwei/src/` includes research-source records, provisional ruleset scaffolding, IIIF manifest/collation tooling and tests.
 
@@ -59,7 +62,7 @@ The five systems are separate traditions. They must not inherit each other's dat
 ### 1861 Taiping calendar
 - NYPL official catalogue record identifies the 1861 item and its shelf locator.
 - The project has not acquired NYPL's original TIFF or stable capture UUID.
-- Four short calendar fragments were transcribed from third-party GetArchive derivatives; these are not primary-image verified and are not mapped to calendar month/date.
+- Four short calendar fragments were transcribed from third-party GetArchive derivatives; a separate image fragment records visible day numbers, Heavenly Stems and lunar mansions for days 8–15. None is primary-image verified or mapped to a calendar month/date.
 - Day-sequence consistency within fragments is an internal check only, not independent proof of transcription or date mapping.
 
 ### Zi Wei Doushu Jielan
