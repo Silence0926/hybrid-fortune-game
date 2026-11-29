@@ -1,6 +1,6 @@
 # Research Corpus Index / 研究资料总索引
 
-**Snapshot:** 2026-11-29 (updated research ingestion batch)  
+**Snapshot:** 2026-11-29 (updated I Ching research ingestion) (updated research ingestion batch)  
 **Project:** Hybrid Fortune & Destiny Simulation Game
 
 ## 1. Scope and system map
@@ -37,6 +37,12 @@ The five systems are separate traditions. They must not inherit each other's dat
 - [BaZi engine research and validation map](primary-sources/bazi/BAZI_ENGINE_RESEARCH_AND_VALIDATION_MAP.md)
 - Existing engineering baseline: [BaZi Ruleset V1.0](../docs/BAZI_RULESET_V1.0.md)
 - Existing code research: `packages/engines-bazi/src/` contains day-cycle fixtures, Julian/JDN helpers, historical cross-checks, 1590 and 1861 research candidates, and tests.
+
+### I Ching
+
+- [Zhouyi textual history and engine research](primary-sources/iching/ZHOUYI_TEXTUAL_HISTORY_AND_ENGINE_RESEARCH.md)
+- [I Ching source register (CSV)](primary-sources/iching/ICHING_SOURCE_REGISTER.csv)
+- Current engine: `packages/engines-iching/src/index.ts` remains `not_implemented`; casting method and text edition are not approved.
 
 ### Zi Wei Dou Shu
 
