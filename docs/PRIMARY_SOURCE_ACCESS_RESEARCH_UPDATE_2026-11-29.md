@@ -1351,3 +1351,68 @@ https://github.com/nypl-spacetime/dc-download/blob/master/index.js
 ### Sources added in round 7
 - *Mingdai Banke Zonglu*, Volume 8: https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
 - NYPL dc-download: https://github.com/nypl-spacetime/dc-download
+
+---
+## Institutional catalogue cross-check — 2026-11-29 (round 8)
+
+### AD. Academia Sinica Fu Ssu-nien Library: public digital-collection list checked
+
+The Fu Ssu-nien Library Digital Archives Project provides a public subject list for 子部 → 曆算類. The currently displayed list includes the following digitized Ming-calendar items:
+- Barcode 175999: 明正德九年至十二年曆書, Ming manuscript, digitized.
+- Barcode 175999? Correction: the page assigns 175998 to the Zhengde 9–12 manuscript; 175999 to 大明萬曆元年歲次癸酉大統曆.
+- Barcode 176000: 大明萬曆十五年歲次丁亥大統曆, Ming Wanli-period imprint, digitized.
+- Barcode 176001: 大明萬曆三十四年歲次丙午大統曆, Ming Wanli-period imprint, digitized.
+- Barcode 176002: 大明崇禎十一年大統曆, digitized.
+
+The list does not show a Wanli 18 (1590) calendar entry. This is a bounded negative finding: the target is absent from this specific public digital-collection subject list as currently rendered. It does not prove that the library has no physical or uncatalogued copy, nor that other Sinica databases contain no record.
+
+This provides useful comparative primary-source leads for other Ming almanacs, especially Wanli 1, 15, and 34, but none is a substitute for the target 1590 calendar.
+
+Official subject list:
+https://dap.ihp.sinica.edu.tw/digitization/41/
+
+Relevant lines:
+- Zhengde manuscript: 249–255
+- Wanli 1: 257–263
+- Wanli 15: 265–270
+- Wanli 34: 272–278
+- Chongzhen 11: 280–286
+
+### AE. NYPL 1861 record: current indexed item page confirms download choices, not downloaded image files
+
+A fresh current search-index rendering of the official NYPL item page exposes:
+- 760px, 1600px, and 2560px image choices
+- Original
+- High Res (TIF format)
+- Rights statement “Free to use without restriction” in the page's download-options area
+
+The full rights note still says NYPL's public-domain assessment is under US law and does not determine status under other countries' laws. Preserve this jurisdictional qualification.
+
+No download link target, capture UUID, image bytes, or TIFF file was acquired in this pass. Search-index visibility of the download labels must not be represented as a successful download or as a verified unrestricted right in every jurisdiction.
+
+Official item:
+https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+
+### AF. Comparative Ming calendrical text located at Library of Congress / National Central Library
+
+The Library of Congress hosts digitized page records for 戴庭槐《革節巵言》, a Wanli-period calendrical and astronomical treatise from the National Central Library collection. Its catalogue description says the work discusses Da Tong Li, the 24 solar terms, new moons, and methods for determining the first day of each month.
+
+This is not a yearly almanac and not the 1590 Wanli 18 calendar. It is a separate contemporary technical text that may help contextualize Ming calendrical concepts and terminology. It is a comparative secondary-to-primary research path only; it cannot validate the daily entries of the target calendar.
+
+Sources:
+- https://www.loc.gov/resource/gdcwdl.wdl_18724_001/?sp=2
+- https://www.loc.gov/resource/gdcwdl.wdl_18724_002/?sp=33
+
+### AG. Updated access and evidence status
+
+- 1590 Wanli calendar: no direct page image acquired.
+- Catalogue page notation: likely page 285 by internal sequence, but image-level reading still pending; earlier OCR reading “265” remains an OCR-layer artifact, not a verified printed reading.
+- Conflicting 戊寅 string in *Mingdai Banke Zonglu*: still requires printed-page inspection.
+- Academia Sinica: public Fu Ssu-nien digitized subject list checked; Wanli 18 target not listed; related Wanli 1/15/34 digitized almanacs are comparative references only.
+- NYPL 1861: download-option labels reconfirmed in indexed official item page; no image file downloaded.
+- L0C/National Central Library *Ge jie zhi yan*: a relevant Wanli-period calendrical treatise, not the target almanac.
+
+### Sources added in round 8
+- Academia Sinica Fu Ssu-nien Library, 子部—曆算類: https://dap.ihp.sinica.edu.tw/digitization/41/
+- NYPL 1861 calendar: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- Library of Congress / National Central Library, *Ge jie zhi yan*: https://www.loc.gov/item/2021666532/
