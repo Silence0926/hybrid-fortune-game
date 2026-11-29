@@ -1358,8 +1358,8 @@ https://github.com/nypl-spacetime/dc-download/blob/master/index.js
 ### AD. Academia Sinica Fu Ssu-nien Library: public digital-collection list checked
 
 The Fu Ssu-nien Library Digital Archives Project provides a public subject list for 子部 → 曆算類. The currently displayed list includes the following digitized Ming-calendar items:
-- Barcode 175999: 明正德九年至十二年曆書, Ming manuscript, digitized.
-- Barcode 175999? Correction: the page assigns 175998 to the Zhengde 9–12 manuscript; 175999 to 大明萬曆元年歲次癸酉大統曆.
+- Barcode 175998: 明正德九年至十二年曆書, Ming manuscript, digitized.
+- Barcode 175999: 大明萬曆元年歲次癸酉大統曆, Ming Wanli-period imprint, digitized.
 - Barcode 176000: 大明萬曆十五年歲次丁亥大統曆, Ming Wanli-period imprint, digitized.
 - Barcode 176001: 大明萬曆三十四年歲次丙午大統曆, Ming Wanli-period imprint, digitized.
 - Barcode 176002: 大明崇禎十一年大統曆, digitized.
