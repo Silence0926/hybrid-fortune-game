@@ -1286,3 +1286,68 @@ https://nypl-research.github.io/metadata-documentation/dc/url-structure/
 - Image bytes: not acquired.
 
 This separates a URL-documentation discovery from successful access to the underlying item.
+
+---
+## Follow-up catalogue numbering and cross-catalogue discrepancy — 2026-11-29 (round 7)
+
+### Z. Reassessment of the bottom notation in the *Zhongguo guji shanben shumu* Wanli calendar table
+
+Earlier notes treated the target column's bottom notation as 二六五 based on the PDF text-layer description. That interpretation is now withdrawn as an unverified OCR reading.
+
+The same PDF's immediately preceding chronology provides a strong pagination cross-check:
+- The JiaJing/Lungqing sequence is explicitly described with catalogue page numbers 265–278.
+- The Wanli table follows it and contains 14 consecutive entries, beginning with Wanli 3 and ending with Wanli 29.
+- The expected next page sequence is therefore 279–292.
+- The text-layer visual description repeatedly reads the Wanli bottom digits as 269, 260, 261, 262, 263, 264, 265, 266, etc., which is consistent with systematic OCR confusion of the second digit 8 as 6.
+- Under that pagination reconstruction, the Wanli 18 entry's bottom mark would be 285, not 265.
+
+This is a strong internal pagination inference, not yet a direct glyph-level reading from the scan. Until the relevant PDF page image is visually checked at sufficient resolution, record the value as:
+likely catalogue page 285; OCR layer reads 265; image-level confirmation pending.
+
+The notation should not be used as a shelfmark or holding identifier. The exact printed page number must remain provisional until the original page image is inspected.
+
+Source PDF and relevant text layer:
+https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+Relevant extracted lines: 4940–5022.
+
+### AA. A second catalogue produces a conflicting cyclical-year string for Wanli 18
+
+The digitized *明代版刻綜錄* (Volume 8) search-index text includes a table entry reading:
+“大明萬曆十八年歲次戊寅大統曆”.
+
+This conflicts with:
+- *中國古籍善本書目·子部*: Wanli 18, 庚寅.
+- National Library of China Press's six-volume Ming calendar facsimile contents: Wanli 18, 1590, 庚寅.
+- The calendar-year arithmetic: Wanli 18 corresponds to 1590, whose sexagenary year is 庚寅; 戊寅 corresponds to a different year (e.g. Wanli 6 / 1578), not 1590.
+
+The conflict is now logged as a bibliographic discrepancy. Possible explanations include a typo in the printed *明代版刻綜錄*, OCR or table-extraction error, or a record-level title error. The actual printed page has not yet been inspected closely enough to distinguish these possibilities. Do not silently normalize the conflicting string or treat it as evidence of a second Wanli-18 edition.
+
+Sources:
+- *明代版刻綜錄* Volume 8 digitized PDF: https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
+- *中國古籍善本書目·子部*: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+- NLC Press collection contents: https://www.nlcpress.com/productview.aspx?id=4027
+- NLC Ming calendar index: https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
+
+### AB. NYPL downloader route assessed: it is not an unauthenticated replacement
+
+The NYPL-maintained/associated nypl-spacetime/dc-download command-line tool was inspected. Its source imports the legacy digital-collections client, requires a DIGITAL_COLLECTIONS_TOKEN or --token, and downloads image assets based on capture metadata. Its full-size TIFF mode is marked public-domain-only and errors if highResLink is absent.
+
+This tool therefore does not provide a token-free workaround or establish access to the target 1861 item. It depends on the legacy authenticated API client and must not be described as a new public replacement for the retired Repo API.
+
+Source repository:
+https://github.com/nypl-spacetime/dc-download
+Source code:
+https://github.com/nypl-spacetime/dc-download/blob/master/index.js
+
+### AC. Updated evidence states
+
+- 1590 title/year: confirmed in the *Zhongguo guji shanben shumu* PDF text layer and NLC Press contents.
+- Bottom notation: likely catalogue page 285 by sequential pagination; exact glyph pending image-level check; definitely not a proven shelfmark.
+- *Mingdai Banke Zonglu* “Wanli 18 戊寅”: conflicting catalogue string; cause unresolved.
+- Nanjing Library holding: still only a third-party catalogue lead, not an institutional catalogue record.
+- NYPL downloader: legacy token-dependent route; no anonymous access path found.
+- NYPL 1861 images: still not acquired.
+
+### Sources added in round 7
+- *Mingdai Banke Zonglu*, Volume 8: https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
+- NYPL dc-download: https://github.com/nypl-spacetime/dc-download
