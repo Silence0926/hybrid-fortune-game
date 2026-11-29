@@ -875,3 +875,81 @@ Nanjing University Library says readers can view platform images after registrat
 - Nanjing University Library, Jiangsu platform guide: https://lib.nju.edu.cn/info/1444/3958.htm
 - Soochow University Library, Jiangsu platform guide: https://library.suda.edu.cn/_t256/5a/6e/c4807a612974/pagem.htm
 - NLC Ming calendar index: https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
+
+---
+## Follow-up access investigation — 2026-11-29 (round 2)
+
+### G. New access route for Ziwei Doushu Jielan: Google Play ebook and POD listing
+
+A new, materially useful access lead was found for the 2016 two-volume publication.
+
+1. Google Play Books product record:
+   - Product page: https://play.google.com/store/books/details/%E9%A6%AE%E4%B8%80_%E5%BF%83%E4%B8%80%E5%A0%82%E8%A1%93%E6%95%B8%E5%8F%A4%E7%B1%8D%E6%95%B4%E7%90%86%E7%B7%A8%E6%A0%A1%E5%B0%8F%E7%B5%84_%E6%95%B4%E7%90%86_%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E6%8D%B7%E8%A6%BD_%E6%98%8E%E5%88%8A%E5%AD%A4%E6%9C%AC_%E5%8E%9F_%E5%BD%A9_%E8%89%B2%E6%9C%AC_%E9%99%84_%E9%BB%9E%E6%A0%A1%E6%9C%AC_%E4%BA%8C%E5%86%8A%E4%B8%8D%E5%88%86%E5%94%AE?id=rZRcCwAAQBAJ
+   - Google Play identifies the item as an ebook, 462 pages, published February 2016 by 獨立作家－心一堂, with a displayed purchase price and a Free sample option.
+   - Its description distinguishes the facsimile presentation from the appended modern punctuated/annotated text, and states that some source pages were already blurred in the underlying copy.
+   - Limitation: the public page metadata and description do not establish that every ebook page is a direct image of the original color facsimile. The free sample has not yet been inspected page by page, and no ebook has been purchased or downloaded. Do not treat this listing as acquired source images.
+   - Google Books bibliographic record: https://books.google.com/books?id=rZRcCwAAQBAJ
+
+2. Showwe Books / publisher-distributor POD listing:
+   - Product page: https://store.showwe.tw/books.aspx?b=10580
+   - It explicitly labels the item POD and identifies the publisher as 心一堂 (秀威代理)(秀威經銷), ISBN 9789888317127.
+   - The description identifies the underlying title as 新刻纂集紫微斗數捷覽, four juan, four thread-bound volumes, reportedly printed in Wanli 9 (1581) by the Wangshi Luochuan bookshop in Jinling/Nanjing.
+   - It states the modern set includes a color facsimile and a separate punctuated/annotated text. These are publisher/distributor descriptions, not independent verification of the original imprint or the physical fidelity of a newly printed POD copy.
+   - The listing provides a purchase route, not a free digitized primary source.
+
+3. Retail availability is inconsistent and time-sensitive:
+   - The publisher's own product page is currently indexed as 有貨; the directly opened page's product information and stock text should be rechecked at the time of any order.
+   - Other reseller records show differing stock signals: some list one copy, while another lists sold out. These are vendor inventory claims, not confirmation that a copy can be shipped to the researcher.
+   - No purchase was made and no external transaction was initiated.
+
+Research consequence: the access problem is no longer “no known route to the color facsimile.” A paid ebook and a POD route are now documented. The next permissible step is to inspect the free sample and compare its page types against the publisher's stated two-part structure; acquisition of the complete copy requires the user's own purchase decision. Until pages are actually inspected, the rule evidence status remains unchanged: no rule is approved from this discovery alone.
+
+### H. Reconfirmation of the 1590 calendar's official facsimile locator
+
+The National Library of China Publishing House product page was opened directly again:
+https://www.nlcpress.com/productview.aspx?id=4027
+
+The page currently states:
+- Set title: 国家图书馆藏明代大统历日汇编（全六册）
+- ISBN: 978-7-5013-3358-5/K·1421
+- Publication date: 2007-09-11
+- Stock text: 有书
+- It lists both a TXT book-file download and a contents attachment download.
+- Volume 4, item 67 is 大明万历十八年（1590）岁次庚寅大统历, beginning on facsimile page 195.
+- The next item, the Wanli 20 (1592) calendar, begins on page 227.
+
+The 有书 notice indicates a publisher-side stock signal only. It is not a statement that the calendar's page images are freely downloadable. The page's visible download labels have not yielded the original calendar image files in this investigation. No scan has been acquired.
+
+The publisher's detailed contents page also confirms the neighboring entries and their pagination. This strengthens the reproducible bibliographic locator, but does not resolve the original leaf sequence, collation, or daily stem-branch readings.
+
+### I. Negative-search boundary for Nanjing / Jiangsu digital catalogues
+
+Targeted public-index searches using the full traditional title, simplified title, and shortened 萬曆十八年 / 庚寅大統曆 forms did not return a directly verifiable Nanjing Library or Jiangsu Ancient Books Digital Platform item record in this pass.
+
+This is strictly a search-result limitation. It does not establish that Nanjing Library lacks the item or that the Jiangsu platform has no digitized copy. The third-party catalogue lead that attributes a copy to Nanjing Library and cites 中國古籍善本書目 remains an unverified holding lead until checked against the institution's own catalogue or a platform record.
+
+### J. GitHub Actions verification correction for commit 064cf7b
+
+The repository Actions API was queried again and filtered by the exact head SHA:
+064cf7b09344e1347f8bc2de67865bf80384e25e
+
+Both push-triggered workflows are present and completed successfully:
+- Deploy web app to GitHub Pages — run 46226635090 — success.
+- CI — run 46226635119 — success.
+
+This supersedes the earlier note that no matching Actions run had been found. The earlier query result was incomplete; the exact-SHA-filtered run list is the controlling evidence.
+
+### Current evidence state after this pass
+
+| Track | New result | What remains unverified |
+|---|---|---|
+| 1590 Wanli 18 calendar | Official six-volume facsimile locator reconfirmed; publisher currently displays stock | Actual page images, original leaf sequence, daily stem-branch transcription, date mapping |
+| Ziwei Doushu Jielan | Paid Google Play ebook and Showwe POD access routes identified; 1581/Jinling imprint details surfaced as publisher description | Actual ebook sample pages, full facsimile page inspection, independent imprint verification, rule collation |
+| 1861 Taiping calendar | No new original-image acquisition in this pass | NYPL original TIFF/image bytes, capture-level mapping, formal transcription |
+| CI / Pages | Both exact-SHA workflows for 064cf7b confirmed successful | No outstanding CI claim for that commit |
+
+### Sources added in this follow-up
+- Google Play Books, Ziwei Doushu Jielan: https://play.google.com/store/books/details/%E9%A6%AE%E4%B8%80_%E5%BF%83%E4%B8%80%E5%A0%82%E8%A1%93%E6%95%B8%E5%8F%A4%E7%B1%8D%E6%95%B4%E7%90%86%E7%B7%A8%E6%A0%A1%E5%B0%8F%E7%B5%84_%E6%95%B4%E7%90%86_%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E6%8D%B7%E8%A6%BD_%E6%98%8E%E5%88%8A%E5%AD%A4%E6%9C%AC_%E5%8E%9F_%E5%BD%A9_%E8%89%B2%E6%9C%AC_%E9%99%84_%E9%BB%9E%E6%A0%A1%E6%9C%AC_%E4%BA%8C%E5%86%8A%E4%B8%8D%E5%88%86%E5%94%AE?id=rZRcCwAAQBAJ
+- Showwe Books, POD listing: https://store.showwe.tw/books.aspx?b=10580
+- National Library of China Publishing House, official facsimile set: https://www.nlcpress.com/productview.aspx?id=4027
+- Google Books bibliographic record: https://books.google.com/books?id=rZRcCwAAQBAJ
