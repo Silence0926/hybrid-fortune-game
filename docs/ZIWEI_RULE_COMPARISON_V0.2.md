@@ -253,3 +253,12 @@ https://sndmp.com/library/quanshu/scan
 ## 9. Correction — 2026-11-29: Jielan facsimile publication route identified
 
 The earlier statement that a complete original facsimile route had not been identified is superseded. A 2016 Xinyitang two-volume publication is listed as containing an original-colour facsimile plus a separate collated text (ISBN 9789888317127). This is a publication listing, not proof that this project has acquired or visually inspected the volume. It also does not establish free online access. See `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md` for metadata and evidence boundaries.
+
+## 10. 2026-11-29 — Editorial witness is not equivalent to original Jielan text
+
+The publisher's own listing distinguishes the original-colour facsimile from the modern collated volume. The associated editorial statement says the text normalizes variant characters, marks damaged/illegible characters with □, supplements missing ending leaves from the Lianyuange Quanji in square brackets, and imports some sections absent from Jielan from Quanshu/Quanji. It also records that the online transcription was revised in March 2025.
+
+Comparison rows derived from the edited text must therefore include a witness/status field. Do not silently treat bracketed supplements or imported sections as Jielan readings. Normalized characters cannot establish the exact original glyph. Editorial punctuation cannot establish original phrase segmentation. The original-colour facsimile has not yet been inspected by this project.
+
+Publisher: https://publish.sunyata.hk/product/972.html
+Editorial statement: https://tool.shixingji.club/library/ziweidoushujielan
