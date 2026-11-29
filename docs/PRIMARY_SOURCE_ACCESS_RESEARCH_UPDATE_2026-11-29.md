@@ -1,0 +1,113 @@
+# Primary-Source Access Research Update — 2026-11-29
+
+**Scope:** 1590 Ming Datong Calendar; Ming Ziwei Doushu Jielan; 1861 Taiping Heavenly Kingdom calendar.  
+**Status:** Access-path research only. No new original leaf has been acquired or visually collated in this update.
+
+## Chinese
+
+### 1. 1590《大明萬曆十八年歲次庚寅大統曆》
+
+已重新核对《國家圖書館藏明代大統曆日彙編》目录。该目录将目标本列为：
+- 书名：《大明萬曆十八年歲次庚寅大統曆》
+- 年份：1590
+- 版本类型：刊本
+- 馆藏号：FB.108.15(7)
+- 所属：第四册
+
+同一目录将1589年本列为 FB.108.15(6)，1592年本列为 FB.108.15(8)。三者必须保持为独立馆藏记录，不能把相邻年份的叶面或目录描述合并。
+
+**本轮结果：** 找到并再次确认了稳定的目录定位；没有找到该条目可直接打开的原始叶面影像，也没有核对第四册第195页的实体内容。现阶段不能转录该页日干支。
+
+**证据状态：**
+- Catalogue record: verified.
+- Exact copy identity: catalogue-level only.
+- Original image acquired: no.
+- Page/leaf identity: pending.
+- Day-stem-branch transcription: pending.
+- Independent date mapping: pending.
+
+国家图书馆数字资源公开说明指出，善本古籍书目及卷端书影可在网上检索，而全文影像可能仅限本馆网域阅览。该说明只能作为访问限制的制度性线索，尚不能证明 FB.108.15(7) 的具体开放状态。
+
+### 2.《紫微斗数捷览》原彩影印本
+
+心一堂官方商品页当前明确区分：
+- 上册：古籍原彩色影印本；
+- 下册：现代重排点校本；
+- ISBN：9789888317127；
+- 出版时间：2016；
+- 页面当前库存状态：无货。
+
+Google Books 可检索到该书的书目记录和有限预览入口，但目前可见信息只表明有标题页、目录等 selected pages 预览；不能据此认定完整原彩影印本可在线逐页检查。
+
+**本轮结果：** 进一步确认了官方出版物的组成和当前无货状态；仍未取得项目可检查的实体或数字副本。在线整理文本继续只作为编辑整理见证，不升级为原刊影像证据。
+
+**证据状态：**
+- Publisher and edition description: verified.
+- Public full facsimile scan: not confirmed.
+- Project copy acquired: no.
+- Original-leaf visual collation: pending.
+- Rule approval based on original leaves: none.
+
+### 3. 1861 太平天国历书 — NYPL
+
+NYPL 官方 Digital Collections 记录仍显示：
+- 标题：Tai ping tian guo xin you shi yi nian xin li ban xing tian xia
+- 年份：1861
+- Division：Rare Book Division
+- Image ID：1707705
+- 下载选项：760px、1600px、2560px、Original、High Res TIFF
+- 权利说明：Free to use without restriction。
+
+但本轮通过网页读取该官方条目时收到 HTTP 403，未能从页面本身取得下载链接或影像文件。
+
+**重要 API 变化：** NYPL 旧 Digital Collections Repo API 文档现在声明，该 API 将自 2026-08-01 起停用，且旧文档称当时不计划提供公开 API 替代品。与此同时，NYPL 当前另有 api-collections.nypl.org Collections API 文档，列出 /search、/items/{uuid}、/captures、/captures/{uuid}/metadata 等端点。本轮未能通过网页读取工具成功查询到目标项目，因此不能声称新 API 已定位到 Image ID 1707705 或取得了其影像。
+
+GetArchive 页面显示的高分辨率图像仍是第三方镜像呈现；其来源字段指向 NYPL，不等于本项目已从 NYPL 官方端点下载并校验文件。第三方图像可以作为定位/比对线索，但不能替代官方文件来源证明。
+
+**证据状态：**
+- NYPL catalogue item and Image ID: verified.
+- Official page download options: verified as page metadata.
+- Official image bytes acquired in this project: no.
+- New Collections API target record resolved: no.
+- Page sequence / leaf identity: pending.
+- Month/date mapping: pending.
+- Day-stem-branch transcription: pending.
+
+## English
+
+### 1. The 1590 Datong Calendar
+
+The Ming calendar catalogue identifies the 1590 Da Ming Wanli 18, Gengyin Datong Calendar as a printed edition, shelfmark **FB.108.15(7)**, in volume four of the 2007 catalogue. The adjacent 1589 and 1592 editions are separately listed as FB.108.15(6) and FB.108.15(8), respectively; they must not be conflated.
+
+This update reconfirms the catalogue locator but does not locate an inspectable original leaf. The reported fourth-volume page 195 has not been visually checked, and no day-stem-branch entry is transcribed.
+
+### 2. Ziwei Doushu Jielan
+
+The publisher's own page distinguishes the upper original-colour facsimile from the lower modern re-typeset collated text. It currently marks the set as out of stock. Google Books provides a bibliographic record and a limited preview interface, but the available metadata does not establish public access to the complete facsimile.
+
+No project copy has been acquired, and no original leaf has been collated.
+
+### 3. 1861 Taiping calendar at NYPL
+
+The NYPL record identifies the 1861 item and Image ID **1707705**, and lists multiple download sizes including Original and High Res TIFF. The official page returned HTTP 403 to this research session, so no official image bytes or direct download URL were obtained.
+
+The legacy NYPL Repo API documentation states that the service was to be discontinued on 2026-08-01. A current NYPL Collections API documentation site exists with search, item, and capture endpoints, but this research session did not resolve the target record through it. Third-party GetArchive renditions are not treated as official NYPL downloads.
+
+## Research decisions
+
+1. Keep the 1590 calendar at catalogue-discovery status until the actual page is inspected.
+2. Keep Jielan rule extraction at editorial-transcription status until the colour facsimile is obtained and collated.
+3. Keep the 1861 Taiping calendar at official-catalogue metadata status until an NYPL-origin image file and its capture/page identity are verified.
+4. Do not use any of these records to unlock production calculation endpoints or claim independent historical validation.
+
+## Sources
+
+- Ming calendar catalogue (2007 facsimile catalogue index): https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
+- National Library digital-resource access policy overview: https://digitalarchives.tw/opendata.jsp
+- Xinyitang publisher page for Ziwei Doushu Jielan: https://publish.sunyata.hk/product/972.html
+- Google Books bibliographic record and limited preview: https://books.google.com/books?id=rZRcCwAAQBAJ
+- Online edited Jielan transcription and editorial statement: https://tool.shixingji.club/library/ziweidoushujielan
+- NYPL official item record, Image ID 1707705: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- NYPL legacy Repo API documentation: https://api.repo.nypl.org/
+- NYPL current Collections API documentation: https://api-collections.nypl.org/docs
+- Third-party GetArchive rendition (discovery aid only): https://nypl.getarchive.net/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia
