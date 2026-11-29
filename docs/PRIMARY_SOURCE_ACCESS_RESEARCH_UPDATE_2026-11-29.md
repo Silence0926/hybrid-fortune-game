@@ -1477,3 +1477,47 @@ Official database overview: https://dap.ihp.sinica.edu.tw/database/
 - Library of Congress, *Ge jie zhi yan*: https://www.loc.gov/item/2021666532/
 - Fu Ssu-nien Rare Books Database: https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
 - Cheng Qiuxia, Chu Longfei, and Shi Yunli, 2024 article: https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/24ada31b68068b4ee62080301b0b1f19
+
+
+---
+## Reassessment of catalogue numeral and image-access policy — 2026-11-29 (round 10)
+
+### AL. Correction: withdraw the inferred catalogue page 285
+
+A fresh visual-result rendering of the *Zhongguo guji shanben shumu* PDF's Wanli almanac table exposes the bottom numerals in the columns. The Wanli 18 / 庚寅 entry is represented with the numeral **二六五 (265)** in that rendering, not 二八五 (285). The earlier inference that the sequence must run 279–292 and place Wanli 18 at 285 was not supported by the actual table layout and is withdrawn.
+
+Important qualification: this is an image-derived visual interpretation surfaced by the search/PDF rendering, not yet a pixel-level inspection of the downloaded source page at full resolution. The numeral should now be recorded as **visual-rendering reading: 265; full-resolution glyph verification pending**. Do not call it a shelfmark, and do not retain 285 as the preferred reading. The prior OCR text-layer reading “265” is therefore no longer safely dismissible as an OCR artifact.
+
+Source PDF:
+https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+### AM. NCL image-access procedure confirmed
+
+The National Central Library's official FAQ states that its image-search system supports searching bibliographic records and viewing scanned book images. If an item already has a scanned image, online viewing is the primary route; if no image exists and there is a research need, the detailed record offers an “到館調閱古籍” request path. The FAQ separately explains that image licensing applications are available only when a digital image exists.
+
+This clarifies the next step for the Wanli-period *Ge jie zhi yan*: enter through the NCL image-search system and determine whether the item has an online scan. The catalogue record's “進入影像瀏覽” link is a navigation lead, but the FAQ does not prove that this particular record's full image is available without login or other conditions.
+
+Official FAQ: https://rbook.ncl.edu.tw/NCLSearch/FAQ
+
+### AN. Astronomical/civil-calendar cross-check resource identified
+
+The Chinese Calendar project's Ming-period朔閏 table lists 1590 (Wanli 18) with lunar month-start dates and associated ganzhi, and totals 354 days for the year. This is a modern reconstructed/reference table, not the 1590 printed almanac. It can serve as a cross-check layer after transcription, but must not replace the historical witness or be silently merged with the almanac's printed day entries.
+
+Resource: https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=ming
+
+### AO. Target calendar institutional holdings remain unconfirmed
+
+The National Library Ming-calendar index continues to identify the 1590 target as FB.108.15(7), distinct from 1589 FB.108.15(6) and 1592 FB.108.15(8). The third-party catalogue lead for a Nanjing Library holding remains unverified by a direct Nanjing Library institutional record. No target 1590 page image was acquired in this round.
+
+### AP. Updated evidence states
+
+- *Zhongguo guji shanben shumu* Wanli 18 bottom numeral: visual rendering reads 二六五 (265); full-resolution source-image verification pending. The prior 285 inference is withdrawn.
+- Numeral function: still not established; do not treat it as shelfmark or pagination without examination of the printed catalogue's conventions and adjacent page context.
+- NCL *Ge jie zhi yan*: official FAQ confirms the institution's online image-viewing and request workflows; target item scan availability not confirmed.
+- 1590 almanac: no direct page image acquired.
+- Ming朔閏 table: useful independent modern cross-check, not a primary source.
+
+### Sources added in round 10
+- National Central Library rare-books FAQ: https://rbook.ncl.edu.tw/NCLSearch/FAQ
+- Ming-period朔閏 table: https://ytliu0.github.io/ChineseCalendar/table_period_chinese.html?period=ming
+- *Zhongguo guji shanben shumu*, 子部 PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
