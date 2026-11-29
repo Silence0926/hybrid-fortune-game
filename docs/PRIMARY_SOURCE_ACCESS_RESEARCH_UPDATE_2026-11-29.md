@@ -593,3 +593,65 @@ The project's precise status is therefore:
 - NYPL legacy Repo API retirement notice: https://api.repo.nypl.org/
 - NYPL current Collections API Swagger: https://api-collections.nypl.org/docs
 - NYPL application environment example: https://github.com/NYPL/digital-collections/blob/main/.env.example
+
+
+---
+
+## 2026-11-29 Addendum — visual confirmation of the Wanli 18 bibliography entry and renewed publisher stock discrepancy
+
+### 中文
+
+#### A. 《中國古籍善本書目·子部》：万历十八年条目图版复核
+
+本轮检索结果提供了数字化 PDF 中“明代万历大统历书目”表格的版面图像描述。图版按右至左排列，明确列出：
+
+- 《大明萬曆十八年歲次庚寅大統曆一卷》
+- 版本著录：明萬曆刻本
+- 条目下方标记：二六五
+
+该图版证据补强了此前从 OCR/文本抽取获得的条目识别，确认“二六五”确实是版面中与万历十八年条目相邻/对应的三位数字标记，而不只是文本抽取错位。但现有证据仍不能确定该标记的编目学功能（例如页码、条目序号或分类编号），更不能将其解释为南京图书馆索书号或馆藏号。
+
+该书目图版不是1590年历书本身。它不能提供历书日干支、叶码、刊记、版框或实际馆藏副本身份。原书影像与南京图书馆直接目录记录仍待取得。
+
+#### B. 《紫微斗数捷览》出版社库存：索引与页面正文再度冲突
+
+本轮搜索索引结果显示心一堂商品页摘要为“有货”，但直接打开同一商品页后，页面正文库存字段仍为“无货”。因此不能声称该书当前可以下单。库存状态记录为：
+
+- Directly opened publisher page: displays “无货”.
+- Search-index result: displays “有货”.
+- Current availability: unresolved due to conflicting representations; direct page body is the controlling observation for this pass.
+- Bibliographic structure: ISBN 9789888317127; two volumes; Volume 1 original-colour facsimile; Volume 2 modern reset/collated text; 436 pages; 2016.
+- Physical acquisition and page-level collation: pending.
+
+出版社关于“现存唯一明刊本”的说法仍属于出版社书目主张，尚未独立验证。
+
+### English
+
+#### A. Visual-page check of the Wanli 18 entry in Zhongguo Guji Shanben Shumu, Zibu
+
+This pass surfaced a visual-page description of the digitised PDF's “Ming Wanli Datong Calendar bibliography” table. Read from right to left, the page visibly lists:
+
+- Da Ming Wanli shiba nian suici gengyin Datong li yi juan
+- Edition statement: Ming Wanli imprint
+- A three-character-number marker beneath/associated with the entry: 二六五
+
+This visual-page evidence strengthens the earlier OCR/text-extraction identification and confirms that 二六五 is visibly associated with the Wanli 18 entry in the table. It does not establish the bibliographical function of that marker (page number, entry number, or classification marker), and it must not be represented as a Nanjing Library shelfmark or holding identifier.
+
+The bibliography page is not the 1590 calendar itself. It provides no day stem-branch readings, leaf numbers, colophon, printing-frame details, or identity of a particular surviving copy. Original calendar images and a direct Nanjing Library catalogue record remain outstanding.
+
+#### B. Publisher stock status for Ziwei Doushu Jielan: index/page conflict recurs
+
+The search-index result for the publisher's product page displays “in stock”, while directly opening the same product page again displays “out of stock”. It is therefore not safe to claim that the book can currently be ordered. Record the status as:
+
+- Directly opened publisher page: displays “无货” (out of stock).
+- Search-index result: displays “有货” (in stock).
+- Current availability: unresolved because the representations conflict; the direct page body is the controlling observation for this pass.
+- Bibliographic structure: ISBN 9789888317127; two volumes; Volume 1 original-colour facsimile; Volume 2 modern reset/collated text; 436 pages; published 2016.
+- Physical acquisition and page-level collation: pending.
+
+The publisher's “only surviving Ming-imprint copy” statement remains an attributed bibliographical claim, not an independently established conclusion.
+
+### Sources
+- Digitised Zhongguo Guji Shanben Shumu, Zibu PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E目_%E5%AD%90%E部_2.pdf
+- Ming calendar index / NLC holding list: https://ytliu0.github.io/ChineseCalendar/MingCalendar_index.html
+- Publisher product page: https://publish.sunyata.hk/product/972.html
