@@ -1069,3 +1069,119 @@ This closes the pending status reported immediately after that commit.
 - NYPL Digital Collections API client: https://github.com/NYPL-publicdomain/api-client
 - NYPL 1861 calendar catalogue record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
 - NYPL 1859 Taiping pamphlet catalogue record: https://old-digitalcollections.nypl.org/items/6d7dbc3d-d525-0082-e040-e00a18063a5e
+
+---
+## Follow-up source-access investigation — 2026-11-29 (round 4)
+
+### O. NYPL 1861 calendar: official BookReader route discovered, but page content remains blocked to this retrieval channel
+
+The official NYPL item record exposes a BookReader path:
+https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de/book
+
+The page is indexed by search and returns the title plus a “Page 1” / “About this book” BookReader shell. However, opening the BookReader page through the current retrieval channel returns HTTP 403. The record's main item page also advertises image download options (760px, 1600px, 2560px, Original, High Res TIFF), but no image bytes were acquired in this pass.
+
+This is a useful distinction:
+- Official BookReader URL exists and is indexed.
+- Reader shell/page-one label is discoverable.
+- Actual page image and page sequence are not retrievable through this channel.
+- No direct original image URL or capture UUID has been established.
+- Do not claim page 1 has been visually inspected.
+
+The target's official NYPL identity remains:
+- UUID 908e8c40-004e-0130-f94b-58d385a7bc34
+- Image ID 1707705
+- B-number b18005000
+- Shelf locator *OVQ 09-87
+- Date issued 1861
+- Place field “Nanjing?” (question mark retained).
+
+Official item and reader:
+- https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de/book
+
+### P. NYPL current API documentation: endpoint inventory confirmed; no target request executed successfully
+
+The current Collections API Swagger page was freshly indexed and confirms these routes:
+- GET /search
+- GET /captures
+- GET /captures/{uuid}/metadata
+- GET /items/{uuid}
+- GET /items/{uuid}/citations
+- POST /rights/derivatives
+and collection/division routes.
+
+The OpenAPI document is linked as /openapi.json. This pass could not extract its parameter schemas from the browser-readable documentation, nor obtain a successful request for the 1861 item. The mere presence of public Swagger docs is not proof that all routes are anonymous or that the API returns original TIFF files.
+
+The retired Repo API documentation is still indexed and states:
+- Authentication was required, either direct login or an API access token.
+- Legacy API documentation says the Repo API would be deprecated from 2026-08-01 and no public API replacement was planned.
+- Legacy image links were available for eligible public-domain captures, not necessarily every item.
+
+The current Collections API and legacy Repo API must remain separate systems in the research notes. No legacy token was attempted against the new API.
+
+Sources:
+- Current API Swagger: https://api-collections.nypl.org/docs
+- Current OpenAPI URL: https://api-collections.nypl.org/openapi.json
+- Legacy Repo API notice and docs: https://api.repo.nypl.org/
+
+### Q. Google Play Books preview: metadata is confirmed; sample content is not
+
+A fresh search result for the exact Google Play item reconfirms:
+- Title: 紫微斗數捷覽(明刊孤本)[原(彩)色本] 附 點校本〖二冊不分售〗
+- Ebook, 462 pages
+- February 2016
+- Free sample control shown
+- Publisher description attributes the source to a Wanli 9 (1581) Jinling Wangshi Luochuan imprint and describes both the original-color edition and appended punctuated text.
+
+The description also states that some original source pages were already blurred and were left unaltered in the reproduction. This is a publisher statement, not a direct inspection of the physical copy.
+
+The search result and product page do not expose the sample page images in the current retrieval channel. Therefore:
+- Preview availability: confirmed as a product feature.
+- Preview page count and page range: unknown.
+- Whether preview includes facsimile images: unknown.
+- Whether preview includes the punctuated text: unknown.
+- No full ebook was purchased or downloaded.
+- No rule transcription or approval follows from this product metadata.
+
+Source: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+
+### R. Nanjing Library holding lead: third-party catalogue itself warns it is not an image source
+
+The third-party catalogue aggregator record for *大明萬曆十八年歲次庚寅大統曆一卷* states:
+- Edition: 明萬曆刻本
+- Category: 子部 > 天文算法類 > 曆法類
+- Holding lead: 南京圖書館
+- Source attribution: 中國古籍善本書目
+- Explicit disclaimer: the catalogue provides holding clues and does not itself provide a facsimile.
+
+This is still not a direct Nanjing Library catalogue record. It is one aggregated bibliographic lead and should not be counted as an independent institutional confirmation. The official National Library of China Publishing House facsimile set remains the strongest direct bibliographic locator for the 1590 calendar (Volume 4, item 67, page 195), while the original leaf images remain unacquired.
+
+Source: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+
+### S. Exact-SHA CI and Pages confirmation for commit 2ea2f38
+
+The Actions API was queried by exact head SHA:
+2ea2f3888b1c9565b3f02a9a653db04379511f5d
+
+Both workflows have now completed successfully:
+- CI — run 46226823824 — success.
+- Deploy web app to GitHub Pages — run 46226823830 — success.
+
+This closes the pending/queued status reported immediately after the commit.
+
+### Current evidence status after round 4
+
+| Track | Confirmed in this pass | Still pending |
+|---|---|---|
+| *Ziwei Doushu Jielan* | Exact Google Play product metadata and preview-control existence reconfirmed; publisher description of facsimile plus punctuated text | Actual sample page images, preview page range, page-type classification, full source collation |
+| 1590 Wanli 18 calendar | Third-party Nanjing holding lead and its non-facsimile disclaimer documented; official NLC Press locator remains stable | Direct Nanjing catalogue confirmation, page images, original leaf mapping, daily transcription |
+| 1861 Taiping calendar | Official BookReader URL discovered; reader shell is indexed; current API route inventory reconfirmed | Visual page access, capture UUID mapping, original image/TIFF bytes, transcription |
+| CI / Pages for 2ea2f38 | Both exact-SHA workflows succeeded | No outstanding CI claim for that commit |
+
+### Sources added in this follow-up
+- NYPL 1861 BookReader: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de/book
+- NYPL current Collections API: https://api-collections.nypl.org/docs
+- NYPL OpenAPI document: https://api-collections.nypl.org/openapi.json
+- NYPL legacy API: https://api.repo.nypl.org/
+- Google Play Books *Ziwei Doushu Jielan*: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+- Aggregated Nanjing Library holding lead: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
