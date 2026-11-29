@@ -953,3 +953,119 @@ This supersedes the earlier note that no matching Actions run had been found. Th
 - Showwe Books, POD listing: https://store.showwe.tw/books.aspx?b=10580
 - National Library of China Publishing House, official facsimile set: https://www.nlcpress.com/productview.aspx?id=4027
 - Google Books bibliographic record: https://books.google.com/books?id=rZRcCwAAQBAJ
+
+---
+## Follow-up source-access investigation — 2026-11-29 (round 3)
+
+### K. *Ziwei Doushu Jielan*: verified preview route, but preview pages remain uninspected
+
+The Showwe Books product page was opened directly:
+https://store.showwe.tw/books.aspx?b=10580
+
+It provides:
+- ISBN 9789888317127
+- POD designation
+- List price NT$4,800 and displayed promotional price NT$4,320
+- A “免費試閱” (free sample) link
+- The free-sample link redirects to a Google Play Books search page for the ISBN, rather than exposing page images directly in the browser-readable page.
+
+The Google Play Books item page was also opened directly:
+https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+
+It explicitly identifies:
+- Ebook, 462 pages
+- February 2016 publication
+- A displayed purchase price and “Free sample”
+- Publisher description of a two-part publication: original-color facsimile material and a separate punctuated/annotated text.
+- The publisher description says some pages in the source copy were already poorly printed / blurred and were retained without alteration.
+
+Important distinction: the product metadata and descriptive statement establish that a sample route exists, but this web inspection did not expose the sample's actual page content. No claim is made that the free sample contains original facsimile pages. No ebook was purchased and no POD order was placed.
+
+Research procedure for the next pass:
+1. Open the Google Play Books item page in a normal signed-in browser.
+2. Use the visible “Free sample” action, if available in the user's region.
+3. Record the sample's first and last available page, page numbering, whether each page is facsimile image or modern re-typesetting, and whether the sample includes title page, colophon, or any rule-bearing material.
+4. Do not transcribe rules from the modern punctuated section as if they were direct original-print readings.
+5. If the sample is inaccessible or excludes useful pages, mark the acquisition path as user-purchase-dependent; do not attempt DRM circumvention or account-restricted extraction.
+
+### L. NYPL access model: old Repo API versus current Collections API
+
+The NYPL legacy Repo API documentation states that API use required an access token and documents a capture-level data model:
+- An item consists of one or more captures.
+- Captures correspond to physical components such as book pages.
+- Each capture may have corresponding image, video, or audio assets.
+- The legacy API could return image derivative links and, for eligible material, a high-resolution TIFF link.
+- The same documentation now displays the notice that the Repo API is deprecated from 2026-08-01 and that no public API replacement is planned.
+
+Sources:
+- Legacy API: https://api.repo.nypl.org/
+- NYPL API client documentation: https://github.com/NYPL-publicdomain/api-client
+
+A separate, currently published NYPL Collections API Swagger page is available:
+https://api-collections.nypl.org/docs
+
+Its documented endpoint inventory includes:
+- GET /search
+- GET /captures
+- GET /captures/{uuid}/metadata
+- GET /collections and related endpoints
+- GET /rights/derivatives
+
+This establishes that a current API documentation surface exists. It does not establish that the 1861 target item is resolvable through it, that all endpoints are anonymously callable, or that it returns original TIFF bytes. The OpenAPI JSON endpoint is visible, but this pass did not establish the target item's new-API identifier or obtain a successful target capture response.
+
+Access-state correction:
+- Legacy Repo API: documented as deprecated from 2026-08-01; its published docs say no public API replacement is planned.
+- New Collections API: current public Swagger documentation exists.
+- Target item lookup in the new API: not confirmed.
+- Capture UUID mapping for target item: not confirmed.
+- Original TIFF or official image bytes: not acquired.
+- No token was guessed, reused, or bypassed.
+
+The 1861 NYPL item remains catalog-confirmed:
+https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+The official catalogue record advertises 760px, 1600px, 2560px, Original, and High Res TIFF download options. Browser retrieval of the item page itself returned HTTP 403 in this pass, so the menu's advertised options must not be reported as downloads completed.
+
+### M. Additional NYPL comparison record — 1859 Taiping pamphlet
+
+A second NYPL item in the same Taiping source collection was located:
+- Title: *Tai ping tian guo ji wei jiu nian hui shi ti*
+- Date issued: 1859
+- NYPL B-number: b18004717
+- UUID: 853d8940-004e-0130-8ef3-58d385a7bc34
+- Rare Book Division, shelf locator *OVQ 09-87
+- Physical description: 2 leaves; 24 cm
+- Catalogue description: traditional Chinese double leaves; frame approximately 19 × 11 cm; 10 lines, 24 characters per line; single black fish-tail; double-sided borders; white mouth.
+
+Official record:
+https://old-digitalcollections.nypl.org/items/6d7dbc3d-d525-0082-e040-e00a18063a5e
+
+This is a separate 1859 pamphlet, not a calendar and not the target 1861 item. Its catalogue description can help characterize the same collection's bibliographic records and physical-description conventions, but it cannot be used to infer the 1861 calendar's layout or contents. All physical-format claims remain catalogue-derived until images are examined.
+
+### N. Exact-SHA CI confirmation for the previous documentation commit
+
+The previous research documentation commit:
+1b5365ae106a38c24c43807017a28e376ddbc4c9
+
+was rechecked through the Actions API by exact head SHA. Both push workflows have now completed successfully:
+- CI — run 46226742700 — success.
+- Deploy web app to GitHub Pages — run 46226742718 — success.
+
+This closes the pending status reported immediately after that commit.
+
+### Current evidence status after round 3
+
+| Track | Confirmed in this pass | Still pending |
+|---|---|---|
+| *Ziwei Doushu Jielan* | Direct product page, POD price, free-sample route, Google Play 462-page ebook record and two-part publication description | Actual preview page inspection, original-page identification, complete source collation |
+| 1590 Wanli 18 calendar | No new image access; official locator remains Volume 4, page 195 | Image acquisition, original leaf mapping, transcription |
+| 1861 Taiping calendar | NYPL legacy API retirement boundary and current Collections API endpoint inventory clarified; related 1859 record found | Target resolution in new API, capture map, original TIFF acquisition, transcription |
+| CI / Pages for prior commit | Both workflows succeeded for 1b5365a | Current commit's workflows will be checked after this update |
+
+### Sources added in this follow-up
+- Showwe Books, *Ziwei Doushu Jielan* POD page: https://store.showwe.tw/books.aspx?b=10580
+- Google Play Books item page: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+- NYPL legacy Repo API: https://api.repo.nypl.org/
+- NYPL Collections API Swagger: https://api-collections.nypl.org/docs
+- NYPL Digital Collections API client: https://github.com/NYPL-publicdomain/api-client
+- NYPL 1861 calendar catalogue record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- NYPL 1859 Taiping pamphlet catalogue record: https://old-digitalcollections.nypl.org/items/6d7dbc3d-d525-0082-e040-e00a18063a5e
