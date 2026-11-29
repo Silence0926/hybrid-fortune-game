@@ -1604,3 +1604,49 @@ https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%B
 - Fu Ssu-nien Library live database: https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
 - NYPL 1861 item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
 - *Mingdai banke zonglu*, vol. 8 PDF: https://upload.wikimedia.org/wikipedia/commons/3/37/SSID-11559803_%E6%98%8E%E4%BB%A3%E7%89%88%E5%88%BB%E7%B6%9C%E9%8C%84_%E7%AC%AC8%E5%86%8A.pdf
+
+
+---
+## Third-party derivative image-resolution leads for the 1861 Taiping calendar — 2026-11-29 (round 12)
+
+### AV. GetArchive exposes more than one image-resolution record for the NYPL-attributed 1861 item
+
+A targeted search of GetArchive's NYPL-attributed records surfaced at least two separately indexed image-resolution groups for *Tai ping tian guo xin you shi yi nian xin li ban xing tian xia*:
+
+| GetArchive page | Listed “Original” dimensions | Listed 2× derivative | Evidentiary status |
+|---|---:|---:|---|
+| https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-e09340 | 5,428 × 7,230 | 10,856 × 14,460 | Third-party listing; bytes not retrieved |
+| https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-752614 | 5,428 × 7,230 | 10,856 × 14,460 | Third-party listing; bytes not retrieved |
+| https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-1f2599 | 2,883 × 3,840 | 5,766 × 7,680 | Third-party listing; bytes not retrieved |
+
+The GetArchive pages identify NYPL as the source, but explicitly state that the archive is developed by GetArchive/PICRYL and is not developed or endorsed by NYPL. These are derivative/aggregator access leads, not NYPL's original TIFF and not independent institutional witnesses.
+
+The existence of multiple resolution records does **not** establish that they are different physical pages, different captures, or the same capture at different processing stages. No pixel data, embedded metadata, checksums, capture UUIDs, or page sequence identifiers were obtained in this round. Do not merge these records or use the dimensions alone to infer completeness or legibility.
+
+### AW. Research implication and next acquisition test
+
+This finding improves the practical lead for locating a larger derivative image than the previously recorded 320-pixel fragments. It does not yet authorize transcription or a claim that the source image has been acquired.
+
+If image bytes become accessible, preserve each GetArchive record separately and record:
+1. exact source page URL and retrieval timestamp;
+2. actual downloaded byte count and cryptographic hash;
+3. pixel dimensions read from the file itself (not merely the page label);
+4. image format and embedded metadata;
+5. visible page content and whether it matches another record;
+6. any NYPL capture identifier that can be independently matched.
+
+Only after image-to-image comparison should records be grouped as duplicate crops, alternate derivatives, or distinct captures. Any transcription based solely on a GetArchive derivative must be labelled as such and separately checked against the NYPL item/capture record.
+
+### AX. Evidence-state update
+
+- NYPL official item record still remains the authoritative catalogue witness for the 1861 item and advertises Original and High Res TIFF download options.
+- GetArchive now supplies multiple derivative image records, including pages advertising 5,428 × 7,230 pixels.
+- No NYPL TIFF or GetArchive image bytes were acquired or inspected in this round.
+- No new calendar text, date, ganzhi, or physical-page transcription is approved.
+- The 1861 calendar remains **catalogued / derivative-image lead identified / primary image acquisition pending**.
+
+### Sources added in round 12
+- GetArchive record advertising 5,428 × 7,230: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-e09340
+- GetArchive alternate record advertising 5,428 × 7,230: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-752614
+- GetArchive record advertising 2,883 × 3,840: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-1f2599
+- NYPL official item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
