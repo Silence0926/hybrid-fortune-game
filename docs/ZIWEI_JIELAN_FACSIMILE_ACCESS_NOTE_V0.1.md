@@ -51,3 +51,46 @@ The listing establishes a publication/access route, not project possession or in
 ## Source
 
 - Xingqiao Network Bookstore, product record, ISBN 9789888317127: https://www.ncc.com.tw/books/goods.php?id=12865&to_cn=1
+
+## 2026-11-29 addendum — Publisher's own page and editorial-layer constraints
+
+The publisher's own product page was located:
+https://publish.sunyata.hk/product/972.html
+
+It explicitly distinguishes:
+- Upper volume: original-colour facsimile.
+- Lower volume: modern re-typeset and collated edition.
+- ISBN: 9789888317127.
+- Publication year: 2016.
+- The publisher page currently displays **out of stock**. This supersedes any older reseller listing that displayed one copy in stock; stock status is time-sensitive and must not be treated as guaranteed availability.
+
+The publisher states that the edited text was collated against the Xuybailu holdings of the Qing Wenchengtang *Ziwei Doushu Quanshu* and Qing Lianyuange *Ziwei Doushu Quanji*. It also says the collation notes differences without changing the Jielan main text.
+
+The online transcription's editorial statement supplies additional critical constraints:
+- An earlier Feng Yi draft combined material from Jielan, Quanshu, and Quanji; it is not a diplomatic transcription of Jielan.
+- The later Xinyitang edited text aimed to restore the Jielan base text.
+- Missing ending leaves were supplemented from the Lianyuange *Quanji*, with additions enclosed in square brackets.
+- Original variant characters were normalized to common forms without separate annotation.
+- Illegible, damaged, or faded characters are represented by □.
+- Some materials not present in Jielan (including named essays and formula sections) were supplemented from Quanshu and Quanji.
+- The transcription's punctuation is editorial and not a strict modern punctuation system.
+- The online text was revised again in March 2025.
+
+### Consequence for evidence handling
+
+The collated volume and online transcription are editorial witnesses, not substitutes for the original-colour facsimile. Any rule extracted from them must carry one of these statuses:
+1. `jielan_main_text_transcribed_editorially`
+2. `bracketed_supplement_from_quanji`
+3. `supplement_from_quanshu_or_quanji`
+4. `normalized_variant_character`
+5. `illegible_or_damaged_character`
+6. `editorial_punctuation_or_reconstruction`
+
+Do not count a supplemented passage as direct Jielan evidence. Do not infer the original printed glyph from a normalized transcription. The facsimile itself remains uninspected by this project.
+
+### Source links
+
+- Xinyitang publisher product page: https://publish.sunyata.hk/product/972.html
+- Xinyitang-edited online transcription and its editorial statement: https://tool.shixingji.club/library/ziweidoushujielan
+
+**Revised status:** official publisher listing verified; publisher currently marks the set out of stock; no project copy acquired; original facsimile pages not visually inspected; no rule approved.
