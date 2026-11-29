@@ -1185,3 +1185,70 @@ This closes the pending/queued status reported immediately after the commit.
 - NYPL legacy API: https://api.repo.nypl.org/
 - Google Play Books *Ziwei Doushu Jielan*: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
 - Aggregated Nanjing Library holding lead: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+
+---
+## Follow-up bibliographic collation — 2026-11-29 (round 5)
+
+### T. *Zhongguo guji shanben shumu* entry for the 1590 Wanli calendar: title and cyclical year clarified
+
+A fresh inspection of the digitized PDF of *中國古籍善本書目·子部* provides a readable catalogue description of the Wanli calendar sequence. The relevant block is headed “大明萬曆大統曆書目” and explicitly lists:
+
+- 大明萬曆十八年歲次庚寅大統曆一卷
+- 明萬曆刻本
+- Bottom notation: 二六五
+
+The immediately preceding and following entries are:
+- Wanli 16, 戊子 — 明萬曆刻本 — 二六四
+- Wanli 18, 庚寅 — 明萬曆刻本 — 二六五
+- Wanli 19, 辛卯 — 明萬曆刻本 — 二六六
+
+This is a useful correction to the earlier OCR ambiguity: in this catalogue block, the year is explicitly identified as 庚寅, not 戊寅. The sequence also places the target entry between Wanli 16 and Wanli 19.
+
+Important qualification:
+- The PDF's extracted visual description calls the bottom notation “編號” in its layout summary, but the precise bibliographic function of 二六五 has not been independently established.
+- It must not be treated as the National Library of China shelfmark, a Nanjing Library call number, or the page number of the 2007 facsimile compilation.
+- The exact direct catalogue entry and holding institution still require confirmation from the original *Zhongguo guji shanben shumu* print layout or an institutional catalogue.
+- The third-party aggregator's Nanjing Library holding statement remains a lead only.
+
+Source PDF:
+https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+Relevant extracted lines in the PDF text layer: 5003–5022 (Wanli calendar catalogue block).
+Additional search result reproducing the exact target title: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+
+### U. NYPL 1861 record: fresh catalogue recheck
+
+A fresh search result for the official NYPL record again confirms:
+- B-number b18005000
+- UUID 908e8c40-004e-0130-f94b-58d385a7bc34
+- Issued 1861
+- NYPL's rights statement is limited to its assessment under US law and explicitly does not determine copyright status in other countries.
+
+The official item page remains blocked with HTTP 403 through the current retrieval channel. This pass did not retrieve page images, capture UUIDs, or TIFF bytes. The earlier BookReader URL remains a verified route, not a verified readable facsimile.
+
+Source:
+https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+
+### V. *Ziwei Doushu Jielan*: preview metadata remains distinct from preview content
+
+A fresh Google Play Books result confirms the listing still exposes a “Free sample” / “免费试阅” control and identifies the 462-page 2016 ebook. Its description says the product contains an original-colour facsimile portion and a separately punctuated/rearranged text portion. Google Books also indexes “Selected pages” including Title Page and Table of Contents.
+
+This does not establish that the currently accessible free sample contains any particular selected page or rule section. No page image or sample range was inspected. The publisher's claim that this is the only surviving Ming-printed Ziwei text remains a publisher claim, not an independently completed census of surviving copies.
+
+Sources:
+- https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+- https://books.google.com/books/about/%E7%B4%AB%E5%BE%AE%E6%96%97%E6%95%B8%E6%8D%B7%E8%A6%BD_%E6%98%8E%E5%88%8A%E5%AD%A4%E6%9C%AC_%E5%8E%9F_%E5%BD%A9.html?hl=en&id=rZRcCwAAQBAJ&output=html_text
+
+### W. Evidence-state adjustments
+
+- The 1590 Wanli calendar's bibliographic title and cyclical year in *Zhongguo guji shanben shumu* are now classified as: catalogue entry text confirmed from digitized PDF.
+- The notation 二六五 remains classified as: catalogue notation uninterpreted.
+- The third-party Nanjing Library holding lead remains classified as: institutional holding unverified.
+- No original 1590 calendar leaf has been acquired; no daily ganzhi transcription is authorized.
+- NYPL BookReader availability remains classified as: official reader route confirmed, content unreadable.
+- Google Play sample remains classified as: sample control confirmed, sample content uninspected.
+
+### Sources added in round 5
+- *中國古籍善本書目·子部* digitized PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+- NYPL 1861 item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+- Google Play Books *Ziwei Doushu Jielan*: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
