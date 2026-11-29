@@ -327,3 +327,78 @@ This bibliography does not specify a Wanli 19 (1591) printing date. The 1591 dat
 
 - Digitized *Zhongguo Guji Shanben Shumu, Zibu*, section “大明萬曆大統曆書目,” including the Wanli 18 Gengyin entry: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
 - Relevant extracted catalogue lines: 5003–5016 in the opened PDF text.
+
+
+## 2026-11-29 Addendum — NYPL Collections API Authentication and Public Capture Sequence
+
+### Chinese
+
+#### A. 新版 Collections API 的凭证要求已从 NYPL 官方应用配置得到确认
+
+本轮检查 NYPL 官方公开源代码仓库 `NYPL/digital-collections` 的 QA 分支配置：
+
+- `.env.example` 将旧 Repo API 的 `AUTH_TOKEN` 与新版 Collections API 的 `COLLECTIONS_API_AUTH_TOKEN` 分开配置。
+- `COLLECTIONS_API_URL` 指向 `https://api-collections.nypl.org`（或 QA 环境）。
+- 同仓库的 `ENVIRONMENTVARS.md` 搜索索引说明：`COLLECTIONS_API_AUTH_TOKEN` 是 Collections API 的认证 token，由部署环境作为 GitHub repository secret 提供；QA 使用单独的 `QA_COLLECTIONS_API_AUTH_TOKEN`。
+- 官方 Dockerfile 将 `COLLECTIONS_API_AUTH_TOKEN` 作为部署构建参数并写入运行环境。
+
+因此，已确认新版 Collections API 并非可据 Swagger 页面存在就假定匿名可调用。我们当前没有 NYPL 的 API token，也没有 NYPL 内部 parameter store / repository secret 权限。此前 web reader 无法读取 API 响应，不能被当作“服务端拒绝”的证据；但现在已知道，若要执行官方应用所使用的认证查询，必须先取得相应凭证。不得尝试绕过认证，也不得猜测 token 或伪造请求头。
+
+**实际处理决定：**
+- 暂停对生产 Collections API 的认证查询，状态记为 `blocked_by_missing_authorized_token`。
+- 保留公开 Swagger 文档作为端点目录，不再把它误认为匿名访问接口。
+- 不向用户索要 NYPL 内部 token；这是馆方授权凭证，不应通过普通聊天收集。
+- 若未来能通过 NYPL 正式公开的研究者接口或馆方授权渠道取得访问权限，再继续 API 取证。
+
+#### B. 不依赖 capture UUID 的公开影像序号路线
+
+NYPL 官方元数据文档《URL Structure》明确规定：
+- 公开 Digital Collections item URL：`https://digitalcollections.nypl.org/items/{item UUID}`
+- 单张 capture 的公开 URL：`https://digitalcollections.nypl.org/items/{item UUID}?canvasIndex={capture sequence number}`
+- capture sequence 从 0 开始，并排除在 MMS 中被 suppress 的 captures。
+- capture UUID 本身不在 Digital Collections 前台公开显示；官方文档要求通过 DC Linker 进入 Metadata Management System，再从 Capture record 或 Capture Inventory 获取 UUID。
+
+这给 1861 年太平天国历书提供了一个独立于 API 的影像定位方法：如果新版 Digital Collections 前台可访问，可以逐个尝试公开的 `canvasIndex` 序号，记录每个页面对应的可见影像、版式与页码。**但当前尚未确认该 item 的新版前台页面在本工具环境中可读，也没有取得 capture 总数或任何实际 capture 图像。**不能把 URL 结构文档当成该项目 captures 已经可访问的证明。
+
+#### C. 1861 年 NYPL item 的 API 状态修订
+
+- 官方馆藏记录：UUID `908e8c40-004e-0130-f94b-58d385a7bc34`、Image ID `1707705`，已确认。
+- 新 API endpoint inventory：文档已确认。
+- 新 API token requirement：由 NYPL 官方应用配置确认。
+- 本项目可用的 API token：没有。
+- item detail / captures 响应：未取得。
+- public `canvasIndex` 影像：尚未读取。
+- capture UUID / count / sequence：尚未确认。
+
+### English
+
+#### A. Authentication requirement for the new Collections API
+
+The NYPL-maintained public source repository `NYPL/digital-collections` separates the legacy Repo API credential (`AUTH_TOKEN`) from the new Collections API credential (`COLLECTIONS_API_AUTH_TOKEN`). Its environment-variable documentation identifies the latter as the Collections API authentication token supplied through deployment secrets, with a separate QA token. The official Dockerfile also passes this credential into the deployed application environment.
+
+This confirms that the existence of a public Swagger page does not imply anonymous API access. This research session does not have an NYPL-issued token or access to NYPL's internal parameter store or repository secrets. A web-reader failure is not proof of a server-side denial, but authenticated retrieval cannot proceed without the authorized credential. No authentication bypass, guessed token, or fabricated authorization header will be attempted.
+
+Status: `blocked_by_missing_authorized_token`. The API query is paused pending an authorized access route.
+
+#### B. Public capture sequence route
+
+NYPL's official URL-structure documentation specifies public item URLs and capture URLs using `?canvasIndex={capture sequence number}`. Sequence numbers start at zero and exclude captures suppressed in the Metadata Management System. Capture UUIDs are not exposed on the public Digital Collections page; NYPL directs staff to use DC Linker and the Metadata Management System to retrieve them.
+
+This gives the 1861 item a possible public-viewer inspection route independent of API authentication. However, the current session has not confirmed that the target item's redesigned public page is readable, and has not retrieved any capture image, capture count, or sequence. The URL convention alone is not evidence that this item's images are currently accessible.
+
+#### C. Revised status for the 1861 NYPL item
+
+- Official item UUID and Image ID: confirmed.
+- New API endpoint inventory: documented.
+- New API authentication requirement: confirmed from NYPL-maintained application configuration.
+- Authorized API token available to this project: no.
+- Item detail / captures response: not obtained.
+- Public `canvasIndex` images: not yet inspected.
+- Capture UUIDs, count, and sequence: unresolved.
+
+### Sources added
+
+- NYPL Digital Collections application environment example: https://github.com/NYPL/digital-collections/blob/qa/.env.example
+- NYPL Digital Collections environment-variable documentation: https://github.com/NYPL/digital-collections/blob/qa/ENVIRONMENTVARS.md
+- NYPL Digital Collections deployment Dockerfile: https://github.com/NYPL/digital-collections/blob/qa/Dockerfile
+- NYPL metadata URL structure and capture sequence rules: https://nypl-research.github.io/metadata-documentation/dc/url-structure/
