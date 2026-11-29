@@ -200,3 +200,13 @@ Official archive documentation: https://www.digital.archives.go.jp/howto/helpKbu
 ## 15. 2026-11-29 — 《捷览》原（彩）色影印本出版渠道
 
 A publisher/bookseller listing was verified for the 2016 two-volume Xinyitang publication, ISBN 9789888317127, comprising an original-colour facsimile and a separate collated text. This supersedes earlier wording that no complete facsimile publication route had been identified. It does **not** establish that the project has acquired or inspected the book, nor that a free complete digital scan is available. Register the facsimile and edited text as separate evidence objects; page-level collation remains pending. Details and limits: `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md`.
+
+## 16. 2026-11-29 — Publisher primary listing and editorial-layer warning
+
+The publisher's own page confirms the two-volume structure: upper volume is the original-colour facsimile; lower volume is a modern re-typeset/collated text. The publisher page currently shows out of stock, superseding older reseller stock snapshots. Official publisher page: https://publish.sunyata.hk/product/972.html
+
+The online transcription's editorial statement clarifies that an earlier Feng Yi draft combined Jielan, Quanshu, and Quanji material; the later edition supplements missing ending leaves from the Lianyuange Quanji in square brackets, normalizes variant characters without separate annotation, marks illegible/damaged characters with □, and supplements some non-Jielan sections from Quanshu/Quanji. Punctuation is editorial; the transcription was revised in March 2025.
+
+Therefore the edited text is an editorial witness, not a diplomatic transcription. Record supplements, normalized glyphs, illegible characters, and editorial punctuation separately. No original-colour facsimile leaf has yet been visually inspected by this project; no Zi Wei rule is approved on this basis.
+
+Details: `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md`.
