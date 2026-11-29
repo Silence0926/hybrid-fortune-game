@@ -553,3 +553,43 @@ The marker 二六五 can be recorded as the marker printed beneath/associated wi
 This bibliographic entry supports the existence of a catalogue description for the title and a Ming Wanli imprint. It does not independently confirm the current physical holding, identity of a particular Nanjing Library copy, or access to its original images. Page-image-level verification remains pending.
 
 Source PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
+
+
+---
+
+## 2026-11-29 Addendum — NYPL API retirement clarified against current Collections API
+
+### 中文
+
+本轮重新核对 NYPL 官方旧 Repo API 首页。页面现明确声明：旧 Repo API 自 **2026-08-01** 起停用，并写明 **“No public API replacement is planned at this time.”** 旧 API 页面仍保留注册/认证说明，但这些说明只适用于旧服务，不能自动套用到新服务。
+
+与此同时，NYPL 当前 Collections API Swagger 页面（`https://api-collections.nypl.org/docs`）仍公开列出 `/search`、`/items/{uuid}`、`/captures` 和 `/captures/{uuid}/metadata` 等端点。NYPL 官方应用仓库的环境配置另显示，NYPL 自己的应用会使用 `COLLECTIONS_API_AUTH_TOKEN`，并从参数存储或团队成员处取得凭证。该事实说明至少其内部/应用集成环境使用授权 token；但它本身不足以证明所有新 API 请求都要求相同认证，也不足以证明该 API 是面向公众开放的替代服务。
+
+因此，项目将 API 状态精确记录为：
+- Legacy Repo API: officially retired from 2026-08-01; NYPL says no public API replacement is planned.
+- New Collections API: endpoint documentation publicly visible.
+- New API authentication/access policy: not fully established from public evidence; NYPL application configuration demonstrates token use in its own integration.
+- Target item/capture resolved through new API: not confirmed.
+- Official image bytes downloaded: no.
+
+**研究决策：** 不再把新 Collections API 描述为“旧公开 API 的公开替代品”；不猜测参数或凭证，不尝试绕过认证。继续优先检查 NYPL 官方 item viewer/download 页面及有明确来源链的图像文件。若必须访问受限 API，需通过 NYPL 正式授权渠道取得访问说明/凭证。
+
+### English
+
+A fresh check of NYPL's official legacy Repo API homepage confirms that the legacy service was discontinued on **1 August 2026** and states: **“No public API replacement is planned at this time.”** The page still contains registration and authentication instructions, but those belong to the legacy service and must not automatically be applied to the newer service.
+
+NYPL's current Collections API Swagger page (`https://api-collections.nypl.org/docs`) publicly lists endpoints including `/search`, `/items/{uuid}`, `/captures`, and `/captures/{uuid}/metadata`. Separately, the environment configuration in NYPL's official application repository shows that NYPL's own application uses `COLLECTIONS_API_AUTH_TOKEN`, with credentials obtained from a parameter store or a teammate. This demonstrates token use in that application/integration context; it does not, by itself, prove that every new API request has the same authentication requirement or that the service is a public replacement for the retired API.
+
+The project's precise status is therefore:
+- Legacy Repo API: officially retired from 2026-08-01; NYPL states that no public API replacement is planned.
+- New Collections API: endpoint documentation is publicly visible.
+- New API authentication/access policy: not fully established from public evidence; NYPL application configuration demonstrates token use in its own integration.
+- Target item/capture resolved through the new API: not confirmed.
+- Official image bytes downloaded: no.
+
+**Research decision:** Do not describe the new Collections API as a public replacement for the retired public API. Do not guess parameters or credentials or attempt to bypass authentication. Continue prioritising the official NYPL item viewer/download route and image files with a verifiable provenance chain. If restricted API access is necessary, obtain access instructions or credentials through NYPL's authorised channels.
+
+### Sources
+- NYPL legacy Repo API retirement notice: https://api.repo.nypl.org/
+- NYPL current Collections API Swagger: https://api-collections.nypl.org/docs
+- NYPL application environment example: https://github.com/NYPL/digital-collections/blob/main/.env.example
