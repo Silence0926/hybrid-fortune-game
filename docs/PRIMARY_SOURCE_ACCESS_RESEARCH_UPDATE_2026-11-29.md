@@ -325,5 +325,5 @@ This bibliography does not specify a Wanli 19 (1591) printing date. The 1591 dat
 
 ### Source added
 
-- Digitized *Zhongguo Guji Shanben Shumu, Zibu*, section “大明萬曆大統曆書目,” including the Wanli 18 Gengyin entry: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E本書目_%E5%AD%90%E部_2.pdf
+- Digitized *Zhongguo Guji Shanben Shumu, Zibu*, section “大明萬曆大統曆書目,” including the Wanli 18 Gengyin entry: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
 - Relevant extracted catalogue lines: 5003–5016 in the opened PDF text.
