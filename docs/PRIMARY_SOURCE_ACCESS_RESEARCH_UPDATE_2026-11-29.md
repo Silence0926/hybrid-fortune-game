@@ -402,3 +402,93 @@ This gives the 1861 item a possible public-viewer inspection route independent o
 - NYPL Digital Collections environment-variable documentation: https://github.com/NYPL/digital-collections/blob/qa/ENVIRONMENTVARS.md
 - NYPL Digital Collections deployment Dockerfile: https://github.com/NYPL/digital-collections/blob/qa/Dockerfile
 - NYPL metadata URL structure and capture sequence rules: https://nypl-research.github.io/metadata-documentation/dc/url-structure/
+
+
+---
+
+## 2026-11-29 research addendum: facsimile acquisition route and image-derivative identity
+
+### 中文
+
+#### 1. 《紫微斗數捷覽》：出版社页面重新可见库存
+
+重新检查心一堂出版社正式商品页：
+
+- 书名：《紫微斗數捷覽（明刊孤本）[原(彩)色本]附點校本》上下册。
+- ISBN：9789888317127；出版时间：2016；两册共436页。
+- 上册明确标为“古籍影印（原彩色本）”；下册为现代重排点校本。
+- 页面当前显示“有货”。这是本次检索时的网页状态，不代表库存长期稳定，也不代表数字版可下载。
+- 出版社说明称，上册保留底本原貌；部分页面原始印刷不清，出版社没有主观描改。下册则在点校稿基础上，参照《紫微斗數全書》《紫微斗數全集》校注、重排并添加断句标点。
+
+研究影响：
+1. 已找到明确的出版社实体原彩影印本获取渠道；不再把“完全找不到影印本”作为当前状态。
+2. 取得上册后，才可以开始以影印页为主证据的逐页校勘。
+3. 下册可作为编辑校注的辅助参照，不能代替上册，也不能把下册整理文字回写成原刊原文。
+4. 当前尚未取得实体书或完整扫描，因此原刊逐页校勘仍为 pending，任何紫微规则不得标记为已由原刊验证。
+
+出版社页面：https://publish.sunyata.hk/product/972.html
+
+#### 2. 1861 年 NYPL 太平天国历书：官方页面下载选项与第三方图像分级
+
+NYPL 官方 item 页面当前被搜索索引呈现的下载菜单包含 760px、1600px、2560px、Original 和 High Res（TIF format）选项。官方 item 身份仍以 NYPL 记录为准：Image ID 1707705、UUID 908e8c40-004e-0130-f94b-58d385a7bc34。本次网页读取器打开旧版 item 页面返回 403，因此这里只能记录官方页面索引所显示的下载选项；本次没有成功下载原始 TIFF，也没有检查其字节、页序或影像内容。
+
+GetArchive 页面出现了多个尺寸不同的相关媒体记录，例如 2883×3840 和 5428×7230。GetArchive 自身说明其网站由 GetArchive/PICRYL 开发，并非 NYPL 开发或背书。因此：
+- 这些尺寸只证明第三方页面列出了相应图像派生版本。
+- 不能据此认定它们是 NYPL 当前官方原始 TIFF，也不能假设不同尺寸记录一定对应同一张 capture。
+- 需要逐一建立第三方媒体记录 ID、来源链接、图像尺寸、文件哈希、可见页码和与 NYPL item/canvas 的对应关系。
+- 在取得并核对具体图像前，之前从低分辨率缩略图读出的零散日干支仍只属于临时观察记录，不是正式转录。
+
+NYPL item：https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+第三方媒体记录示例：https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-e09340
+
+#### 3. 1590 年《大明萬曆十八年歲次庚寅大統曆》：南京图书馆线索未升级为独立馆藏核验
+
+再次检索仍可找到第三方古籍书目聚合页，称同名一卷本馆藏于南京图书馆，并标注其书目来源为《中国古籍善本书目》。该页面明确声明其栏目只提供馆藏线索，不代表提供影印。当前未找到南京图书馆可直接核验的馆藏记录、索书号或原书影像。
+
+因此，现阶段不能把这一页面计作南京图书馆官方目录的直接核验，也不能把它与国家图书馆目录中的 FB.108.15(7) 合并为同一副本。两者是否为不同馆藏副本、是否存在版本差异，仍待正式目录记录或实物信息裁定。
+
+第三方线索：https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+
+### English
+
+#### 1. Ziwei Doushu Jielan: publisher page currently lists the facsimile set as in stock
+
+The publisher's product page was rechecked:
+- Title: Ziwei Doushu Jielan (Ming-imprint rare edition), original-colour facsimile with collated edition, two volumes.
+- ISBN: 9789888317127; publication year: 2016; 436 pages across two volumes.
+- Volume 1 is explicitly described as a full-colour facsimile; Volume 2 is a modern reset and punctuated/collated text.
+- The page currently displays “in stock”. This is a time-specific page state, not a guarantee of continuing stock and not evidence of a downloadable digital edition.
+- The publisher says the facsimile preserves the source's condition, including areas where the original printing is unclear. The modern volume incorporates editorial collation against Ziwei Doushu Quanshu and Ziwei Doushu Quanji, with modern layout and punctuation.
+
+Research consequence: a concrete publisher acquisition route now exists for the original-colour facsimile. However, no physical copy or complete scan has yet been obtained. Page-by-page collation against the facsimile remains pending; no Ziwei rule is approved as verified from the original imprint.
+
+Publisher: https://publish.sunyata.hk/product/972.html
+
+#### 2. 1861 NYPL Taiping calendar: official download menu versus third-party derivatives
+
+The indexed NYPL item page displays download choices for 760px, 1600px, 2560px, Original, and High Res (TIF). The authoritative item identity remains NYPL Image ID 1707705, UUID 908e8c40-004e-0130-f94b-58d385a7bc34. The page reader returned HTTP 403 when opened in this session, so these options are recorded as visible in the official page's indexed representation only. No original TIFF was downloaded or inspected in this research pass.
+
+Several GetArchive media records list different image dimensions, including 2883×3840 and 5428×7230. GetArchive states that its website is developed by GetArchive/PICRYL and is not developed or endorsed by NYPL. These are third-party derivative records, not proof of access to NYPL's current original TIFF. Different dimension records must not be presumed to represent the same capture without page-level matching.
+
+The earlier day-stem-branch readings from low-resolution thumbnails remain provisional observations, not an approved transcription.
+
+NYPL item: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
+Third-party media example: https://nypl.getarchive.net/amp/media/tai-ping-tian-guo-xin-you-shi-yi-nian-xin-li-ban-xing-tian-xia-e09340
+
+#### 3. 1590 Ming calendar: Nanjing Library lead remains unverified
+
+A third-party bibliographic aggregator continues to report a one-volume copy at Nanjing Library and attributes the catalogue lead to Zhongguo Guji Shanben Shumu. The aggregator explicitly says it provides collection leads, not facsimiles. No directly verifiable Nanjing Library catalogue record, shelfmark, or original image was located in this pass.
+
+This lead cannot be counted as direct verification from Nanjing Library, nor merged with the National Library of China's FB.108.15(7) as the same physical copy. Whether these represent separate copies or variant editions remains unresolved.
+
+Third-party lead: https://www.guoxuedashi.com/shumu/gj-1919658yz.html
+
+### Status changes
+
+| Source track | Previous status | Current status |
+|---|---|---|
+| Jielan original-colour facsimile | Facsimile access route unclear | Publisher acquisition route identified; physical copy/scan still not acquired |
+| 1861 NYPL calendar | Official image bytes not acquired | Official page's download menu identified in indexed record; original bytes still not acquired |
+| 1861 GetArchive images | Third-party thumbnails/records | Multiple derivative dimensions identified; capture identity and file provenance still unresolved |
+| 1590 Ming calendar | Nanjing Library third-party lead | Rechecked; still no direct Nanjing Library catalogue/image verification |
+
