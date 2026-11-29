@@ -1416,3 +1416,64 @@ Sources:
 - Academia Sinica Fu Ssu-nien Library, 子部—曆算類: https://dap.ihp.sinica.edu.tw/digitization/41/
 - NYPL 1861 calendar: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
 - Library of Congress / National Central Library, *Ge jie zhi yan*: https://www.loc.gov/item/2021666532/
+
+
+---
+## Bibliographic disambiguation and primary-source route — 2026-11-29 (round 9)
+
+### AH. Important distinction: two institutional records for the same title are not the same physical witness
+
+A cross-check exposed a bibliographic distinction that must be preserved:
+
+1. **National Central Library (Taiwan), 《革節巵言五卷》**
+   - Official record identifies (明)戴庭槐 as author and (明)徐楚 as preface author.
+   - Edition: 明萬曆間(1573–1620)刊本.
+   - Call number: 305.3 06276; accession: rarecatx0534723; book no. 06276.
+   - Physical description in the catalogue: 9 lines per page, 19 characters per line, small double lines, single column, white mouth, single white fish-tail; book title at top of the central fold and engravers' names at bottom.
+   - The catalogue notes microfilm (有微捲) and provides an “進入影像瀏覽” entry. This is an access lead, not proof that the full image viewer is accessible anonymously in the present research environment.
+   - Official record: https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=1d73577ace1e4debbdccfc3ab5481297fDE3MjU1OA2.Hrw1XW9tQQtAzeRLJOzVpZ8g_4oFBsTTRk8QKoylDS0_
+
+2. **Library of Congress / World Digital Library partner item**
+   - LOC item 2021666532 presents the National Central Library copy as a Wanli-period printed edition, five juan in two volumes; the LOC description says the digital presentation includes two prefaces and juan 1–2.
+   - LOC's description notes the 1576 Wanli 4 preface by Xu Chu and describes calendrical material including Da Tong Li, the 24 solar terms, new moons, and month-start calculation.
+   - LOC page-level resource records include https://www.loc.gov/resource/gdcwdl.wdl_18724_001/?sp=2 and https://www.loc.gov/resource/gdcwdl.wdl_18724_002/?sp=33 . The current web access channel returned 403 when opening the page image, so no page image was inspected in this round.
+   - Item record: https://www.loc.gov/item/2021666532/
+
+3. **Academia Sinica Fu Ssu-nien Library, 《革節巵言一卷》**
+   - This is a separate catalogue entry: barcode 174811, described as (清)戴庭槐著, manuscript (鈔本), marked digitized.
+   - It must not be conflated with the National Central Library's five-juan Wanli printed edition. Same author/title family does not establish identical text, edition, or physical witness.
+   - Official list: https://dap.ihp.sinica.edu.tw/digitization/41/
+
+The previous round's broad wording that placed “Ge jie zhi yan” under the Wanli printed witness should be read specifically as the National Central Library / LOC item. The Fu Ssu-nien Library entry is a different Qing manuscript record.
+
+### AI. Scholarly context located: 2024 study on Ge jie zhi yan and Ming daily almanacs
+
+A 2024 article in *Journal of Chinese Science and Technology History* (vol. 45, no. 3, pp. 411–422), by Cheng Qiuxia, Chu Longfei, and Shi Yunli, is titled “戴庭槐《革节卮言》与明代日用历书的知识影响”. Its abstract characterizes the work as a calendrical treatise intended to connect Yi learning and calendrical knowledge, covering “天地七政”, “四时气候”, and “历术闰法”; it also reports correspondences with Ming daily almanacs and notes Dai's criticism of almanac taboos and avoidances.
+
+This is modern scholarly interpretation, not a substitute for the primary text. It supplies a targeted reading framework for comparing the treatise with actual Ming almanacs, without treating every theoretical statement as an official calendrical rule.
+
+Article record: https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/24ada31b68068b4ee62080301b0b1f19
+
+### AJ. Fu Ssu-nien digital library route clarified
+
+The Fu Ssu-nien Library Digital Archives Project's database page explicitly states that its Rare Books Database provides bibliographic search and full-text image browsing for digitized rare books. The “善本古籍資料庫” link leads to https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330= . Its landing page exposes an integrated search form with fields for title, creator, edition description, accession number, shelving control number, call number, and physical format.
+
+This is a stronger acquisition route than relying only on the public digitization-status list. The list's barcode values (e.g. 175999–176001) are useful candidate identifiers, but the database's accession-number field may use a different identifier scheme; do not assume the barcode can be entered directly without checking the interface instructions. The web text extraction could not submit the form or verify result records, so the digitized images for those items remain uninspected.
+
+Official database landing page: https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
+Official database overview: https://dap.ihp.sinica.edu.tw/database/
+
+### AK. Updated evidence states
+
+- NCL Wanli-period 《革節巵言五卷》: official institutional catalogue record and edition description confirmed; microfilm note and image-viewer entry visible; image contents not inspected.
+- LOC/WDL copy: bibliographic description and partial digital presentation confirmed; direct image page access blocked in this web session; no image-level collation performed.
+- Fu Ssu-nien 《革節巵言一卷》: separate Qing manuscript record, not the NCL Wanli imprint.
+- 2024 article: useful modern scholarly framework; not primary evidence.
+- Fu Ssu-nien Rare Books Database: official full-text image-browsing portal located; search form not submitted and no candidate almanac images acquired.
+- 1590 Wanli 18 calendar: still no direct image acquired; page number 285 remains inferred pending printed-page inspection.
+
+### Sources added in round 9
+- National Central Library, 《革節巵言五卷》 official record: https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=1d73577ace1e4debbdccfc3ab5481297fDE3MjU1OA2.Hrw1XW9tQQtAzeRLJOzVpZ8g_4oFBsTTRk8QKoylDS0_
+- Library of Congress, *Ge jie zhi yan*: https://www.loc.gov/item/2021666532/
+- Fu Ssu-nien Rare Books Database: https://ihparchive.ihp.sinica.edu.tw/ihpkmc/ihpkm_op?!!FUNC330=
+- Cheng Qiuxia, Chu Longfei, and Shi Yunli, 2024 article: https://zgks.cbpt.cnki.net/portal/journal/portal/client/paper/24ada31b68068b4ee62080301b0b1f19
