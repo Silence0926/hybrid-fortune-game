@@ -248,3 +248,8 @@ This makes the electronic text useful for locating and comparing passages such a
 
 The third-party facsimile reader describes its 266 images as the complete two-booklet image set from the National Archives item, while also stating that it has not yet completed page-by-page collation or reconstructed original foliation. Its page number is an image sequence number, not the original leaf number:
 https://sndmp.com/library/quanshu/scan
+
+
+## 9. Correction — 2026-11-29: Jielan facsimile publication route identified
+
+The earlier statement that a complete original facsimile route had not been identified is superseded. A 2016 Xinyitang two-volume publication is listed as containing an original-colour facsimile plus a separate collated text (ISBN 9789888317127). This is a publication listing, not proof that this project has acquired or visually inspected the volume. It also does not establish free online access. See `docs/ZIWEI_JIELAN_FACSIMILE_ACCESS_NOTE_V0.1.md` for metadata and evidence boundaries.
