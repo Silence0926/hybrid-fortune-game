@@ -1252,3 +1252,37 @@ Sources:
 - *中國古籍善本書目·子部* digitized PDF: https://upload.wikimedia.org/wikipedia/commons/f/f1/SSID-13990656_%E4%B8%AD%E5%9C%8B%E5%8F%A4%E7%B1%8D%E5%96%84%E6%9C%AC%E6%9B%B8%E7%9B%AE_%E5%AD%90%E9%83%A8_2.pdf
 - NYPL 1861 item record: https://old-digitalcollections.nypl.org/items/6d7f2f1d-b7e1-ae9f-e040-e00a180648de
 - Google Play Books *Ziwei Doushu Jielan*: https://play.google.com/store/books/details?id=rZRcCwAAQBAJ
+
+---
+## Follow-up URL scheme check — 2026-11-29 (round 6)
+
+### X. NYPL Digital Collections URL migration: legacy and preferred routes distinguished
+
+NYPL's current metadata documentation states that Digital Collections URL structures changed with the 2025 redesign. It recommends the preferred item URL form:
+https://digitalcollections.nypl.org/items/{item UUID}
+
+For the 1861 calendar UUID 908e8c40-004e-0130-f94b-58d385a7bc34, the preferred URL is therefore:
+https://digitalcollections.nypl.org/items/908e8c40-004e-0130-f94b-58d385a7bc34
+
+The current documentation also specifies capture-page URLs as:
+https://digitalcollections.nypl.org/items/{item UUID}?canvasIndex={capture sequence number}
+
+Capture sequence numbers begin at zero and exclude captures suppressed in NYPL's Metadata Management System. Capture UUIDs are not exposed in the public Digital Collections interface; NYPL directs users to DC Linker / the Metadata Management System to obtain them.
+
+The new preferred item URL was tested through the current retrieval channel but was not accessible (tool-level fetch error). The legacy old-digitalcollections item URL also remains HTTP 403 in this channel. Thus the URL migration clarifies the correct canonical form but does not resolve actual image access.
+
+Do not guess canvasIndex values or capture UUIDs. No target capture order has yet been confirmed.
+
+Source:
+https://nypl-research.github.io/metadata-documentation/dc/url-structure/
+
+### Y. NYPL access-state correction
+
+- Old URL: legacy item route, HTTP 403 in this retrieval channel.
+- New URL: preferred 2025-redesign item route, not accessible in this retrieval channel.
+- Old /book BookReader route: indexed/known, but page content not visually inspected.
+- Capture URL scheme: officially documented, but no sequence number has been established for this item.
+- Capture UUID: not publicly displayed; requires NYPL MMS/DC Linker route.
+- Image bytes: not acquired.
+
+This separates a URL-documentation discovery from successful access to the underlying item.
