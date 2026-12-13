@@ -1,6 +1,6 @@
 # Research Corpus Index / 研究资料总索引
 
-**Snapshot:** 2026-11-29 (Chinese Almanac research baseline added)  
+**Snapshot:** 2026-12-13  
 **Project:** Hybrid Fortune & Destiny Simulation Game
 
 ## 1. Scope and system map / 项目范围与系统地图
@@ -13,11 +13,11 @@ The product brings together five independent knowledge/calculation domains: BaZi
 
 | Domain / 领域 | Material preserved / 已保存资料 | Maturity / 成熟度 | Production status / 生产状态 |
 |---|---|---|---|
-| BaZi / 八字 | Convention baseline; calendar/JDN/day-cycle/solar-term code and tests; 1590 Ming and 1861 Taiping source dossiers; validation map. / 规则基线、历法/JDN/干支日/节气代码与测试、1590明历及1861太平天国历书档案、验证地图。 | Substantial working corpus; primary witness verification incomplete. / 已有较完整研究资料，原始文献核验未完成。 | Gated where evidence and edge cases remain unresolved. / 未解决证据与边界问题的部分仍受限制。 |
-| Zi Wei Dou Shu / 紫微斗数 | Jielan textual witnesses; source register; provisional rule extraction and comparison; governance. / 《捷览》文本见证、来源登记、暂定规则提取与比较、治理文件。 | Research framework and secondary comparison; original facsimile not inspected page-by-page. / 已有研究框架与二手比较，原刻影像尚未逐页检查。 | No school profile approved; production chart disabled. / 未批准门派配置，生产排盘关闭。 |
-| I Ching / 易经 | Zhouyi textual history, manuscript witnesses, casting architecture, source register. / 《周易》文本史、出土文本见证、起卦架构及来源登记。 | Research baseline; casting method/text edition pending. / 已建立研究基线，起卦方法与文本版本待定。 | Separate user-triggered workflow; not part of daily score. / 独立用户触发流程，不纳入每日评分。 |
-| Chinese Almanac / 通书 | Historical calendar layers, Datong institutional context, Xieji Bianfang Shu text structure, modern astronomical calendar distinctions, regional/edition boundaries, proposed data model. / 历史历法层次、大统历制度背景、《协纪辨方书》文本结构、现代天文历法差异、地区与版本边界、建议数据模型。 | Bilingual research baseline; original page collation, target edition, licensing, and ruleset remain unresolved. / 已建立双语研究基线；原页校勘、目标版本、许可与规则集仍待解决。 | `not_implemented`; no yi/ji output approved. / 保持 `not_implemented`，未批准宜忌输出。 |
-| Western Astrology / 西方占星 | Independent engine scaffold. / 独立引擎骨架。 | Research corpus not yet populated to the same depth. / 研究资料尚未达到其他领域的深度。 | Production rules not approved. / 生产规则未获批准。 |
+| BaZi / 八字 | Convention baseline; calendar/JDN/day-cycle/solar-term code and tests; 1590 Ming and 1861 Taiping source dossiers; validation map. | Substantial working corpus; primary witness verification incomplete. | Gated where evidence and edge cases remain unresolved. |
+| Zi Wei Dou Shu / 紫微斗数 | Jielan textual witnesses; source register; provisional rule extraction and comparison; governance. | Research framework and secondary comparison; original facsimile not inspected page-by-page. | No school profile approved; production chart disabled. |
+| I Ching / 易经 | Zhouyi textual history, manuscript witnesses, casting architecture, source register. | Research baseline; casting method/text edition pending. | Separate user-triggered workflow; not part of daily score. |
+| Chinese Almanac / 通书 | Historical calendar layers, Datong institutional context, Xieji Bianfang Shu text structure, modern astronomical calendar distinctions, regional/edition boundaries, proposed data model. | Bilingual research baseline; original page collation, target edition, licensing, and ruleset remain unresolved. | `not_implemented`; no yi/ji output approved. |
+| Western Astrology / 西方占星 | Independent engine scaffold; new historical foundations dossier on Hellenistic astrology and tropical/sidereal zodiac distinction. | Initial bilingual historical baseline; primary text editions, ephemeris decisions and technique comparison remain open. | Production rules not approved; tropical zodiac remains the confirmed project default. |
 
 ## 3. Subject dossiers / 专题档案
 
@@ -32,7 +32,7 @@ The product brings together five independent knowledge/calculation domains: BaZi
 ### I Ching / 易经
 - [Zhouyi textual history and engine research](primary-sources/iching/ZHOUYI_TEXTUAL_HISTORY_AND_ENGINE_RESEARCH.md)
 - [I Ching source register](primary-sources/iching/ICHING_SOURCE_REGISTER.csv)
-- Current engine remains `not_implemented`; casting method and text edition are not approved. / 当前引擎保持 `not_implemented`，起卦方法与文本版本未获批准。
+- Current engine remains `not_implemented`; casting method and text edition are not approved.
 
 ### Zi Wei Dou Shu / 紫微斗数
 - [Textual witnesses and editorial layers](primary-sources/ziwei/JIELAN_TEXTUAL_WITNESSES.md)
@@ -43,21 +43,21 @@ The product brings together five independent knowledge/calculation domains: BaZi
 ### Chinese Almanac / 中国历书与通书
 - [Chinese Almanac historical layers, computation, and engine boundaries](primary-sources/almanac/CHINESE_ALMANAC_RESEARCH_V0.1.md)
 - [Chinese Almanac bilingual source register](primary-sources/almanac/CHINESE_ALMANAC_SOURCE_REGISTER.csv)
-- Current engine: `packages/engines-almanac/src/index.ts` returns `not_implemented`; no regional edition or licensed/versioned dataset is configured. / 当前引擎返回 `not_implemented`，尚未配置地区版本或获许可、可版本化的数据集。
+- Current engine remains `not_implemented`; no regional edition or licensed/versioned dataset is configured.
 
-### Ming calendrical knowledge / 明代历算知识
-- [Ge Jie Zhi Yan dossier](historical-context/ming-calendar/GEJIE_ZHIYAN_DOSSIER.md)
+### Western Astrology / 西方占星
+- [Western Astrology Historical Foundations V0.1](primary-sources/astrology/WESTERN_ASTROLOGY_HISTORICAL_FOUNDATIONS_V0.1.md)
 
 ## 4. Research evidence labels / 研究证据标签
 
-- `PRIMARY-IMAGE-VERIFIED`: original/facsimile page image inspected and identified. / 已检查并确认原件或影印页图像。
-- `PRIMARY-CATALOGUE-VERIFIED`: institutional catalogue inspected; text itself may not have been viewed. / 已检查机构目录，但未必看过正文。
-- `PUBLISHER-DESCRIPTION`: publisher description only. / 仅出版社描述。
-- `SECONDARY-SOURCE`: modern scholarship or editorial study. / 现代学术研究或编辑研究。
-- `DERIVATIVE-MIRROR`: third-party image/text mirror. / 第三方镜像。
-- `MODERN-RECONSTRUCTION`: modern calculation or reconstructed table. / 现代计算或重建表格。
-- `INFERENCE`: reasoned but unverified interpretation. / 有依据但尚未核实的推论。
-- `UNVERIFIED`: lead not adequately checked. / 尚未充分检查的线索。
+- `PRIMARY-IMAGE-VERIFIED`: original/facsimile page image inspected and identified.
+- `PRIMARY-CATALOGUE-VERIFIED`: institutional catalogue inspected; text itself may not have been viewed.
+- `PUBLISHER-DESCRIPTION`: publisher description only.
+- `SECONDARY-SOURCE`: modern scholarship or editorial study.
+- `DERIVATIVE-MIRROR`: third-party image/text mirror.
+- `MODERN-RECONSTRUCTION`: modern calculation or reconstructed table.
+- `INFERENCE`: reasoned but unverified interpretation.
+- `UNVERIFIED`: lead not adequately checked.
 
 ## 5. Reading and promotion rule / 阅读与晋升规则
 
