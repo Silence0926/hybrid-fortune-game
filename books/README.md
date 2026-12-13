@@ -4,5 +4,6 @@
 
 ## 第一卷：西方占星的历史基础
 1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
+2. [第二章　黄道、时间与天球坐标：星盘如何把天空转化为可计算的结构](volume-01-foundations/chapter-02-zodiac-time-and-coordinate-systems.md)
 
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
