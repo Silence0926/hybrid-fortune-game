@@ -38,3 +38,5 @@
 18. [第十八章　问事占星与提问时刻：Interrogational传统的历史和方法](volume-01-foundations/chapter-18-interrogational-horary-astrology.md)
 
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
+
+19. [第十九章　医学占星与身体理论：黄道人体、行星体质和历史医学](chapter-19-medical-astrology-and-body-theory.md)
