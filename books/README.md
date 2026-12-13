@@ -47,3 +47,4 @@
 
 22. [第二十二章　占星图式与手稿视觉文化：星象知识如何被绘制、阅读和传承](volume-01-foundations/chapter-22-astrological-diagrams-and-manuscript-visualization.md)
 23. [第二十三章　政治占星与宫廷权力：君主、预言和风险治理](volume-01-foundations/chapter-23-political-astrology-and-courtly-power.md)
+24. [第二十四章　占星术与印刷文化：历书、预言和大众知识](volume-01-foundations/chapter-24-astrology-print-culture-and-almanacs.md)
