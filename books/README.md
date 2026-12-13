@@ -44,3 +44,5 @@
 20. [第二十章　古代气象占星与天气历：恒星出没、季节知识和预测实践](chapter-20-astrometeorology-and-weather-calendars.md)
 
 21. [第二十一章　天文表、星历与占星计算：从数学模型到实际判断](volume-01-foundations/chapter-21-astronomical-tables-and-ephemerides.md)
+
+22. [第二十二章　占星图式与手稿视觉文化：星象知识如何被绘制、阅读和传承](volume-01-foundations/chapter-22-astrological-diagrams-and-manuscript-visualization.md)
