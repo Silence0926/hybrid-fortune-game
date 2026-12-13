@@ -31,4 +31,7 @@
 15. [第十五章　从希腊化世界到阿拉伯语学术：占星知识的翻译、保存与再创造](volume-01-foundations/chapter-15-translation-and-transmission-of-astrology.md)
 
 
+16. [第十六章　择时占星与行动的开端：Katarchic传统、文本证据和时间判断](volume-01-foundations/chapter-16-electional-astrology-and-katarchic-practice.md)
+
+
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
