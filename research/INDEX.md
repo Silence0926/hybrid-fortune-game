@@ -48,6 +48,7 @@ The product brings together five independent knowledge/calculation domains: BaZi
 ### Western Astrology / 西方占星
 - [Western Astrology Historical Foundations V0.1](primary-sources/astrology/WESTERN_ASTROLOGY_HISTORICAL_FOUNDATIONS_V0.1.md)
 - [AST-HOUSES-001 — Hellenistic Horoscopic Places and House Systems](primary-sources/astrology/AST-HOUSES-001_HOROSCOPIC_PLACES_AND_HOUSE_SYSTEMS.md)
+- [AST-TRANS-001 — Dunhuang P.4071, Yusi Jing, and Astral Knowledge in Tang–Song Eurasia](primary-sources/astrology/AST-TRANS-001_DUNHUANG_P4071_AND_YUSI_JING.md)
 
 ## 4. Research evidence labels / 研究证据标签
 
