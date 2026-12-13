@@ -5,12 +5,9 @@
 ## 第一卷：西方占星的历史基础
 1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
 2. [第二章　黄道、时间与天球坐标：星盘如何把天空转化为可计算的结构](volume-01-foundations/chapter-02-zodiac-time-and-coordinate-systems.md)
-
 3. [第三章　古典占星中的七曜：行星性质、尊贵体系与传统变化](volume-01-foundations/chapter-03-the-seven-planets-and-essential-dignities.md)
-
 4. [第四章　十二宫位的形成：古典占星中的位置、地平与宫位系统](volume-01-foundations/chapter-04-the-twelve-places-and-house-systems.md)
-
-
-1. [第五章　古典占星中的相位与可见性：几何关系、光线与行星状态](volume-01-foundations/chapter-05-aspects-configurations-and-planetary-visibility.md)
+5. [第五章　古典占星中的相位与可见性：几何关系、光线与行星状态](volume-01-foundations/chapter-05-aspects-configurations-and-planetary-visibility.md)
+6. [第六章　逆行、速度与行星相位：古典占星中的运动状态](volume-01-foundations/chapter-06-retrogradation-speed-and-planetary-phases.md)
 
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
