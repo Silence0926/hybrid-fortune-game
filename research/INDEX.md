@@ -47,6 +47,7 @@ The product brings together five independent knowledge/calculation domains: BaZi
 
 ### Western Astrology / 西方占星
 - [Western Astrology Historical Foundations V0.1](primary-sources/astrology/WESTERN_ASTROLOGY_HISTORICAL_FOUNDATIONS_V0.1.md)
+- [AST-HOUSES-001 — Hellenistic Horoscopic Places and House Systems](primary-sources/astrology/AST-HOUSES-001_HOROSCOPIC_PLACES_AND_HOUSE_SYSTEMS.md)
 
 ## 4. Research evidence labels / 研究证据标签
 
