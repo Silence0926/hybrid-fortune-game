@@ -1,4 +1,4 @@
-# ZW-WIT-004 — *Xin Ke Zuǎnji Zhōuwéi Dǒushù Jiélǎn*: 1581 Edition Lead and Catalogue Audit
+# ZW-WIT-004 — *Xin Ke Zuǎnji Zǐwēi Dǒushù Jiélǎn*: 1581 Edition Lead and Catalogue Audit
 # ZW-WIT-004 —《新刻纂集紫微斗数捷览》1581 年版本线索与目录审计
 
 **Status:** v0.1 source-acquisition audit; no historical witness has been independently verified from a holding institution.
@@ -6,7 +6,7 @@
 
 ## 1. Research question / 研究问题
 
-Can the claimed Wanli 9 (1581) Nanjing edition of *Xin Ke Zuǎnji Zhōuwéi Dǒushù Jiélǎn* be identified through a reliable institutional catalogue and inspected as page images, so that its star-placement rules can be collated against later *Zi Wei Dou Shu Quan Shu* witnesses?
+Can the claimed Wanli 9 (1581) Nanjing edition of *Xin Ke Zuǎnji Zǐwēi Dǒushù Jiélǎn* be identified through a reliable institutional catalogue and inspected as page images, so that its star-placement rules can be collated against later *Zi Wei Dou Shu Quan Shu* witnesses?
 
 本档案追查所谓明万历九年（1581）南京刻本的馆藏身份、书目记录与原书影像，以便后续逐页核对安星规则，而不是直接采用网络转录本。
 
