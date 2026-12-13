@@ -42,3 +42,5 @@
 19. [第十九章　医学占星与身体理论：黄道人体、行星体质和历史医学](chapter-19-medical-astrology-and-body-theory.md)
 
 20. [第二十章　古代气象占星与天气历：恒星出没、季节知识和预测实践](chapter-20-astrometeorology-and-weather-calendars.md)
+
+21. [第二十一章　天文表、星历与占星计算：从数学模型到实际判断](volume-01-foundations/chapter-21-astronomical-tables-and-ephemerides.md)
