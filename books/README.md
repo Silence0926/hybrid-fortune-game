@@ -11,4 +11,6 @@
 6. [第六章　逆行、速度与行星相位：古典占星中的运动状态](volume-01-foundations/chapter-06-retrogradation-speed-and-planetary-phases.md)
 7. [第七章　昼夜派别（Sect）：太阳、月亮与行星的日夜条件 ](volume-01-foundations/chapter-07-sect-day-and-night-conditions.md)
 
+8. [第八章　福点与精神点：古典占星中的计算点、生命处境与行动主体 ](volume-01-foundations/chapter-08-lots-of-fortune-and-spirit.md)
+
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
