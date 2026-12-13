@@ -17,4 +17,6 @@
 
 10. [第十章　主宰、接纳与定位星：古典占星中的行星关系网络](volume-01-foundations/chapter-10-rulership-reception-and-dispositors.md)
 
+11. [第十一章　行星喜乐与宫位意义：古典占星中的位置、功能与象征结构](volume-01-foundations/chapter-11-planetary-joys-and-house-meaning.md)
+
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
