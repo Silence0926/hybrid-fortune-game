@@ -13,4 +13,6 @@
 
 8. [第八章　福点与精神点：古典占星中的计算点、生命处境与行动主体 ](volume-01-foundations/chapter-08-lots-of-fortune-and-spirit.md)
 
+9. [第九章　释放法与时间主宰：古典占星如何组织人生时间 ](volume-01-foundations/chapter-09-zodiacal-releasing-and-time-lord-techniques.md)
+
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
