@@ -41,6 +41,7 @@ The product brings together five independent knowledge/calculation domains: BaZi
 - [ZW-WIT-002 — Zi Wei Quan Shu and Jielan: Digital Witnesses and Editorial Provenance](primary-sources/ziwei/ZW-WIT-002_ZIWEI_QUANSHU_JIELAN_DIGITAL_WITNESSES.md)
 - [Zi Wei rule comparison](../docs/ZIWEI_RULE_COMPARISON_V0.2.md)
 - [ZW-RULE-001 — Passage-Level Audit of Digital Quan Shu Rule Claims](primary-sources/ziwei/ZW-RULE-001_QUANSHU_DIGITAL_PASSAGE_AUDIT.md)
+- [ZW-WIT-003 — Quan Shu Text Structure and the Limits of Placement-Rule Extraction](primary-sources/ziwei/ZW-WIT-003_QUANSHU_TEXT_STRUCTURE_AND_PLACEMENT_RULE_LIMITS.md)
 
 ### Chinese Almanac / 中国历书与通书
 - [Chinese Almanac historical layers, computation, and engine boundaries](primary-sources/almanac/CHINESE_ALMANAC_RESEARCH_V0.1.md)
