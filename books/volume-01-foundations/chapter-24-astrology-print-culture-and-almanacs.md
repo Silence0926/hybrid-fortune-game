@@ -80,9 +80,9 @@ Michelle Aroney 对早期现代占星边缘化的研究指出，占星术的地�
 
 [2] Utrecht University Special Collections, “Annotated Almanacs.” https://utrecht-universiteit.nl/en/special-collections/collections/early-printed-books/popular-printed-material/annotated-almanacs
 
-[3] “Astrology, plague, and prognostication in early modern England: A forgotten chapter in the history of public health,” *Past & Present* 263, no. 1 (2024): 81–119. https://academic.oup.com/past/article/263/1/81/7044244
+[3] Michelle Pfeffer, “Astrology, Plague, and Prognostication in Early Modern England: A Forgotten Chapter in the History of Public Health,” *Past & Present* 263, no. 1 (2024): 81–124. https://doi.org/10.1093/pastj/gtac044
 
-[4] Lauren Kassell, “Almanacs and Prognostications,” *Studies in History and Philosophy of Science* 41, no. 2 (2010):                                     
+[4] Lauren Kassell, “Almanacs and Prognostications,” in Joad Raymond, ed., *The Oxford History of Popular Print Culture*, vol. 1, *Cheap Print in Britain and Ireland to 1660* (Oxford University Press, 2011), 431–442. https://doi.org/10.1093/acprof:osobl/9780199287048.003.0031
 [5] Michelle Aroney, “Reassessing the Marginalization of Astrology in the Early Modern World,” *The Historical Journal* (2023). https://doi.org/10.1017/S0018246X22000573
 
 [6] Luís Campos Ribeiro, “Is Astrology Universal? Early Modern Globalization and the Disruption of Traditional Knowledge,” *The British Journal for the History of Science* (2025). https://doi.org/10.1017/S0007087425000159
