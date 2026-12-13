@@ -73,3 +73,4 @@ Read the research method, then the domain dossier, then the engineering ruleset/
 Research findings do not automatically become production rules. Every production rule needs source lineage, versioning, validation fixtures, review, and an explicit approval record.
 
 研究发现不会自动成为生产规则。每条生产规则都必须具备来源谱系、版本管理、验证样例、审核记录及明确批准记录。
+- [ZW-WIT-004 — Jielan 1581 Edition: Catalogue-Lead and Bibliographic Consistency Audit](primary-sources/ziwei/ZW-WIT-004_JIELAN_1581_EDITION_CATALOGUE_LEAD_AUDIT.md)
