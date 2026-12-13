@@ -38,6 +38,7 @@ The product brings together five independent knowledge/calculation domains: BaZi
 - [Textual witnesses and editorial layers](primary-sources/ziwei/JIELAN_TEXTUAL_WITNESSES.md)
 - [Rule extraction and verification map](primary-sources/ziwei/ZIWEI_RULE_EXTRACTION_AND_VERIFICATION_MAP.md)
 - [Zi Wei source register](../docs/ZIWEI_SOURCE_REGISTER_V0.1.md)
+- [ZW-WIT-002 — Zi Wei Quan Shu and Jielan: Digital Witnesses and Editorial Provenance](primary-sources/ziwei/ZW-WIT-002_ZIWEI_QUANSHU_JIELAN_DIGITAL_WITNESSES.md)
 - [Zi Wei rule comparison](../docs/ZIWEI_RULE_COMPARISON_V0.2.md)
 
 ### Chinese Almanac / 中国历书与通书
