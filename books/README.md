@@ -24,6 +24,8 @@
 
 13. [第十三章　太阳回归与年度回归盘：古典占星如何重建一年的天象](volume-01-foundations/chapter-13-solar-returns-and-the-annual-revolution.md)
 
+14. [第十四章　日月食与朔望周期：古典占星中的光体周期和天象判断](volume-01-foundations/chapter-14-eclipses-and-lunations.md)
+
 
 
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
