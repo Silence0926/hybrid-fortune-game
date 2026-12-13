@@ -76,3 +76,4 @@ Research findings do not automatically become production rules. Every production
 - [ZW-WIT-004 — Jielan 1581 Edition: Catalogue-Lead and Bibliographic Consistency Audit](primary-sources/ziwei/ZW-WIT-004_JIELAN_1581_EDITION_CATALOGUE_LEAD_AUDIT.md)
 - [ZW-WIT-005 — Jielan Digital Transcription: Editorial Layers, Missing Leaves and Supplemented Sections](primary-sources/ziwei/ZW-WIT-005_JIELAN_DIGITAL_TRANSCRIPTION_EDITORIAL_LAYER_AUDIT.md)
 - [ZW-WIT-006 — Jielan Original-Witness Acquisition and Rule-Extraction Gate](primary-sources/ziwei/ZW-WIT-006_JIELAN_ORIGINAL_WITNESS_ACQUISITION_AND_RULE_EXTRACTION_GATE.md)
+- [ZW-WIT-007 — Jielan Catalogue Authority and Holding Leads](primary-sources/ziwei/ZW-WIT-007_JIELAN_CATALOGUE_AUTHORITY_AND_HOLDING_LEADS.md)
