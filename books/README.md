@@ -8,4 +8,6 @@
 
 3. [第三章　古典占星中的七曜：行星性质、尊贵体系与传统变化](volume-01-foundations/chapter-03-the-seven-planets-and-essential-dignities.md)
 
+4. [第四章　十二宫位的形成：古典占星中的位置、地平与宫位系统](volume-01-foundations/chapter-04-the-twelve-places-and-house-systems.md)
+
 **编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
