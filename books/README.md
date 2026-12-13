@@ -1,0 +1,50 @@
+# Hybrid Fortune Research Books｜命理与占星研究书系
+
+本目录是面向读者的正式书籍正文。研究档案、原始文献登记与规则审计继续保留在 `research/`，用于支撑章节论述；读者应优先从本目录按卷、章连续阅读。
+
+## 第一卷：西方占星的历史基础
+1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
+2. [第二章　黄道、时间与天球坐标：星盘如何把天空转化为可计算的结构](volume-01-foundations/chapter-02-zodiac-time-and-coordinate-systems.md)
+3. [第三章　古典占星中的七曜：行星性质、尊贵体系与传统变化](volume-01-foundations/chapter-03-the-seven-planets-and-essential-dignities.md)
+4. [第四章　十二宫位的形成：古典占星中的位置、地平与宫位系统](volume-01-foundations/chapter-04-the-twelve-places-and-house-systems.md)
+5. [第五章　古典占星中的相位与可见性：几何关系、光线与行星状态](volume-01-foundations/chapter-05-aspects-configurations-and-planetary-visibility.md)
+6. [第六章　逆行、速度与行星相位：古典占星中的运动状态](volume-01-foundations/chapter-06-retrogradation-speed-and-planetary-phases.md)
+7. [第七章　昼夜派别（Sect）：太阳、月亮与行星的日夜条件 ](volume-01-foundations/chapter-07-sect-day-and-night-conditions.md)
+
+8. [第八章　福点与精神点：古典占星中的计算点、生命处境与行动主体 ](volume-01-foundations/chapter-08-lots-of-fortune-and-spirit.md)
+
+9. [第九章　释放法与时间主宰：古典占星如何组织人生时间 ](volume-01-foundations/chapter-09-zodiacal-releasing-and-time-lord-techniques.md)
+
+10. [第十章　主宰、接纳与定位星：古典占星中的行星关系网络](volume-01-foundations/chapter-10-rulership-reception-and-dispositors.md)
+
+11. [第十一章　行星喜乐与宫位意义：古典占星中的位置、功能与象征结构](volume-01-foundations/chapter-11-planetary-joys-and-house-meaning.md)
+
+12. [第十二章　年度推运与岁主：古典占星如何组织年度时间](volume-01-foundations/chapter-12-annual-profections-and-the-lord-of-the-year.md)
+
+
+13. [第十三章　太阳回归与年度回归盘：古典占星如何重建一年的天象](volume-01-foundations/chapter-13-solar-returns-and-the-annual-revolution.md)
+
+14. [第十四章　日月食与朔望周期：古典占星中的光体周期和天象判断](volume-01-foundations/chapter-14-eclipses-and-lunations.md)
+
+
+
+15. [第十五章　从希腊化世界到阿拉伯语学术：占星知识的翻译、保存与再创造](volume-01-foundations/chapter-15-translation-and-transmission-of-astrology.md)
+
+
+16. [第十六章　择时占星与行动的开端：Katarchic传统、文本证据和时间判断](volume-01-foundations/chapter-16-electional-astrology-and-katarchic-practice.md)
+
+17. [第十七章　恒星与星座传统：从天文星表到占星解释](volume-01-foundations/chapter-17-fixed-stars-and-constellation-traditions.md)
+
+18. [第十八章　问事占星与提问时刻：Interrogational传统的历史和方法](volume-01-foundations/chapter-18-interrogational-horary-astrology.md)
+
+**编辑原则：**章节采用连续论述，不以研究清单代替正文。涉及古代规则的具体判断，必须回到对应原典、版本和专题档案核验。历史影响不等于现代预测有效性证明。
+
+19. [第十九章　医学占星与身体理论：黄道人体、行星体质和历史医学](chapter-19-medical-astrology-and-body-theory.md)
+
+20. [第二十章　古代气象占星与天气历：恒星出没、季节知识和预测实践](chapter-20-astrometeorology-and-weather-calendars.md)
+
+21. [第二十一章　天文表、星历与占星计算：从数学模型到实际判断](volume-01-foundations/chapter-21-astronomical-tables-and-ephemerides.md)
+
+22. [第二十二章　占星图式与手稿视觉文化：星象知识如何被绘制、阅读和传承](volume-01-foundations/chapter-22-astrological-diagrams-and-manuscript-visualization.md)
+23. [第二十三章　政治占星与宫廷权力：君主、预言和风险治理](volume-01-foundations/chapter-23-political-astrology-and-courtly-power.md)
+24. [第二十四章　占星术与印刷文化：历书、预言和大众知识](volume-01-foundations/chapter-24-astrology-print-culture-and-almanacs.md)
