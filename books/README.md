@@ -74,3 +74,4 @@
 
 - [第四十三章：现代占星的预测技术、时间周期与解释方法比较](volume-01-foundations/chapter-43-modern-astrology-predictive-techniques-cycles-and-interpretive-methods.md)
 - [第 44 章：astrology psychology personality projection and methodological debates](volume-01-foundations/chapter-44-astrology-psychology-personality-projection-and-methodological-debates.md)
+- [第 45 章：现代占星学研究方法：历史批判、统计检验与实践研究](volume-01-foundations/chapter-45-modern-astrology-research-methods-historical-criticism-and-empirical-testing.md)
