@@ -69,3 +69,5 @@
 - [Chapter 39 — 启蒙运动、经验主义与占星术的知识地位 — full chapter with English abstract, references, and evidence boundaries.](volume-01-foundations/chapter-39-enlightenment-empiricism-and-the-status-of-astrology.md)
 - [Chapter 40 — nineteenth century astrology occultism and modern systems](./volume-01-foundations/chapter-40-nineteenth-century-astrology-occultism-and-modern-systems.md)
 - [Chapter 41 — twentieth century astrology psychology and jungian influence](./volume-01-foundations/chapter-41-twentieth-century-astrology-psychology-and-jungian-influence.md)
+
+- [第42章：现代占星术的流派分化、咨询实践与职业化](volume-01-foundations/chapter-42-modern-astrology-schools-consultation-and-professionalization.md)
