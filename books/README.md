@@ -81,3 +81,5 @@
 - [第47章 合盘与关系占星：比较方法、解释层次与咨询伦理](volume-01-foundations/chapter-47-synastry-relationship-astrology-and-interpretive-ethics.md)
 
 - [第四十八章　世俗占星——岁首入宫、食相与集体事件的解释体系](volume-01-foundations/chapter-48-mundane-astrology-ingresses-eclipses-and-collective-interpretation.md)
+
+- [第四十九章　卜问占星与择时占星——问题时刻、行动时刻及其历史实践](volume-01-foundations/chapter-49-horary-and-electional-astrology-question-time-and-action-time.md)
