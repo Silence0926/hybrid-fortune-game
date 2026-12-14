@@ -61,3 +61,4 @@
 31. [第三十一章　亚伯拉罕·伊本·以斯拉与希伯来占星：阿拉伯知识的翻译、重组和跨宗教传播](volume-01-foundations/chapter-31-abraham-ibn-ezra-hebrew-astrology.md)
 32. [第三十二章　中世纪占星术与经院自然哲学：天体因果、自然知识和学术边界](volume-01-foundations/chapter-32-medieval-astrology-and-scholastic-natural-philosophy.md)
 33. [第三十三章　文艺复兴占星、天文学革命与知识争论：计算、解释和宇宙秩序的重构](volume-01-foundations/chapter-33-renaissance-astrology-and-copernican-debate.md)
+34. [第三十四章　占星术、宗教改革与早期现代社会：信仰冲突、政治预言和知识审查](volume-01-foundations/chapter-34-astrology-reformation-and-early-modern-conflict.md)
