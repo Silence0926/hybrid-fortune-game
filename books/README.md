@@ -71,3 +71,5 @@
 - [Chapter 41 — twentieth century astrology psychology and jungian influence](./volume-01-foundations/chapter-41-twentieth-century-astrology-psychology-and-jungian-influence.md)
 
 - [第42章：现代占星术的流派分化、咨询实践与职业化](volume-01-foundations/chapter-42-modern-astrology-schools-consultation-and-professionalization.md)
+
+- [第四十三章：现代占星的预测技术、时间周期与解释方法比较](volume-01-foundations/chapter-43-modern-astrology-predictive-techniques-cycles-and-interpretive-methods.md)
