@@ -50,3 +50,5 @@
 24. [第二十四章　占星术与印刷文化：历书、预言和大众知识](volume-01-foundations/chapter-24-astrology-print-culture-and-almanacs.md)
 25. [第二十五章　性别、身体与占星咨询：早期现代欧洲的医疗个案](volume-01-foundations/chapter-25-gender-medical-consultation-and-astrology.md)
 26. [第二十六章　大学课程中的占星术：中世纪与文艺复兴时期的教学制度](volume-01-foundations/chapter-26-astrology-university-curriculum-and-teaching.md)
+
+27. [第二十七章　占星术与宗教争论：自由意志、预知和知识边界](volume-01-foundations/chapter-27-theological-controversies-and-astrology.md)
