@@ -57,3 +57,5 @@
 29. [第二十九章　《四书》如何跨越语言边界：托勒密《占星四书》的希腊、阿拉伯与拉丁传承](volume-01-foundations/chapter-29-translation-and-transmission-of-ptolemys-tetrabiblos.md)
 
 30. [第三十章　Al-Qabisi《占星导论》与中世纪欧洲：阿拉伯知识如何成为大学教材](volume-01-foundations/chapter-30-al-qabisi-introduction-medieval-europe.md)
+
+31. [第三十一章　亚伯拉罕·伊本·以斯拉与希伯来占星：阿拉伯知识的翻译、重组和跨宗教传播](volume-01-foundations/chapter-31-abraham-ibn-ezra-hebrew-astrology.md)
