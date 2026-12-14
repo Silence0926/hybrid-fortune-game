@@ -65,3 +65,4 @@
 35. [第三十五章　早期现代医学占星、大学教育与职业网络](volume-01-foundations/chapter-35-medical-astrology-universities-and-professional-networks.md)
 - [Chapter 36 — Astrology, Courts, Advisers and Political Decision-Making — court consultation, political prognostication, patronage, censorship, and evidence for influence on decisions.](books/volume-01-foundations/chapter-36-astrology-courts-advisers-and-political-decision-making.md)
 - [Chapter 37 — Astrology, Almanacs, Popular Print and Social Life](books/volume-01-foundations/chapter-37-astrology-almanacs-popular-print-and-social-life.md)
+- [Chapter 38 — 占星术与科学革命：天文学、自然哲学及知识转型 — full chapter with English abstract, references, and evidence boundaries.](volume-01-foundations/chapter-38-astrology-scientific-revolution-astronomy-and-natural-philosophy.md)
