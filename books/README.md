@@ -54,3 +54,4 @@
 27. [第二十七章　占星术与宗教争论：自由意志、预知和知识边界](volume-01-foundations/chapter-27-theological-controversies-and-astrology.md)
 
 28. [第二十八章　重建历史星盘：公元 319 年纸草文书 P.Berl. 9825 的天文学与占星学](volume-01-foundations/chapter-28-reconstructing-historical-horoscopes-pberl-9825.md)
+29. [第二十九章　《四书》如何跨越语言边界：托勒密《占星四书》的希腊、阿拉伯与拉丁传承](volume-01-foundations/chapter-29-translation-and-transmission-of-ptolemys-tetrabiblos.md)
