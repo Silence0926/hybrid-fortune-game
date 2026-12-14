@@ -83,3 +83,4 @@
 - [第四十八章　世俗占星——岁首入宫、食相与集体事件的解释体系](volume-01-foundations/chapter-48-mundane-astrology-ingresses-eclipses-and-collective-interpretation.md)
 
 - [第四十九章　卜问占星与择时占星——问题时刻、行动时刻及其历史实践](volume-01-foundations/chapter-49-horary-and-electional-astrology-question-time-and-action-time.md)
+- [第五十章 恒星、星宿传统与固定星占星术的历史](./volume-01-foundations/chapter-50-fixed-stars-stellar-lore-and-the-history-of-stellar-astrology.md)
