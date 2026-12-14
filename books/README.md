@@ -67,3 +67,4 @@
 - [Chapter 37 — Astrology, Almanacs, Popular Print and Social Life](books/volume-01-foundations/chapter-37-astrology-almanacs-popular-print-and-social-life.md)
 - [Chapter 38 — 占星术与科学革命：天文学、自然哲学及知识转型 — full chapter with English abstract, references, and evidence boundaries.](volume-01-foundations/chapter-38-astrology-scientific-revolution-astronomy-and-natural-philosophy.md)
 - [Chapter 39 — 启蒙运动、经验主义与占星术的知识地位 — full chapter with English abstract, references, and evidence boundaries.](volume-01-foundations/chapter-39-enlightenment-empiricism-and-the-status-of-astrology.md)
+- [Chapter 40 — nineteenth century astrology occultism and modern systems](./volume-01-foundations/chapter-40-nineteenth-century-astrology-occultism-and-modern-systems.md)
