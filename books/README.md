@@ -77,3 +77,5 @@
 - [第 45 章：现代占星学研究方法：历史批判、统计检验与实践研究](volume-01-foundations/chapter-45-modern-astrology-research-methods-historical-criticism-and-empirical-testing.md)
 
 - [第46章 传统占星与现代占星：理论体系、技术差异与历史复兴](volume-01-foundations/chapter-46-traditional-and-modern-astrology-theoretical-systems-and-revival.md)
+
+- [第47章 合盘与关系占星：比较方法、解释层次与咨询伦理](volume-01-foundations/chapter-47-synastry-relationship-astrology-and-interpretive-ethics.md)
