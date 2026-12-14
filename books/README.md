@@ -87,3 +87,5 @@
 - [第五十一章 月亮交点、食限周期与占星传统](./volume-01-foundations/chapter-51-lunar-nodes-eclipse-cycles-and-astrological-traditions.md)
 
 - [第五十二章：planetary dignities essential condition and chart strength](./volume-01-foundations/chapter-52-planetary-dignities-essential-condition-and-chart-strength.md)
+
+- [第五十三章：planetary joys house symbolism and hellenistic astrology](./volume-01-foundations/chapter-53-planetary-joys-house-symbolism-and-hellenistic-astrology.md)
