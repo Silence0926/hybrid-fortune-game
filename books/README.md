@@ -63,3 +63,4 @@
 33. [第三十三章　文艺复兴占星、天文学革命与知识争论：计算、解释和宇宙秩序的重构](volume-01-foundations/chapter-33-renaissance-astrology-and-copernican-debate.md)
 34. [第三十四章　占星术、宗教改革与早期现代社会：信仰冲突、政治预言和知识审查](volume-01-foundations/chapter-34-astrology-reformation-and-early-modern-conflict.md)
 35. [第三十五章　早期现代医学占星、大学教育与职业网络](volume-01-foundations/chapter-35-medical-astrology-universities-and-professional-networks.md)
+- [Chapter 36 — Astrology, Courts, Advisers and Political Decision-Making — court consultation, political prognostication, patronage, censorship, and evidence for influence on decisions.](books/volume-01-foundations/chapter-36-astrology-courts-advisers-and-political-decision-making.md)
