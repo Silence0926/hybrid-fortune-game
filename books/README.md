@@ -90,3 +90,4 @@
 
 - [第五十三章：planetary joys house symbolism and hellenistic astrology](./volume-01-foundations/chapter-53-planetary-joys-house-symbolism-and-hellenistic-astrology.md)
 - [第54章：行星昼夜派别：日夜盘、派别光体与行星状态的综合判断]( volume-01-foundations/chapter-54-planetary-sect-day-night-condition-and-chart-interpretation.md )
+- [第55章：行星逆行、留与视运动：天文学现象及其占星解释史](volume-01-foundations/chapter-55-planetary-retrogradation-stations-and-apparent-motion-in-astrology.md)
