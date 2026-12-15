@@ -93,3 +93,5 @@
 - [第55章：行星逆行、留与视运动：天文学现象及其占星解释史](volume-01-foundations/chapter-55-planetary-retrogradation-stations-and-apparent-motion-in-astrology.md)
 - [第五十六章 行星接纳、定位星与关系性状态：传统占星中的相互作用判断](./volume-01-foundations/chapter-56-planetary-reception-dispositors-and-relational-condition-in-traditional-astrology.md)
 - [第五十七章 黄道释放法：时间主宰、周期层级与生命叙事的历史技术](./volume-01-foundations/chapter-57-zodiacal-releasing-time-lord-periods-and-chronology.md)
+
+- [第五十八章 年度推运法：宫位启动、岁主与生命主题的年度组织](volume-01-foundations/chapter-58-annual-profections-house-activation-and-time-lord-technique.md)
