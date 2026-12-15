@@ -89,3 +89,4 @@
 - [第五十二章：planetary dignities essential condition and chart strength](./volume-01-foundations/chapter-52-planetary-dignities-essential-condition-and-chart-strength.md)
 
 - [第五十三章：planetary joys house symbolism and hellenistic astrology](./volume-01-foundations/chapter-53-planetary-joys-house-symbolism-and-hellenistic-astrology.md)
+- [第54章：行星昼夜派别：日夜盘、派别光体与行星状态的综合判断]( volume-01-foundations/chapter-54-planetary-sect-day-night-condition-and-chart-interpretation.md )
