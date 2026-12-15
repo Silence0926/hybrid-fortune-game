@@ -95,3 +95,5 @@
 - [第五十七章 黄道释放法：时间主宰、周期层级与生命叙事的历史技术](./volume-01-foundations/chapter-57-zodiacal-releasing-time-lord-periods-and-chronology.md)
 
 - [第五十八章 年度推运法：宫位启动、岁主与生命主题的年度组织](volume-01-foundations/chapter-58-annual-profections-house-activation-and-time-lord-technique.md)
+
+- [第五十九章 次限推运：象征时间、出生盘演化与解释方法](volume-01-foundations/chapter-59-secondary-progressions-symbolic-time-and-natal-development.md)
