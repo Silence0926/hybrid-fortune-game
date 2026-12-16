@@ -67,7 +67,7 @@ This chapter examines the historical relationship between dream interpretation a
 ## 参考文献与进一步阅读
 
 1. Artemidorus. *The Interpretation of Dreams (Oneirocritica)*. Translated by Daniel E. Harris-McCoy, Oxford University Press, 2012.
-2. Harris-McCoy, Daniel E. *Artemidorus’ Oneirocritica: Text, Translation, and Commentary*. Oxford University Press, 2012.
+2. Miller, Patricia Cox. *Dreams in Late Antiquity: Studies in the Imagination of a Culture*. Princeton University Press, 1994.
 3. Oberhelman, Steven M. *Dreams in Ancient Greece and Rome: A Sourcebook*. Routledge, 2013.
 4. Annus, Amar, ed. *Divination and Interpretation of Signs in the Ancient World*. Oriental Institute of the University of Chicago, 2010.
 5. Morewedge, Carey K., and Michael R. Norton. “When Dreaming Is Believing: The (Motivated) Interpretation of Dreams.” *Journal of Personality and Social Psychology* 96, 2009: 249–264.
