@@ -126,3 +126,4 @@
 - [Chapter 82 — Planetary Days, Hours, and Temporal Rulership](volume-01-foundations/chapter-82-planetary-days-hours-and-temporal-rulership.md)
 - [Chapter 83 — Astrology: iatromathematics astrology and medical knowledge](volume-01-foundations/chapter-83-iatromathematics-astrology-and-medical-knowledge.md)
 - [Chapter 84 — Western Astrology: astrology navigation celestial observation and maritime practice](volume-01-foundations/chapter-84-astrology-navigation-celestial-observation-and-maritime-practice.md)
+- [Chapter 85 — Western Astrology](volume-01-foundations/chapter-85-astrology-manuscripts-diagrams-and-visual-transmission.md)
