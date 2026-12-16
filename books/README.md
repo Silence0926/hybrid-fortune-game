@@ -116,3 +116,4 @@
 - [Chapter 72 — Distributions Through the Bounds and Medieval Time-Lord Techniques](volume-01-foundations/chapter-72-distributions-through-the-bounds-and-medieval-time-lord-techniques.md)
 - [Chapter 73 — Dodecatemoria, Twelfth-Parts, and Micro-Zodiacal Division](volume-01-foundations/chapter-73-dodecatemoria-twelfth-parts-and-micro-zodiacal-division.md)
 - [Chapter 74 — Greek–Arabic Translation and the Transmission of Astrological Knowledge](volume-01-foundations/chapter-74-greek-arabic-translation-and-transmission-of-astrological-knowledge.md)
+- [Chapter 75 — Astrometeorology and the History of Weather Forecasting](volume-01-foundations/chapter-75-astrometeorology-and-the-history-of-weather-forecasting.md)
