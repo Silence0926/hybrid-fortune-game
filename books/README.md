@@ -128,3 +128,4 @@
 - [Chapter 84 — Western Astrology: astrology navigation celestial observation and maritime practice](volume-01-foundations/chapter-84-astrology-navigation-celestial-observation-and-maritime-practice.md)
 - [Chapter 85 — Western Astrology](volume-01-foundations/chapter-85-astrology-manuscripts-diagrams-and-visual-transmission.md)
 - [Chapter 86 — Western Astrology](volume-01-foundations/chapter-86-astrology-print-culture-almanacs-and-popular-reading.md)
+- [Chapter 87 — Harmony of the Spheres: Astrology and Musical Cosmology](volume-01-foundations/chapter-87-harmony-of-the-spheres-astrology-and-musical-cosmology.md)
