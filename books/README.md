@@ -111,3 +111,4 @@
 - [Chapter 67 — Planetary Speed, Stations, and Motion in Traditional Astrology](volume-01-foundations/chapter-67-planetary-speed-stations-and-the-interpretation-of-motion-in-traditional-astrology.md)
 - [Chapter 68 — Planetary Phases, Morning and Evening Stars, and Visibility Cycles](volume-01-foundations/chapter-68-planetary-phases-morning-evening-stars-and-visibility-cycles.md)
 - [Chapter 69 — Lots of Fortune and Spirit: Calculation, History, and Interpretation](volume-01-foundations/chapter-69-lots-of-fortune-and-spirit-calculation-history-and-interpretation.md)
+- [Chapter 70 — Zodiacal Subdivisions, Decans, and the History of Sign Divisions](volume-01-foundations/chapter-70-zodiacal-antipodes-decans-and-the-history-of-sign-subdivisions.md)
