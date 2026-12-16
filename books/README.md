@@ -122,3 +122,4 @@
 - [Chapter 78 — Astrological Dream Interpretation, Oneiromancy, and Planetary Symbolism](volume-01-foundations/chapter-78-astrological-dream-interpretation-oneiromancy-and-planetary-symbolism.md)
 - [Chapter 79 — Astrological Chorography: Geography, Regions, and Place-based Judgment](volume-01-foundations/chapter-79-astrological-chorography-geography-and-place-based-judgment.md)
 - [Chapter 80 — Astrological Physiognomy, Melothesia, and the Body](volume-01-foundations/chapter-80-astrological-physiognomy-melothesia-and-the-body.md)
+- [Chapter 81 — 占星点（Lots）的计算、文本异文与解释方法](volume-01-foundations/chapter-81-astrological-lots-calculation-textual-variants-and-interpretive-method.md)
