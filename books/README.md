@@ -130,3 +130,4 @@
 - [Chapter 86 — Western Astrology](volume-01-foundations/chapter-86-astrology-print-culture-almanacs-and-popular-reading.md)
 - [Chapter 87 — Harmony of the Spheres: Astrology and Musical Cosmology](volume-01-foundations/chapter-87-harmony-of-the-spheres-astrology-and-musical-cosmology.md)
 - [Chapter 88 — Astrology, Law, Courts and Judicial Expertise](volume-01-foundations/chapter-88-astrology-law-courts-and-judicial-expertise.md)
+- [Chapter 89 — Astrological Foundation Horoscopes and Architecture](volume-01-foundations/chapter-89-astrological-foundation-horoscopes-and-architecture.md)
