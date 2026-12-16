@@ -124,3 +124,4 @@
 - [Chapter 80 — Astrological Physiognomy, Melothesia, and the Body](volume-01-foundations/chapter-80-astrological-physiognomy-melothesia-and-the-body.md)
 - [Chapter 81 — 占星点（Lots）的计算、文本异文与解释方法](volume-01-foundations/chapter-81-astrological-lots-calculation-textual-variants-and-interpretive-method.md)
 - [Chapter 82 — Planetary Days, Hours, and Temporal Rulership](volume-01-foundations/chapter-82-planetary-days-hours-and-temporal-rulership.md)
+- [Chapter 83 — Astrology: iatromathematics astrology and medical knowledge](volume-01-foundations/chapter-83-iatromathematics-astrology-and-medical-knowledge.md)
