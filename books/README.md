@@ -107,3 +107,4 @@
 - [第六十三章：阿拉伯点与古典命运点——计算、象征与历史解释](volume-01-foundations/chapter-63-arabic-parts-lots-calculation-symbolism-and-historical-interpretation.md)
 - [第六十四章：映点、反映点与传统占星中的黄道反射关系](volume-01-foundations/chapter-64-antiscia-contra-antiscia-and-reflection-points-in-traditional-astrology.md)
 - [第六十五章：埃及界限、行星界限与黄道分区的历史](volume-01-foundations/chapter-65-egyptian-terms-bounds-and-the-history-of-zodiacal-subdivisions.md)
+- [Chapter 66 — Planetary Visibility, Combustion, Cazimi, and Heliacal Phases](volume-01-foundations/chapter-66-planetary-visibility-combustion-cazimi-and-heliacal-phases.md)
