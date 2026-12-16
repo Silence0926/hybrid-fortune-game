@@ -119,3 +119,4 @@
 - [Chapter 75 — Astrometeorology and the History of Weather Forecasting](volume-01-foundations/chapter-75-astrometeorology-and-the-history-of-weather-forecasting.md)
 - [Chapter 76 — Astral Images, Talismanic Practice, and Astrological Magic](volume-01-foundations/chapter-76-astral-images-talismanic-practice-and-astrological-magic.md)
 - [Chapter 77 — The Lots of Eros, Necessity, Courage, and Victory](volume-01-foundations/chapter-77-the-lots-of-eros-necessity-courage-and-victory.md)
+- [Chapter 78 — Astrological Dream Interpretation, Oneiromancy, and Planetary Symbolism](volume-01-foundations/chapter-78-astrological-dream-interpretation-oneiromancy-and-planetary-symbolism.md)
