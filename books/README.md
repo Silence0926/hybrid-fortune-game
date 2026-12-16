@@ -97,3 +97,5 @@
 - [第五十八章 年度推运法：宫位启动、岁主与生命主题的年度组织](volume-01-foundations/chapter-58-annual-profections-house-activation-and-time-lord-technique.md)
 
 - [第五十九章 次限推运：象征时间、出生盘演化与解释方法](volume-01-foundations/chapter-59-secondary-progressions-symbolic-time-and-natal-development.md)
+
+- [第六十章 太阳弧推运：定向星图、象征时间与现代推运体系的比较](volume-01-foundations/chapter-60-solar-arc-directions-directed-charts-and-symbolic-time.md)
