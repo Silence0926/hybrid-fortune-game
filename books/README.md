@@ -114,3 +114,4 @@
 - [Chapter 70 — Zodiacal Subdivisions, Decans, and the History of Sign Divisions](volume-01-foundations/chapter-70-zodiacal-antipodes-decans-and-the-history-of-sign-subdivisions.md)
 - [Chapter 71 — Firdaria and Planetary Periods in Medieval Astrology](volume-01-foundations/chapter-71-firdaria-and-planetary-periods-in-medieval-astrology.md)
 - [Chapter 72 — Distributions Through the Bounds and Medieval Time-Lord Techniques](volume-01-foundations/chapter-72-distributions-through-the-bounds-and-medieval-time-lord-techniques.md)
+- [Chapter 73 — Dodecatemoria, Twelfth-Parts, and Micro-Zodiacal Division](volume-01-foundations/chapter-73-dodecatemoria-twelfth-parts-and-micro-zodiacal-division.md)
