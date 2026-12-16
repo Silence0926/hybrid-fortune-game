@@ -118,3 +118,4 @@
 - [Chapter 74 — Greek–Arabic Translation and the Transmission of Astrological Knowledge](volume-01-foundations/chapter-74-greek-arabic-translation-and-transmission-of-astrological-knowledge.md)
 - [Chapter 75 — Astrometeorology and the History of Weather Forecasting](volume-01-foundations/chapter-75-astrometeorology-and-the-history-of-weather-forecasting.md)
 - [Chapter 76 — Astral Images, Talismanic Practice, and Astrological Magic](volume-01-foundations/chapter-76-astral-images-talismanic-practice-and-astrological-magic.md)
+- [Chapter 77 — The Lots of Eros, Necessity, Courage, and Victory](volume-01-foundations/chapter-77-the-lots-of-eros-necessity-courage-and-victory.md)
