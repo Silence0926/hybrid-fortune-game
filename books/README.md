@@ -125,3 +125,4 @@
 - [Chapter 81 — 占星点（Lots）的计算、文本异文与解释方法](volume-01-foundations/chapter-81-astrological-lots-calculation-textual-variants-and-interpretive-method.md)
 - [Chapter 82 — Planetary Days, Hours, and Temporal Rulership](volume-01-foundations/chapter-82-planetary-days-hours-and-temporal-rulership.md)
 - [Chapter 83 — Astrology: iatromathematics astrology and medical knowledge](volume-01-foundations/chapter-83-iatromathematics-astrology-and-medical-knowledge.md)
+- [Chapter 84 — Western Astrology: astrology navigation celestial observation and maritime practice](volume-01-foundations/chapter-84-astrology-navigation-celestial-observation-and-maritime-practice.md)
