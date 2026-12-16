@@ -104,3 +104,4 @@
 
 - [第六十一章：太阳回归、年度星图与年度主题的解释](volume-01-foundations/chapter-61-solar-returns-annual-revolution-and-the-interpretation-of-yearly-themes.md)
 - [第六十二章：主限法、球面天文学与传统时间推断](volume-01-foundations/chapter-62-primary-directions-spherical-astronomy-and-traditional-timing.md)
+- [第六十三章：阿拉伯点与古典命运点——计算、象征与历史解释](volume-01-foundations/chapter-63-arabic-parts-lots-calculation-symbolism-and-historical-interpretation.md)
