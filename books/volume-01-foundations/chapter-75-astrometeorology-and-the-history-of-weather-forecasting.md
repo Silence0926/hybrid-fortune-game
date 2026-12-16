@@ -72,7 +72,7 @@ This chapter examines astrometeorology as a historical field at the intersection
 2. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library. Harvard University Press, 1940.
 3. Hesiod. *Works and Days*. Translated by M. L. West. Oxford University Press, 1978.
 4. Neugebauer, Otto. *A History of Ancient Mathematical Astronomy*. Springer, 1975.
-5. Dall'Olmo, U. “ ಅಧ” — 本章不以未经核实的二手书目补充具体论断；相关恒星历法研究应结合古代天文文本、历法研究与区域考古资料分别核对。
+5. Hannah, Robert. *Greek and Roman Calendars: Constructions of Time in the Classical World*. Duckworth, 2005.
 6. North, John. *Horoscopes and History*. Warburg Institute, 1986.
 
 ## 证据边界与方法说明
