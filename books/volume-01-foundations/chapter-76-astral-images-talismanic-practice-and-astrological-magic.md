@@ -71,8 +71,8 @@ This chapter examines the historical relationship between astrology, astral imag
 1. Betz, Hans Dieter, ed. *The Greek Magical Papyri in Translation, Including the Demotic Spells*. 2nd ed., University of Chicago Press, 1992.
 2. Faraone, Christopher A. *Ancient Greek Love Magic*. Harvard University Press, 1999.
 3. Kieckhefer, Richard. *Magic in the Middle Ages*. 2nd ed., Cambridge University Press, 2014.
-4. Burnett, Charles. “The *Picatrix*: The Latin Version of the Ghāyat al-Ḥakīm.” Relevant studies on the Latin transmission should be read alongside manuscript catalogues and critical editions.
-5. Pingree, David. *The Astrological History of Māshā’allāh*. Harvard University Press, 197 astrologically relevant source studies should be checked against edition records.
+4. Fanger, Claire, ed. *Conjuring Spirits: Texts and Traditions of Medieval Ritual Magic*. Pennsylvania State University Press, 1998.
+5. Kieckhefer, Richard. *Forbidden Rites: A Necromancer's Manual of the Fifteenth Century*. Pennsylvania State University Press, 1997.
 6. Skemer, Don C. *Binding Words: Textual Amulets in the Middle Ages*. Pennsylvania State University Press, 2006.
 
 ## 证据边界与方法说明
