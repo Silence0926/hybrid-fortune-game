@@ -57,7 +57,7 @@ P = C + (A − B) mod 360°。
 ## 参考文献与进一步阅读
 
 1. Brennan, Chris. *Hellenistic Astrology: The Study of Fate and Fortune*. Amor Fati Publications, 2017.
-2. Schmidt, Robert H., trans. *The Astrological Record of the Early Sages in Greek*. Project Hindsight, relevant translations and source notes.
+2. Schmidt, Robert H., trans. *The Astrological Record of the Early Sages in Greek*. Project Hindsight, 1990s translation series; consult the specific volume and source notes for each formula.
 3. Holden, James Herschel. *A History of Horoscopic Astrology*. American Federation of Astrologers, 1996.
 4. al-Bīrūnī. *The Book of Instruction in the Elements of the Art of Astrology*. Translated by R. Ramsay Wright, 1934.
 5. Valens, Vettius. *The Anthology*. Translations by Mark T. Riley and other scholarly editions should be compared by passage.
