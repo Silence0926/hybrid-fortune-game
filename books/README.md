@@ -103,3 +103,4 @@
 - [第六十一章 主限推运：球面天文学、时间换算与方向法的历史](volume-01-foundations/chapter-61-primary-directions-spherical-astronomy-and-the-history-of-directional-techniques.md)
 
 - [第六十一章：太阳回归、年度星图与年度主题的解释](volume-01-foundations/chapter-61-solar-returns-annual-revolution-and-the-interpretation-of-yearly-themes.md)
+- [第六十二章：主限法、球面天文学与传统时间推断](volume-01-foundations/chapter-62-primary-directions-spherical-astronomy-and-traditional-timing.md)
