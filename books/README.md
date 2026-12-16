@@ -109,3 +109,4 @@
 - [第六十五章：埃及界限、行星界限与黄道分区的历史](volume-01-foundations/chapter-65-egyptian-terms-bounds-and-the-history-of-zodiacal-subdivisions.md)
 - [Chapter 66 — Planetary Visibility, Combustion, Cazimi, and Heliacal Phases](volume-01-foundations/chapter-66-planetary-visibility-combustion-cazimi-and-heliacal-phases.md)
 - [Chapter 67 — Planetary Speed, Stations, and Motion in Traditional Astrology](volume-01-foundations/chapter-67-planetary-speed-stations-and-the-interpretation-of-motion-in-traditional-astrology.md)
+- [Chapter 68 — Planetary Phases, Morning and Evening Stars, and Visibility Cycles](volume-01-foundations/chapter-68-planetary-phases-morning-evening-stars-and-visibility-cycles.md)
