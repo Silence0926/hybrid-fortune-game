@@ -134,3 +134,4 @@
 - [Chapter 90 — Astrology Education, Curricula and University Culture](volume-01-foundations/chapter-90-astrology-education-curricula-and-university-culture.md)
 - [Chapter 91 — Gender, Astrologers, Readers, and Patrons](volume-01-foundations/chapter-91-gender-astrologers-readers-and-patrons.md)
 - [Chapter 92 — Astrology and the Public Sphere: Print Controversy, Satire, and Authority](volume-01-foundations/chapter-92-astrology-and-print-public-sphere-polemics.md)
+- [Chapter 93 — Astrology, Censorship, Licensing, and State Regulation](volume-01-foundations/chapter-93-astrology-censorship-licensing-and-state-regulation.md)
