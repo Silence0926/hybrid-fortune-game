@@ -136,3 +136,4 @@
 - [Chapter 92 — Astrology and the Public Sphere: Print Controversy, Satire, and Authority](volume-01-foundations/chapter-92-astrology-and-print-public-sphere-polemics.md)
 - [Chapter 93 — Astrology, Censorship, Licensing, and State Regulation](volume-01-foundations/chapter-93-astrology-censorship-licensing-and-state-regulation.md)
 - [Chapter 94 — Astrology's Professional Markets: Fees, Clients, and Patronage](volume-01-foundations/chapter-94-astrology-professional-markets-fees-and-patronage.md)
+- [Chapter 95 — Astrology, Calendar Reform, and the Politics of Civil Time](volume-01-foundations/chapter-95-astrology-calendar-reform-and-civil-time.md)
