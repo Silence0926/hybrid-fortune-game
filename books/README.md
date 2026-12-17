@@ -137,3 +137,4 @@
 - [Chapter 93 — Astrology, Censorship, Licensing, and State Regulation](volume-01-foundations/chapter-93-astrology-censorship-licensing-and-state-regulation.md)
 - [Chapter 94 — Astrology's Professional Markets: Fees, Clients, and Patronage](volume-01-foundations/chapter-94-astrology-professional-markets-fees-and-patronage.md)
 - [Chapter 95 — Astrology, Calendar Reform, and the Politics of Civil Time](volume-01-foundations/chapter-95-astrology-calendar-reform-and-civil-time.md)
+- [Chapter 96 — Astrological Instruments, Volvelles, and Computational Tools](volume-01-foundations/chapter-96-astrological-instruments-volvelles-and-computational-tools.md)
