@@ -132,3 +132,4 @@
 - [Chapter 88 — Astrology, Law, Courts and Judicial Expertise](volume-01-foundations/chapter-88-astrology-law-courts-and-judicial-expertise.md)
 - [Chapter 89 — Astrological Foundation Horoscopes and Architecture](volume-01-foundations/chapter-89-astrological-foundation-horoscopes-and-architecture.md)
 - [Chapter 90 — Astrology Education, Curricula and University Culture](volume-01-foundations/chapter-90-astrology-education-curricula-and-university-culture.md)
+- [Chapter 91 — Gender, Astrologers, Readers, and Patrons](volume-01-foundations/chapter-91-gender-astrologers-readers-and-patrons.md)
