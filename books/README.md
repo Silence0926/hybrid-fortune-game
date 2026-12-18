@@ -143,3 +143,4 @@
 - [Chapter 99 — Astrology, the Reformation, and Religious Authority](volume-01-foundations/chapter-99-astrology-reformation-protestantism-and-religious-authority.md)
 - [Chapter 100 — Astrology, Natural Philosophy, and Celestial Causation](volume-01-foundations/chapter-100-astrology-natural-philosophy-celestial-causation.md)
 - [Chapter 101 — Avicenna, Astrology, and the Limits of Celestial Knowledge](volume-01-foundations/chapter-101-avicenna-astrology-and-the-limits-of-celestial-knowledge.md)
+- [Chapter 102 — Stoicism, Fate, and Astrological Determinism](volume-01-foundations/chapter-102-stoicism-fate-and-astrological-determinism.md)
