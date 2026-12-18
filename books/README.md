@@ -146,3 +146,4 @@
 - [Chapter 102 — Stoicism, Fate, and Astrological Determinism](volume-01-foundations/chapter-102-stoicism-fate-and-astrological-determinism.md)
 - [Chapter 103 — 托勒密《四书》的翻译、注释与文本传播](volume-01-foundations/chapter-103-tetrabiblos-translation-commentary-and-textual-transmission.md)
 - [Chapter 104 — 月亮、朔望周期与古典占星中的时间解释](volume-01-foundations/chapter-104-the-moon-lunar-cycles-and-astrological-interpretation.md)
+- [Chapter 105 — 占星地理学：黄道星座、气候理论与地域对应](volume-01-foundations/chapter-105-astrological-chorography-zodiacal-geography-climate-regions.md)
