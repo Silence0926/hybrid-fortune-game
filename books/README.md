@@ -141,3 +141,4 @@
 - [Chapter 97 — Astrology, Royal Nativities, Succession, and Political Legitimacy](volume-01-foundations/chapter-97-astrology-royal-nativities-succession-and-political-legitimacy.md)
 - [Chapter 98 — Western Astrology, Colonial Encounters, and Global Circulation](volume-01-foundations/chapter-98-western-astrology-colonial-encounters-and-global-circulation.md)
 - [Chapter 99 — Astrology, the Reformation, and Religious Authority](volume-01-foundations/chapter-99-astrology-reformation-protestantism-and-religious-authority.md)
+- [Chapter 100 — Astrology, Natural Philosophy, and Celestial Causation](volume-01-foundations/chapter-100-astrology-natural-philosophy-celestial-causation.md)
