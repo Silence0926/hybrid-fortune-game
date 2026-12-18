@@ -180,3 +180,5 @@
 - [Chapter 121 — 埃塞俄比亚吉兹语星学传统：十二宫、历法计算与手稿知识](volume-01-foundations/chapter-121-ethiopian-geez-astral-knowledge.md)
 
 - [Chapter 122 — 早期现代瑞典的占星术：路德宗正统、预言争议与知识边界](volume-01-foundations/chapter-122-early-modern-swedish-astrology-lutheran-orthodoxy.md)
+
+- [Chapter 123 — 开普勒的占星改革：行星相位、物理因果与预测限度](volume-01-foundations/chapter-123-johannes-kepler-astrology-physical-causation.md)
