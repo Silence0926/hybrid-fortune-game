@@ -78,7 +78,7 @@ This chapter examines the transmission of Claudius Ptolemy’s *Tetrabiblos* acr
 
 1. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library 435. Cambridge, MA: Harvard University Press, 1940.
 2. Juste, David, Benno van Dalen, Dag Nikolaus Hasse, and Charles Burnett, eds. *Ptolemy’s Science of the Stars in the Middle Ages*. Ptolemaeus Arabus et Latinus Studies 1. Turnhout: Brepols, 2020.
-3. Burnett, Charles. “The Transmission of Arabic Astrology to Europe.” 相关研究可结合其关于中世纪翻译运动与占星学文本传播的论文阅读；引用具体篇章时应按所用版本核对书目信息。
+3. Dimitrov, Bojidar. “‘Fort. recte’: Witnesses to the Text of Ptolemy’s *Tetrabiblos* in Its Near Eastern Transmission.” In *Ptolemy’s Science of the Stars in the Middle Ages*, edited by David Juste, Benno van Dalen, Dag Nikolaus Hasse, and Charles Burnett, 97–113. Turnhout: Brepols, 2020.
 4. Hübner, Wolfgang, ed. *Claudii Ptolemaei opera quae exstant omnia*, III.1: *ΑΠΟΤΕΛΕΣΜΑΤΙΚΑ*. Stuttgart and Leipzig, 1998.
 5. Juste, David. “Ptolemy, Tetrabiblos (Greek).” *Ptolemaeus Arabus et Latinus: Works*. 项目数据库条目，提供译本与版本目录。
 
