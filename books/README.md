@@ -190,3 +190,5 @@
 - [Chapter 126 — 埃莉诺·科巴姆案：占星术、招魂术与十五世纪英格兰的禁忌知识](volume-01-foundations/chapter-126-eleanor-cobham-astrology-necromancy-heresy.md)
 
 - [Chapter 127 — 中世纪大学中的占星学：课程制度、课堂实践与知识边界](volume-01-foundations/chapter-127-medieval-university-astrology-curriculum.md)
+
+- [Chapter 128 — 南半球与黄道季节性危机：近代早期全球化如何挑战占星宇宙论](volume-01-foundations/chapter-128-southern-hemisphere-astrology-seasonal-cosmology.md)
