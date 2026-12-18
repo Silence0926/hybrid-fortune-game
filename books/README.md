@@ -162,3 +162,5 @@
 - [Chapter 112 — 文艺复兴时期的天文历表与占星计算：印刷、标准化及知识实践](volume-01-foundations/chapter-112-renaissance-ephemerides-printed-astrological-calculation.md)
 
 - [Chapter 113 — 伊斯兰天文学与占星学中的二十八月宿：manāzil al-qamar、计时与星象知识](volume-01-foundations/chapter-113-islamic-lunar-mansions-manazil-al-qamar.md)
+
+- [Chapter 114 — 出生时间校正与本命盘重建：从托勒密到中世纪 trutina Hermetis](volume-01-foundations/chapter-114-astrological-nativity-rectification-methods.md)
