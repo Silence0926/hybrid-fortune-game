@@ -178,3 +178,5 @@
 - [Chapter 120 — 亚美尼亚传统中的黄道人体：历书、星象图像与跨文化知识](volume-01-foundations/chapter-120-armenian-zodiac-manuscripts.md)
 
 - [Chapter 121 — 埃塞俄比亚吉兹语星学传统：十二宫、历法计算与手稿知识](volume-01-foundations/chapter-121-ethiopian-geez-astral-knowledge.md)
+
+- [Chapter 122 — 早期现代瑞典的占星术：路德宗正统、预言争议与知识边界](volume-01-foundations/chapter-122-early-modern-swedish-astrology-lutheran-orthodoxy.md)
