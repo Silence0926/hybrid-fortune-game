@@ -188,3 +188,5 @@
 - [Chapter 125 — 瘟疫、天象与群体健康：近代早期英格兰的占星流行病预言](volume-01-foundations/chapter-125-astrology-plague-epidemic-prognostication-england.md)
 
 - [Chapter 126 — 埃莉诺·科巴姆案：占星术、招魂术与十五世纪英格兰的禁忌知识](volume-01-foundations/chapter-126-eleanor-cobham-astrology-necromancy-heresy.md)
+
+- [Chapter 127 — 中世纪大学中的占星学：课程制度、课堂实践与知识边界](volume-01-foundations/chapter-127-medieval-university-astrology-curriculum.md)
