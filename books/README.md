@@ -198,3 +198,5 @@
 - [Chapter 130 — 十八世纪英国占星历书：大众印刷、政治讽刺与知识等级](volume-01-foundations/chapter-130-eighteenth-century-english-almanacs-astrology-satire.md)
 
 - [Chapter 131 — 天王星的发现与占星体系的扩张：新天体如何进入传统知识](volume-01-foundations/chapter-131-uranus-discovery-astrological-adoption.md)
+
+- [Chapter 132 — 海王星的发现与占星解释：天文学争议、历书收录和现代象征的形成](volume-01-foundations/chapter-132-neptune-discovery-astrological-interpretation.md)
