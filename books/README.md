@@ -166,3 +166,5 @@
 - [Chapter 114 — 出生时间校正与本命盘重建：从托勒密到中世纪 trutina Hermetis](volume-01-foundations/chapter-114-astrological-nativity-rectification-methods.md)
 
 - [Chapter 115 — 开普勒与鲁道夫二世：宫廷占星、帝国咨询与天文学家的双重身份](volume-01-foundations/chapter-115-kepler-rudolf-ii-court-astrology.md)
+
+- [Chapter 116 — 威廉·莉莉与英国内战：占星历书、政治预言及公共舆论](volume-01-foundations/chapter-116-william-lilly-civil-war-political-astrology.md)
