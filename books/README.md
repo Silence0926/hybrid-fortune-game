@@ -158,3 +158,5 @@
 - [Chapter 110 — 奥斯曼宫廷占星学：首席占星官、历书预测与帝国政治](volume-01-foundations/chapter-110-ottoman-court-astrology-munajjim-prognostication-politics.md)
 
 - [Chapter 111 — 莫卧儿印度的占星知识交流：波斯语、梵语与跨传统技术互译](volume-01-foundations/chapter-111-mughal-india-persian-sanskrit-astrological-exchange.md)
+
+- [Chapter 112 — 文艺复兴时期的天文历表与占星计算：印刷、标准化及知识实践](volume-01-foundations/chapter-112-renaissance-ephemerides-printed-astrological-calculation.md)
