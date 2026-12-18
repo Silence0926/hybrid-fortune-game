@@ -200,3 +200,5 @@
 - [Chapter 131 — 天王星的发现与占星体系的扩张：新天体如何进入传统知识](volume-01-foundations/chapter-131-uranus-discovery-astrological-adoption.md)
 
 - [Chapter 132 — 海王星的发现与占星解释：天文学争议、历书收录和现代象征的形成](volume-01-foundations/chapter-132-neptune-discovery-astrological-interpretation.md)
+
+- [Chapter 133 — 冥王星的发现与占星学吸收：天文学分类、象征建构和现代时间尺度](volume-01-foundations/chapter-133-pluto-discovery-astrological-reception.md)
