@@ -62,7 +62,7 @@ Martin Gansten 对印度占星的综述强调，horā、muhūrta 与 praśna 等
 2. Gansten, Martin. “Astrology.” *Oxford Bibliographies in Hinduism*, 2014. https://doi.org/10.1093/obo/9780195399318-0109.
 3. Cohn, Bernard S. *Colonialism and Its Forms of Knowledge: The British in India*. Princeton: Princeton University Press, 1996.
 4. “Colonial Controversies: Astronomers and Physicians.” In *Empire and Information: Intelligence Gathering and Social Communication in India, 1780–1870*. Cambridge: Cambridge University Press, 1997, pp. 247–283. https://doi.org/10.1017/CBO9780511583285.010.
-5. Kemper, Steven E. G. “Sinhalese Astrology, South Asian Caste Systems, and the Notion of Individuality.” *The Journal of Asian Studies*.
+5. Kemper, Steven E. G. “Sinhalese Astrology, South Asian Caste Systems, and the Notion of Individuality.” *The Journal of Asian Studies* 38, no. 3 (1979): 477–497. https://doi.org/10.2307/2053783.
 
 ## 证据边界
 
