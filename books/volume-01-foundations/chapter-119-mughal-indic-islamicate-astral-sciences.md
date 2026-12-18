@@ -69,7 +69,7 @@ Jean Arzoumanov 的研究强调，莫卧儿赞助下的波斯语与梵文学术�
 ## 参考文献与进一步阅读
 
 1. Arzoumanov, Jean. “Persian Garlands of Stars: Islamicate and Indic Astral Sciences in Seventeenth-Century North India.” *Journal of South Asian Intellectual History* 5, no. 2 (2022): 183–216. DOI: 10.1163/25425552-12340041.
-2. Minkowski, Christopher. “Learned Brahmins and the Mughal Court: The Jyotiṣas.” In *Religious Interactions in Mughal India*, 102–134. Oxford: Oxford University Press, 2014. DOI: 10.1093/acprof:oso/9780198081678.003.0004.
+2. Minkowski, Christopher. “Learned Brahmins and the Mughal Court: The Jyotiṣas.” In *Religious Interactions in Mughal India*, edited by Vasudha Dalmia and Munis D. Faruqui, 102–134. Oxford: Oxford University Press, 2014. DOI: 10.1093/acprof:oso/9780198081678.003.0004.
 3. Pingree, David. *Jyotiḥśāstra: Astral and Mathematical Literature*. Wiesbaden: Otto Harrassowitz, 1981.
 4. Subrahmanyam, Sanjay. *Courtly Encounters: Translating Courtliness and Violence in Early Modern Eurasia*. Cambridge, MA: Harvard University Press, 2012.
 5. Arzoumanov, Jean. “Persian Garlands of Stars” accompanying manuscript and translation materials, University of Chicago Knowledge Repository, 2023.
