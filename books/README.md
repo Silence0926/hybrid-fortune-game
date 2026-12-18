@@ -202,3 +202,5 @@
 - [Chapter 132 — 海王星的发现与占星解释：天文学争议、历书收录和现代象征的形成](volume-01-foundations/chapter-132-neptune-discovery-astrological-interpretation.md)
 
 - [Chapter 133 — 冥王星的发现与占星学吸收：天文学分类、象征建构和现代时间尺度](volume-01-foundations/chapter-133-pluto-discovery-astrological-reception.md)
+
+- [Chapter 134 — 木星—土星大合相与历史占星学：萨珊波斯传统、阿拉伯知识传承和欧洲政治预言](volume-01-foundations/chapter-134-jupiter-saturn-great-conjunctions-political-astrology.md)
