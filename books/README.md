@@ -192,3 +192,5 @@
 - [Chapter 127 — 中世纪大学中的占星学：课程制度、课堂实践与知识边界](volume-01-foundations/chapter-127-medieval-university-astrology-curriculum.md)
 
 - [Chapter 128 — 南半球与黄道季节性危机：近代早期全球化如何挑战占星宇宙论](volume-01-foundations/chapter-128-southern-hemisphere-astrology-seasonal-cosmology.md)
+
+- [Chapter 129 — 彗星、占星预言与知识秩序：十六至十七世纪欧洲的天象争论](volume-01-foundations/chapter-129-comets-astrological-prognostication-early-modern-debate.md)
