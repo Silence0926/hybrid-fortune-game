@@ -164,3 +164,5 @@
 - [Chapter 113 — 伊斯兰天文学与占星学中的二十八月宿：manāzil al-qamar、计时与星象知识](volume-01-foundations/chapter-113-islamic-lunar-mansions-manazil-al-qamar.md)
 
 - [Chapter 114 — 出生时间校正与本命盘重建：从托勒密到中世纪 trutina Hermetis](volume-01-foundations/chapter-114-astrological-nativity-rectification-methods.md)
+
+- [Chapter 115 — 开普勒与鲁道夫二世：宫廷占星、帝国咨询与天文学家的双重身份](volume-01-foundations/chapter-115-kepler-rudolf-ii-court-astrology.md)
