@@ -170,3 +170,5 @@
 - [Chapter 116 — 威廉·莉莉与英国内战：占星历书、政治预言及公共舆论](volume-01-foundations/chapter-116-william-lilly-civil-war-political-astrology.md)
 
 - [Chapter 117 — 约翰·迪伊的占星自然哲学：天体影响、数学确定性与伊丽莎白时代知识秩序](volume-01-foundations/chapter-117-john-dee-astrological-natural-philosophy.md)
+
+- [Chapter 118 — 福曼与纳皮尔的占星个案簿：咨询记录、医疗实践与早期现代日常生活](volume-01-foundations/chapter-118-forman-napier-astrological-casebooks.md)
