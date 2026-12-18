@@ -182,3 +182,5 @@
 - [Chapter 122 — 早期现代瑞典的占星术：路德宗正统、预言争议与知识边界](volume-01-foundations/chapter-122-early-modern-swedish-astrology-lutheran-orthodoxy.md)
 
 - [Chapter 123 — 开普勒的占星改革：行星相位、物理因果与预测限度](volume-01-foundations/chapter-123-johannes-kepler-astrology-physical-causation.md)
+
+- [Chapter 124 — 文艺复兴意大利的君主死亡预言：占星情报、宫廷政治与信息控制](volume-01-foundations/chapter-124-renaissance-astrology-political-death-prognostication.md)
