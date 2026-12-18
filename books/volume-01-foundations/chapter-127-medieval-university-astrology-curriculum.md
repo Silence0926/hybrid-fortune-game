@@ -53,7 +53,6 @@ H. Darrel Rutkin 对中世纪与文艺复兴星学知识的研究，特别强调
 ## 参考文献与进一步阅读
 
 1. Rutkin, H. Darrel. “Astrology.” In *The Cambridge History of Science*, Vol. 3, edited by Katharine Park and Lorraine Daston, 541–561. Cambridge: Cambridge University Press, 2006. https://doi.org/10.1017/CHOL9780521572446.024.
-2. Rutkin, H. Darrel. *Sapientia Astrologica: Astrology, Magic and Natural Knowledge, ca.  re 1250–1800*. Volume I: *Medieval Structures*. Springer / related scholarly publication record; consult the author’s published monograph for the full bibliographic edition.
 3. “Instruments and Demonstrations in the Astrological Curriculum: Evidence from the University of Vienna, 1500–1530.” *Studies in History and Philosophy of Science Part C* 41, no. 2 (2010): 125–134. https://doi.org/10.1016/j.shpsc.2010.04.008.
 4. Carey, Hilary M. “Astrology in the Middle Ages.” *History Compass* 8, no. 8 (2010): 888–902. https://doi.org/10.1111/j.1478-0542.2010.00703.x.
 5. Miolo, Laure. “Learning and Practising Astronomy and Astrology in Fourteenth-Century Paris and Oxford.” Oxford Centre for the History of Science, Medicine, and Technology seminar, 2025.
