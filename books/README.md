@@ -147,3 +147,4 @@
 - [Chapter 103 — 托勒密《四书》的翻译、注释与文本传播](volume-01-foundations/chapter-103-tetrabiblos-translation-commentary-and-textual-transmission.md)
 - [Chapter 104 — 月亮、朔望周期与古典占星中的时间解释](volume-01-foundations/chapter-104-the-moon-lunar-cycles-and-astrological-interpretation.md)
 - [Chapter 105 — 占星地理学：黄道星座、气候理论与地域对应](volume-01-foundations/chapter-105-astrological-chorography-zodiacal-geography-climate-regions.md)
+- [Chapter 106 — 埃及分旬星与希腊化占星：星时系统、天文图像与黄道整合](volume-01-foundations/chapter-106-egyptian-decans-star-clocks-and-hellenistic-astrology.md)
