@@ -176,3 +176,5 @@
 - [Chapter 119 — 莫卧儿印度的波斯—梵文星学交流：宫廷占星、数学天文学与知识翻译](volume-01-foundations/chapter-119-mughal-indic-islamicate-astral-sciences.md)
 
 - [Chapter 120 — 亚美尼亚传统中的黄道人体：历书、星象图像与跨文化知识](volume-01-foundations/chapter-120-armenian-zodiac-manuscripts.md)
+
+- [Chapter 121 — 埃塞俄比亚吉兹语星学传统：十二宫、历法计算与手稿知识](volume-01-foundations/chapter-121-ethiopian-geez-astral-knowledge.md)
