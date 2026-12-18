@@ -194,3 +194,5 @@
 - [Chapter 128 — 南半球与黄道季节性危机：近代早期全球化如何挑战占星宇宙论](volume-01-foundations/chapter-128-southern-hemisphere-astrology-seasonal-cosmology.md)
 
 - [Chapter 129 — 彗星、占星预言与知识秩序：十六至十七世纪欧洲的天象争论](volume-01-foundations/chapter-129-comets-astrological-prognostication-early-modern-debate.md)
+
+- [Chapter 130 — 十八世纪英国占星历书：大众印刷、政治讽刺与知识等级](volume-01-foundations/chapter-130-eighteenth-century-english-almanacs-astrology-satire.md)
