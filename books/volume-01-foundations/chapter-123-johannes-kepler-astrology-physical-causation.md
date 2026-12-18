@@ -56,7 +56,7 @@ Johannes Kepler’s relationship with astrology cannot be reduced to either whol
 
 1. Kepler, Johannes. *De fundamentis astrologiae certioribus* (Prague, 1601), with the physical prognosis for 1602.
 2. Kepler, Johannes. *Tertius interveniens* (1610).
-3. Boner, Patrick J. “Kepler’s Early Astrological Calendars: Matter, Methodology and Multidisciplinarity.” *Studies in History and Philosophy of Science Part A* 39, no. 4 (2008): 437–442. DOI: 10.1016/j.shpsa.2008.09.006.
+3. Boner, Patrick J. “Kepler’s Early Astrological Calendars: Matter, Methodology and Multidisciplinarity.” *Centaurus* 50, no. 4 (2008): 324–328. DOI: 10.1111/j.1600-0498.2008.00139.x.
 4. Boner, Patrick J. *Kepler’s Cosmological Synthesis: Astrology, Mechanism and the Soul*. Leiden: Brill, 2013.
 5. Westman, Robert S. “Kepler’s Early Physical-Astrological Problematic.” *Journal for the History of Astronomy* 32 (2001): 227–236.
 6. Rutkin, H. Darrel. “Astrology.” In *The Cambridge History of Science, Volume 3: Early Modern Science*, edited by Katharine Park and Lorraine Daston. Cambridge: Cambridge University Press, 2006.
