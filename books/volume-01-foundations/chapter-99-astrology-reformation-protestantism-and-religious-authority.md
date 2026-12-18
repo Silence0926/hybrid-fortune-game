@@ -66,7 +66,7 @@ Robin Barnes 对宗教改革时期占星术的研究指出，十五世纪末至�
 
 ## 参考文献与进一步阅读
 
-1. Barnes, Robin B. *Astrology and Reformation*. Oxford: Oxford University Press, 2016.
+1. Barnes, Robin B. *Astrology and Reformation*. New York: Oxford University Press, 2016. https://doi.org/10.1093/acprof:oso/9780199736058.001.0001.
 2. Rutkin, H. Darrel. “Astrology.” In *The Cambridge History of Science*, Vol. 3: *Early Modern Science*, edited by Katharine Park and Lorraine Daston. Cambridge: Cambridge University Press, 2006.
 3. Kassell, Lauren. “Almanacs and Prognostications.” In *The Cambridge History of Science*, Vol. 3: *Early Modern Science*. Cambridge: Cambridge University Press, 2006.
 4. Capp, Bernard. *English Almanacs, 1500–1800: Astrology and the Popular Press*. Ithaca: Cornell University Press, 1979.
