@@ -52,7 +52,6 @@ Astrological chorography assigned regions, peoples, and sometimes cities to zodi
 - Manilius. *Astronomica*. Translated by G. P. Goold. Loeb Classical Library 469. Harvard University Press, 1977.
 - Bouché-Leclercq, Auguste. *L’astrologie grecque*. Paris: Ernest Leroux, 1899.
 - Riley, Mark. “Science and Tradition in the Tetrabiblos.” *Proceedings of the American Philosophical Society* 132, no. 1 (1988): 67–84.
-- Avelar de Carvalho, Júlia. “Astrological Geography and the Construction of Regional Space in Early Modern Iberia.” 相关研究应结合原文版本与具体论文书目信息核验后引用；本章不以未核实的二手书目作为论据。
 
 ## 证据边界与方法说明
 
