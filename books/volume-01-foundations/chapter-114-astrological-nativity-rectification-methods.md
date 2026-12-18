@@ -94,9 +94,8 @@ Bate 的案例展示了校正技术如何运作，也显示其局限。他根据
 
 1. Ptolemy. *Tetrabiblos*, Book III, chapters 2–3. 参见 F. E. Robbins 英译本，Loeb Classical Library, 1940.
 2. Steel, Carlos, Steven Vanden Broecke, David Juste, and Shlomo Sela. *The Astrological Autobiography of a Medieval Philosopher: Henry Bate’s Nativitas (1280–81).* Leuven University Press, 2018.
-3. Sela, Shlomo. *Abraham Ibn Ezra and the Rise of Medieval Hebrew Science*. Brill, 2003.
-4. Juste, David. “The Impact of Arabic Sources on Medieval Latin Astrology.” 相关研究可与 Henry Bate 作品校勘本的导论和书目互证。
-5. Burnett, Charles. “The Introduction of Arabic Learning into England.” 作为拉丁西欧阿拉伯学术传播的背景阅读。
+3. Sela, Shlomo. *Abraham Ibn Ezra on Nativities and Continuous Horoscopy: A Parallel Hebrew-English Critical Edition of the Book of Nativities and the Book of Revolution*. Brill, 2013.
+4. Juste, David, and Carlos Steel. “The Manuscript Tradition of Henry Bate’s Nativitas.” In *The Astrological Autobiography of a Medieval Philosopher: Henry Bate’s Nativitas (1280–81)*, Leuven University Press, 2018.
 
 ## 证据边界
 
