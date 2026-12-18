@@ -174,3 +174,5 @@
 - [Chapter 118 — 福曼与纳皮尔的占星个案簿：咨询记录、医疗实践与早期现代日常生活](volume-01-foundations/chapter-118-forman-napier-astrological-casebooks.md)
 
 - [Chapter 119 — 莫卧儿印度的波斯—梵文星学交流：宫廷占星、数学天文学与知识翻译](volume-01-foundations/chapter-119-mughal-indic-islamicate-astral-sciences.md)
+
+- [Chapter 120 — 亚美尼亚传统中的黄道人体：历书、星象图像与跨文化知识](volume-01-foundations/chapter-120-armenian-zodiac-manuscripts.md)
