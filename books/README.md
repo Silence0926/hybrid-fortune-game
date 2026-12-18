@@ -186,3 +186,5 @@
 - [Chapter 124 — 文艺复兴意大利的君主死亡预言：占星情报、宫廷政治与信息控制](volume-01-foundations/chapter-124-renaissance-astrology-political-death-prognostication.md)
 
 - [Chapter 125 — 瘟疫、天象与群体健康：近代早期英格兰的占星流行病预言](volume-01-foundations/chapter-125-astrology-plague-epidemic-prognostication-england.md)
+
+- [Chapter 126 — 埃莉诺·科巴姆案：占星术、招魂术与十五世纪英格兰的禁忌知识](volume-01-foundations/chapter-126-eleanor-cobham-astrology-necromancy-heresy.md)
