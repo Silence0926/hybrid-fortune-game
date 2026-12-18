@@ -156,3 +156,5 @@
 - [Chapter 109 — 中世纪犹太占星学：希伯来文本、阿拉伯知识与跨文化翻译](volume-01-foundations/chapter-109-medieval-jewish-astrology-hebrew-arabic-transmission.md)
 
 - [Chapter 110 — 奥斯曼宫廷占星学：首席占星官、历书预测与帝国政治](volume-01-foundations/chapter-110-ottoman-court-astrology-munajjim-prognostication-politics.md)
+
+- [Chapter 111 — 莫卧儿印度的占星知识交流：波斯语、梵语与跨传统技术互译](volume-01-foundations/chapter-111-mughal-india-persian-sanskrit-astrological-exchange.md)
