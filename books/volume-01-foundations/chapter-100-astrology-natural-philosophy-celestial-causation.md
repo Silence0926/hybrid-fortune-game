@@ -1,72 +1,78 @@
-# Chapter 100 — Astrology, Natural Philosophy, and Celestial Causation
+# Chapter 100 — 占星学、自然哲学与天体因果论
 
 ## English abstract
 
-This chapter examines how premodern astrologers explained the relationship between celestial motions and terrestrial change. Rather than treating astrology as a timeless system or assuming that Aristotle personally established horoscopic doctrine, it follows the later appropriation of natural-philosophical concepts: cosmic continuity, elemental qualities, celestial motion, and causal influence. Ptolemy’s *Tetrabiblos* is considered as a program of rationalization that linked astrological judgment to astronomy while acknowledging uncertainty and local variation. The chapter then distinguishes physical causation, signification, and divinatory inference, before tracing how these models became contested during the Scientific Revolution. The aim is historical reconstruction, not endorsement of astrological claims as modern science.
+This chapter examines how premodern astrologers explained the relationship between celestial motions and terrestrial change. It distinguishes physical causation, cosmic correspondence, and divinatory inference, while tracing the selective appropriation of Aristotelian concepts and Ptolemy’s naturalistic defence of astrology. It also considers why early modern changes in natural philosophy and university curricula weakened astrology’s academic position. The chapter reconstructs historical arguments without endorsing astrological prediction as contemporary science.
 
-## 1. The historical problem: what could the heavens do?
+## 一、问题的提出：天体如何与地上世界发生关系？
 
-For much of antiquity and the medieval period, astronomy and astrology were not separated according to the modern institutional boundary between an empirical natural science and a divinatory practice. The terms themselves had overlapping histories, and mathematical astronomy supplied the positions and cycles on which astrological judgments depended. Yet the relationship was never simple. Astronomers could calculate where a planet appeared; natural philosophers debated what celestial bodies were and how they might affect the sublunary world; astrologers proposed rules for interpreting those relations in weather, agriculture, health, politics, and individual life.
+在古代、中世纪以及近代早期的欧洲知识体系中，天文学与占星学并非始终按照现代学科分类彼此分离。天文学通常涉及天体位置、运动周期与数学计算；占星学则试图解释这些天象与地上事物之间可能存在的联系。然而，这种区分并不意味着两者毫无交集。占星判断依赖天文计算提供的位置资料，而天体是否能够影响地上世界，又涉及自然哲学、医学、气象学与宇宙论等问题。
 
-A useful historical question is therefore not whether ancient people believed “the stars control everything,” but which causal models were available, how they were argued for, and where their limits were placed. Celestial influence could be understood as a physical process, as a correspondence within an ordered cosmos, or as a sign whose meaning required interpretation. These models sometimes overlapped, but they were not identical.
+因此，研究前现代占星学时，不能只问古人是否相信“星体决定命运”，而应进一步追问：他们提出了哪些影响模型？他们如何解释天体与地上变化的联系？他们是否承认预测的限制？不同作者之间又存在哪些分歧？
 
-The distinction matters because modern summaries often flatten a complex intellectual history into a single doctrine. Premodern authors disagreed about determinism, the reliability of prediction, the role of human choice, and the degree to which celestial configurations could explain particular events. The history of astrology is partly the history of these disagreements.
+前现代知识传统中至少存在三种可以区分的解释方式。第一种是因果解释，认为天体运动能够产生或改变地上现象；第二种是对应关系，认为天上与地上处于同一宇宙秩序之中，二者存在结构性的关联；第三种是征兆解释，把某种天象视为未来事件或隐藏状态的标记，由解释者据此推断。历史作者可能同时使用这些方式，但三者并不能简单等同。某个行星“象征”战争，不必然意味着该行星通过物理机制直接制造战争。
 
-## 2. Aristotle and the later construction of Aristotelian astrology
+这一区分十分重要。现代读者容易把不同时期、不同作者的论述压缩成一套固定教义，忽略占星学内部长期存在的争论。预测是否可靠、人的意志是否自由、天体影响是否具有普遍性、个别事件能否由星象推断，都是历史上反复讨论的问题。
 
-Aristotle’s natural philosophy provided concepts that later writers could adapt: a cosmos divided into celestial and sublunary regions, a theory of elements and qualities, and an account of change through causes. However, Aristotle did not author the developed system of natal astrology found in later horoscopic texts. It is more accurate to speak of later astrologers and philosophers appropriating Aristotelian concepts than to describe astrology as a doctrine directly taught by Aristotle.
+## 二、亚里士多德自然哲学与后世的占星学吸收
 
-In an Aristotelian framework, the region below the Moon was subject to generation and corruption. Fire, air, water, and earth were associated with combinations of hot, cold, moist, and dry. Celestial motion could be treated as a condition influencing the changing mixture of terrestrial qualities. This offered a vocabulary through which astrologers could discuss seasonal variation, weather, bodily temperament, and the effects attributed to planets.
+亚里士多德的自然哲学为后世提供了一套重要概念：宇宙具有秩序，月下世界处于生成与变化之中，物质变化可以通过元素、性质与原因来解释。后来的占星作者从这套思想资源中选择部分概念，将其用于说明天体与地上现象的联系。
 
-The resulting synthesis was selective. Astrological authors did not simply reproduce Aristotle. They combined philosophical concepts with mathematical astronomy, inherited divinatory techniques, medical reasoning, and observations of recurring natural cycles. The phrase “Aristotelian astrology” consequently describes a historical adaptation, not a single uniform school.
+但必须明确：亚里士多德并没有创立后世完整的本命占星体系。将占星学直接称为“亚里士多德所教导的学说”并不准确。更严谨的表述是，后世作者借用了亚里士多德式宇宙论与自然哲学语言，为既有的占星技术提供理论说明。因此，“亚里士多德式占星学”描述的是一种历史上的思想吸收与改造，而不是亚里士多德本人建立的统一学派。
 
-## 3. Ptolemy’s naturalistic programme
+在亚里士多德式宇宙结构中，月下世界是变化、生成与消亡发生的区域。火、气、水、土四元素与热、冷、湿、干等性质相关。后世自然哲学家和占星作者可以据此讨论季节变化、气候、身体状态与环境条件，并把天体的规律运动视为地上变化的一个影响因素。
 
-The opening of Ptolemy’s *Tetrabiblos* is central to the history of astrological justification. Ptolemy presents the study of celestial configurations as having two connected parts: the mathematical study of motions and the investigation of the changes associated with those motions in the terrestrial environment. The *Almagest* and *Tetrabiblos* thus form complementary projects in his intellectual architecture, although they ask different questions.
+这种结合并不是简单地把哲学理论套在占星术上。占星作者还吸收了数学天文学、医学经验、历法知识与既有的占卜技术。其理论结构来自多种知识传统的交汇。不同作者对行星性质、元素关系与具体影响的解释也并不完全一致，不能把所有文本都视为同一套标准化系统。
 
-Ptolemy’s account gives particular attention to the Sun and Moon. Solar cycles are associated with seasons and changes in heat and dryness; lunar cycles are linked to tides and other rhythms. He uses familiar natural observations to argue that celestial bodies can have effects on the world below. This is not the same as demonstrating every specific natal prediction. It is an attempt to establish a general rationale for celestial influence.
+## 三、托勒密的自然主义论证
 
-Equally important is Ptolemy’s caution. Astrological judgment is conjectural because earthly outcomes are shaped by multiple conditions. Country, climate, upbringing, bodily constitution, and surrounding circumstances can modify what a celestial configuration might otherwise suggest. A theory that ignores these variables claims more certainty than its own premises permit.
+托勒密《四书》是古代占星学理论史的重要文献。他试图把占星学放进一个以数学天文学为基础的知识体系中。在他的学术构想中，研究天体运动与研究天体对地上世界的影响是相互关联、但任务不同的工作。《至大论》主要处理天体运动的数学描述，《四书》则讨论这些运动与地上变化之间的关系。
 
-Ptolemy’s position therefore contains both an ambitious claim and an epistemic restraint. The heavens matter within his model, but they do not erase the complexity of terrestrial life. His comparison with medicine is instructive: a physician may reason from general patterns while still attending to the individual patient. The analogy explains why astrology, in Ptolemy’s view, could be useful without being infallible.
+托勒密尤其重视太阳与月亮的影响。他以太阳与季节变化、热与干燥之间的联系为例，也讨论月亮与潮汐及其他周期性现象的关系。这些例子构成一种自然主义论证：既然天体周期与地上环境存在可观察的联系，那么研究天体对地上世界的影响便不应在一开始就被排除。
 
-## 4. Celestial qualities, elements, and the body
+然而，托勒密并未因此主张占星判断可以达到绝对确定。他承认地上事件受到多种条件共同影响，国家、地区、气候、成长环境、身体状况与生活习惯都可能改变个体实际经历。仅凭出生时的天象，不能完全解释一个人的全部生活。托勒密把占星学与医学相比较：医生可以依据一般规律判断病情，但仍然必须考虑患者个体差异。
 
-The vocabulary of hot, cold, moist, and dry connected cosmology with medicine and natural history. Planetary qualities were interpreted in relation to elemental combinations, while the body was understood through a changing balance of qualities and humours. Such frameworks made it possible for astrologers and physicians to discuss celestial timing and bodily constitution within a shared language.
+这使托勒密的理论同时包含两个方面：一方面，他试图为天体影响建立自然哲学上的合理性；另一方面，他承认从一般影响推导具体事件时存在不确定性。后世若只引用其自然影响论，却忽略他对环境与个体差异的强调，就会把他的论证解释得过于绝对。
 
-This shared vocabulary should not be mistaken for a stable or universally accepted medical system. Authors differed in their assignment of qualities, in the degree of importance they gave to planetary combinations, and in the practical use they made of astrological timing. Nor should historical medical theories be treated as equivalent to modern physiology. Their significance lies in how they organized observation and explanation within their own intellectual setting.
+## 四、天体性质、元素理论与身体观
 
-The relationship between celestial influence and bodily response also raised questions of scale. A seasonal change might affect a population broadly; an individual horoscope attempted a much more specific judgment. The inference from general environmental influence to an individual outcome was precisely where uncertainty increased. Ptolemy’s attention to country and upbringing shows that ancient astrologers could recognize this problem even when they accepted the premise of astral influence.
+前现代医学与自然哲学常使用热、冷、湿、干等性质描述物质与身体状态。占星学也使用类似语言讨论行星性质，并将其与元素、季节和身体气质联系起来。由此，天文学、占星学与医学在某些历史时期共享了一套描述自然变化的术语。
 
-## 5. Causes, signs, and the limits of prediction
+这种共享语言有助于理解当时知识体系的内部逻辑，但不能将其误认为现代生理学。古代与中世纪医学中的体液、元素和性质理论具有自身的历史背景，其概念体系与现代细胞生物学、内分泌学或分子医学并不相同。研究者应当解释它们在历史文本中的作用，而不是直接把古代术语翻译成现代医学结论。
 
-Three modes of reasoning need to be kept distinct. First, a causal account claims that celestial bodies produce or modify terrestrial effects. Second, a semiotic account treats a configuration as a sign of an event without necessarily claiming that it physically causes it. Third, a divinatory account treats a configuration as a meaningful pattern from which an interpreter infers an outcome. Historical authors could combine these modes, but an argument in one category does not automatically establish the others.
+另一个重要问题是推论尺度。季节变化可能影响一个地区的农业、气候与疾病分布；个人本命占星则试图对特定个体作出更细致的判断。从群体层面的环境影响推导个人命运，需要额外的理论假设与解释规则。尺度越具体，推论所面临的不确定性通常也越高。
 
-The distinction is especially important when reading ancient texts. A statement that a planet signifies conflict is not necessarily a claim that the planet mechanically produces conflict. Conversely, a claim that the Sun heats the Earth is a physical proposition within ancient cosmology, not proof that a particular horoscope can predict an individual event. The move from general natural influence to detailed prediction requires additional assumptions and interpretive rules.
+托勒密对地域、气候与成长环境的关注，说明古代作者并非完全没有意识到这个问题。天体影响即使在其理论中成立，也不意味着所有个体会以相同方式回应同一配置。占星判断必须考虑环境与个体条件，而这些条件又很难被完全量化。
 
-Astrological practice also depended on technical choices: the accuracy of planetary positions, the selection of relevant configurations, the classification of places and times, and the interpreter’s judgment. Errors could arise at every stage. This is one reason why the history of astrological criticism cannot be reduced to a sudden modern discovery that prediction sometimes fails. Ancient and medieval authors already debated the reliability, scope, and proper use of the art.
+## 五、因果、征兆与占卜推断的区别
 
-## 6. Early modern transformation and the crisis of celestial influence
+研究占星学时，必须区分三个层次。其一是物理因果：某个天体或其运动被认为会产生地上影响。其二是符号或征兆关系：某种天象被视为某类事件的标记，但不一定声称它在物理上制造了该事件。其三是占卜推断：解释者根据特定规则，将天象转换成关于未来或隐藏状态的判断。
 
-The Scientific Revolution did not simply replace an irrational worldview with a rational one. Early modern natural philosophers reconsidered the structure of the heavens, the nature of matter, motion, magnetism, occult qualities, and action at a distance. Some of these debates initially created new possibilities for thinking about celestial influence; others eventually undermined the explanatory frameworks on which traditional astrology relied.
+这三种层次可能在同一文本中交错出现，却不能互相替代。若文本说火星与冲突相关，研究者不能立即断定作者主张火星通过某种物理力量造成战争。相反，若文本讨论太阳热量对季节的影响，也不能由此证明某个个人星盘能够准确预测具体事件。一般自然影响与个别命运预测之间仍然存在一段需要论证的距离。
 
-As mechanical philosophies gained influence, explanations based on hidden qualities and broad cosmic sympathies faced demands for more specific mechanisms. The changing status of Aristotelian natural philosophy also affected astrology’s institutional position. When university curricula and textbooks reorganized the study of nature, astrology lost some of the intellectual settings in which it had previously been taught.
+占星判断本身还依赖许多技术条件：行星位置是否计算准确、采用何种黄道与宫位体系、选择哪些相位或配置、如何判断某一因素的优先级，以及解释者是否正确运用规则。误差可能发生在计算、文本传承、规则选择与解释等不同环节。占星史上的争论不仅是哲学立场的冲突，也涉及技术可靠性与实践经验。
 
-This transition was uneven. Astrology continued in almanacs, medicine, court culture, and popular print after its academic standing weakened. It is therefore misleading to describe the process as a single date on which astrology disappeared. The transformation involved institutions, methods, philosophical commitments, and changing standards of evidence.
+## 六、近代早期的自然哲学转型
 
-## 7. How to read the sources responsibly
+科学革命并非一场简单的“理性取代迷信”的单线过程。十六至十八世纪的自然哲学家重新讨论宇宙结构、运动、物质、磁力、隐秘性质以及远距离作用等问题。一些新理论最初仍为讨论天体影响留下空间，另一些理论则逐渐要求对自然现象提出更明确、可检验的机制。
 
-A historically responsible reading begins by identifying the genre and purpose of each source. A theoretical defence of astrology, a medical election, a weather calendar, a university lecture, and a polemical attack do not provide interchangeable evidence. Each addresses a different audience and has different rhetorical aims.
+随着机械哲学与实验研究的影响扩大，依赖隐秘性质或广泛宇宙感应的解释受到更严格的质疑。亚里士多德自然哲学在大学课程中的地位发生变化，也影响了占星学的学术位置。当大学教材和课程重新组织自然知识时，占星学逐渐失去过去在数学、医学与自然哲学之间所占据的部分制度空间。
 
-The reader should also distinguish an author’s explicit argument from later summaries of that argument. Ptolemy’s own account, later Aristotelian interpretations, and modern historians’ reconstructions belong to different layers of evidence. Where a text uses a causal vocabulary, the historian must ask what kind of cause is meant in that intellectual context rather than importing a modern definition without qualification.
+但这不是一个瞬间完成的过程。占星学在学术地位下降之后，仍然继续存在于历书、医学实践、宫廷文化、出版物与大众读物之中。学术制度中的边缘化，并不等于社会实践立即消失。研究者应当分别考察大学教育、出版市场、专业实践与大众文化，避免用单一时间点概括整个转型。
 
-Finally, historical explanation should not be confused with scientific validation. Demonstrating that a system had a coherent rationale in its own period does not establish that its predictions are empirically reliable today. Conversely, identifying its limits does not remove its importance for the history of mathematics, medicine, philosophy, and the organization of natural knowledge.
+## 七、史料阅读方法
 
-## Conclusion
+阅读占星史料时，首先要辨别文献类型。理论辩护、医学择时、天气历书、大学讲义、宫廷报告与反占星论战，具有不同的写作目的与受众，不能被当成相同类型的证据。某篇理论文本表达的是作者希望建立的知识体系，不一定能够直接说明普通实践者如何工作。
 
-Astrology’s relationship with natural philosophy was a sustained intellectual negotiation over how the heavens and Earth were connected. Aristotelian concepts supplied a vocabulary for terrestrial change; Ptolemy developed a naturalistic rationale while acknowledging conjecture; and early modern transformations altered the standards by which celestial causes could be defended. The result was neither a single unchanging doctrine nor a simple story of progress. It was a contested history of explanation, inference, and authority.
+其次，应区分原始作者的论证、后世编者的整理与现代研究者的解释。托勒密的文本、后世亚里士多德式解释，以及当代科学史家的重构，属于不同层次。研究者不能把现代概念不加说明地投射到古代文本中。
 
-## References and further reading
+最后，历史上的理论连贯性不等于现代科学验证。证明某种占星理论在其时代具有系统结构，并不能证明它的预测在今天具有可靠的实证效力；指出其预测局限，也不意味着它在数学史、医学史、哲学史与知识制度史上没有研究价值。
+
+## 结论
+
+占星学与自然哲学的关系，是一段围绕天与地如何相互联系而展开的长期知识协商。亚里士多德式自然哲学为后世提供了描述地上变化的概念资源；托勒密试图以数学天文学与自然影响论为占星学建立理论基础，同时承认判断具有推测性；近代早期自然哲学与大学制度的变化，则逐渐改变了天体因果论的学术地位。这段历史既不是一套始终不变的教义，也不是简单的进步故事，而是关于解释、推断与知识权威的持续争论。
+
+## 参考文献与进一步阅读
 
 1. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library 435. Cambridge, MA: Harvard University Press, 1940.
 2. Feke, Jacqueline. *Ptolemy’s Philosophy: Mathematics as a Way of Life*. Princeton: Princeton University Press, 2018.
@@ -74,6 +80,6 @@ Astrology’s relationship with natural philosophy was a sustained intellectual 
 4. Hall, Claire. “Horoscopes of the Moon: Weather Prediction as Astrology in Ptolemy’s Tetrabiblos.” *Early Science and Medicine* 26, no. 3 (2021): 231–253. https://doi.org/10.1163/15733823-02630018.
 5. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Planetary Science*. Oxford University Press.
 
-## Evidence boundary
+## 证据边界
 
-This chapter reconstructs historical theories and debates; it does not endorse astrological causation as established contemporary science. “Aristotelian astrology” is used as a label for later appropriations of Aristotelian natural philosophy, not as a claim that Aristotle formulated natal astrology. The surviving textual record is selective, and the relationship between theoretical treatises and everyday practice requires further source-specific research.
+本章重建的是历史上的理论与论争，并不认可占星因果论已经成为当代科学事实。“亚里士多德式占星学”指后世对亚里士多德自然哲学的选择性吸收，不表示亚里士多德本人创立了本命占星体系。现存文献具有选择性，理论文本与日常实践之间的关系仍需通过具体地区、时期与文献类型进一步研究。
