@@ -139,3 +139,4 @@
 - [Chapter 95 — Astrology, Calendar Reform, and the Politics of Civil Time](volume-01-foundations/chapter-95-astrology-calendar-reform-and-civil-time.md)
 - [Chapter 96 — Astrological Instruments, Volvelles, and Computational Tools](volume-01-foundations/chapter-96-astrological-instruments-volvelles-and-computational-tools.md)
 - [Chapter 97 — Astrology, Royal Nativities, Succession, and Political Legitimacy](volume-01-foundations/chapter-97-astrology-royal-nativities-succession-and-political-legitimacy.md)
+- [Chapter 98 — Western Astrology, Colonial Encounters, and Global Circulation](volume-01-foundations/chapter-98-western-astrology-colonial-encounters-and-global-circulation.md)
