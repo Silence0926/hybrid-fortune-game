@@ -67,7 +67,7 @@ Casebooks Project 的数字版将部分固定字段转录并结构化，使姓�
 1. Kassell, Lauren, Michael Hawkins, Robert Ralley, John Young, Joanne Edge, Janet Yvonne Martin-Portugues, and Natalie Kaoukji, eds. *The Casebooks of Simon Forman and Richard Napier, 1596–1634: A Digital Edition*. University of Cambridge. https://casebooks.lib.cam.ac.uk/
 2. Kassell, Lauren, Michael Hawkins, Robert Ralley, and John Young. “What Are the Casebooks?” *A Critical Introduction to the Casebooks of Simon Forman and Richard Napier, 1596–1634*. University of Cambridge.
 3. Kassell, Lauren. *Medicine and Magic in Elizabethan London: Simon Forman—Astrologer, Alchemist, and Physician*. Oxford: Clarendon Press, 2005.
-4. Kassell, Lauren. “Casebooks in Early Modern England: Reading, Writing, and the Nature of Knowledge.” *Studies in History and Philosophy of Science* 43 (2012). 
+4. Kassell, Lauren. “Casebooks in Early Modern England: Medicine, Astrology, and Written Records.” *Social History of Medicine* 27, no. 4 (2014): 595–625. 
 5. Cambridge Casebooks Project. “Teaching and Research with Casebooks”; “The Manuscripts”; “Forman’s Astrologicalle Judgmentes.” https://casebooks.lib.cam.ac.uk/
 
 ## 证据边界
