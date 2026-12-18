@@ -204,3 +204,5 @@
 - [Chapter 133 — 冥王星的发现与占星学吸收：天文学分类、象征建构和现代时间尺度](volume-01-foundations/chapter-133-pluto-discovery-astrological-reception.md)
 
 - [Chapter 134 — 木星—土星大合相与历史占星学：萨珊波斯传统、阿拉伯知识传承和欧洲政治预言](volume-01-foundations/chapter-134-jupiter-saturn-great-conjunctions-political-astrology.md)
+
+- [Chapter 135 — 地震、天象与自然占星：近代早期欧洲灾害解释中的星象因果与知识边界](volume-01-foundations/chapter-135-earthquakes-celestial-omens-natural-astrology.md)
