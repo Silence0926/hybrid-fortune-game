@@ -150,3 +150,5 @@
 - [Chapter 106 — 埃及分旬星与希腊化占星：星时系统、天文图像与黄道整合](volume-01-foundations/chapter-106-egyptian-decans-star-clocks-and-hellenistic-astrology.md)
 
 - [Chapter 107 — 巴比伦黄道的形成与星座名称：从观测分区到希腊化占星语言](volume-01-foundations/chapter-107-babylonian-zodiac-sign-names-and-greek-transmission.md)
+
+- [Chapter 108 — 中期拜占庭占星学：阿拉伯—希腊文本、手稿编纂与知识再组织](volume-01-foundations/chapter-108-middle-byzantine-astrology-arabic-greek-manuscripts.md)
