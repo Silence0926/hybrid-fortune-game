@@ -226,3 +226,5 @@
 - [Chapter 144 — 十八世纪英国占星历书与大众出版：商业印刷、预测文化和知识阶层分化](volume-01-foundations/chapter-144-eighteenth-century-almanacs-popular-astrology.md)
 
 - [Chapter 145 — 新西班牙的占星与未来知识：殖民社会、日常占卜和宗教审查](volume-01-foundations/chapter-145-astrology-colonial-new-spain-prediction-inquisition.md)
+
+- [Chapter 146 — 威廉·莉莉与伦敦大火预言：占星、象征图像和政治审查](volume-01-foundations/chapter-146-william-lilly-great-fire-prophecy-1666.md)
