@@ -21,15 +21,11 @@
 
 12. [第十二章　年度推运与岁主：古典占星如何组织年度时间](volume-01-foundations/chapter-12-annual-profections-and-the-lord-of-the-year.md)
 
-
 13. [第十三章　太阳回归与年度回归盘：古典占星如何重建一年的天象](volume-01-foundations/chapter-13-solar-returns-and-the-annual-revolution.md)
 
 14. [第十四章　日月食与朔望周期：古典占星中的光体周期和天象判断](volume-01-foundations/chapter-14-eclipses-and-lunations.md)
 
-
-
 15. [第十五章　从希腊化世界到阿拉伯语学术：占星知识的翻译、保存与再创造](volume-01-foundations/chapter-15-translation-and-transmission-of-astrology.md)
-
 
 16. [第十六章　择时占星与行动的开端：Katarchic传统、文本证据和时间判断](volume-01-foundations/chapter-16-electional-astrology-and-katarchic-practice.md)
 
@@ -273,3 +269,5 @@
 
 - [第172章　中世纪气象占星：天体周期、天气预报与自然哲学的边界](volume-01-foundations/chapter-172-medieval-astrometeorology-weather-forecasting.md)
 - [第173章　中世纪择时占星：行动时机、阿拉伯文本传统与实践证据](volume-01-foundations/chapter-173-medieval-electional-astrology-practice.md)
+
+- [第174章　帖木儿宫廷的占星师家族：波斯手稿边注、星命文本与跨区域知识网络](volume-01-foundations/chapter-174-timurid-astrologer-families-manuscript-marginalia.md)
