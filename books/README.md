@@ -267,3 +267,4 @@
 - [第166章　拜占庭占星学的阿拉伯—希腊重构：手稿汇编、翻译层次与知识再组织](volume-01-foundations/chapter-166-byzantine-arabo-greek-astrology-manuscripts.md)
 - [第167章　曼努埃尔一世与占星术的正当性：拜占庭宫廷、自然因果与神学边界](volume-01-foundations/chapter-167-manuel-i-komnenos-defense-astrology.md)
 - [第168章　拜占庭医学占星学：疾病预后、关键日与医疗择时](volume-01-foundations/chapter-168-byzantine-medical-astrology-iatromathematica.md)
+- [第169章　阿拔斯时代的医学占星：巴格达医师、疾病关键日与天体因果的争论](volume-01-foundations/chapter-169-abbasid-medical-astrology-critical-days-physicians.md)
