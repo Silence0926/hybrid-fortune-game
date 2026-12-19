@@ -230,3 +230,5 @@
 - [Chapter 146 — 威廉·莉莉与伦敦大火预言：占星、象征图像和政治审查](volume-01-foundations/chapter-146-william-lilly-great-fire-prophecy-1666.md)
 
 - [Chapter 147 — 开普勒的星盘档案与占星实践：从理论改革到咨询、记录和预测](volume-01-foundations/chapter-147-johannes-kepler-horoscope-collection-practice.md)
+
+- [Chapter 148 — 莫兰与法国宫廷占星：赞助政治、知识争论和职业边缘化](volume-01-foundations/chapter-148-jean-baptiste-morin-french-court-astrology.md)
