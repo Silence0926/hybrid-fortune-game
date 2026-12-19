@@ -232,3 +232,5 @@
 - [Chapter 147 — 开普勒的星盘档案与占星实践：从理论改革到咨询、记录和预测](volume-01-foundations/chapter-147-johannes-kepler-horoscope-collection-practice.md)
 
 - [Chapter 148 — 莫兰与法国宫廷占星：赞助政治、知识争论和职业边缘化](volume-01-foundations/chapter-148-jean-baptiste-morin-french-court-astrology.md)
+
+- [Chapter 149 — 荷兰共和国天文学家的占星退场：莱顿学术文化、笛卡尔主义与知识边界](volume-01-foundations/chapter-149-dutch-astronomers-marginalization-astrology.md)
