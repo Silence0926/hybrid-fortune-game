@@ -234,3 +234,5 @@
 - [Chapter 148 — 莫兰与法国宫廷占星：赞助政治、知识争论和职业边缘化](volume-01-foundations/chapter-148-jean-baptiste-morin-french-court-astrology.md)
 
 - [Chapter 149 — 荷兰共和国天文学家的占星退场：莱顿学术文化、笛卡尔主义与知识边界](volume-01-foundations/chapter-149-dutch-astronomers-marginalization-astrology.md)
+
+- [十七世纪秘鲁的占星知识：自然哲学、医学实践与南半球天空](volume-01-foundations/chapter-150-astrology-seventeenth-century-peru-natural-medical-southern-skies.md)
