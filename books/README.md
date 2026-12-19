@@ -182,4 +182,4 @@
 - [第176章　皮科对占星预言的批判：自由意志、自然因果与文艺复兴知识论](volume-01-foundations/chapter-176-pico-critique-of-judicial-astrology.md)
 - [第177章　约翰·阿布拉米奥斯与晚期拜占庭占星学：阿拉伯—希腊文本、手稿网络与知识迁移](volume-01-foundations/chapter-177-john-abramios-byzantine-arabic-greek-astrology.md)
 - [第178章　希腊化占星中的福点、灵点与命运点：计算规则、象征体系及文本传承](chapter-178-hellenistic-astrological-lots-fortune-spirit.md)
-- [第179章　早期现代英格兰问事占星：福曼、纳皮尔与个案簿知识](chapter-179-early-modern-english-horary-astrology-forman-napier.md)
+- [第179章](volume-01-foundations/chapter-179-early-modern-english-horary-astrology-forman-napier.md)
