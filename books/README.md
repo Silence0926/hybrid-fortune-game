@@ -212,3 +212,5 @@
 - [Chapter 137 — 华尔街与占星预测：镀金时代至大萧条前后的金融投机、未来叙事与预测权威](volume-01-foundations/chapter-137-astrology-wall-street-financial-speculation.md)
 
 - [Chapter 138 — 教会历法改革与占星知识：格里高利历、复活节计算和罗马教廷的天文学政治](volume-01-foundations/chapter-138-astrology-gregorian-calendar-reform-papacy.md)
+
+- [Chapter 139 — 萨法维伊朗的宫廷占星师与时间专家：星命、历法换算和王权咨询](volume-01-foundations/chapter-139-safavid-munajjim-court-timekeeping.md)
