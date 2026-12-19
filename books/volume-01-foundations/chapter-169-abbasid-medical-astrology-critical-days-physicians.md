@@ -75,10 +75,10 @@ Avicenna 对占星的批评也不能被解释为整个伊斯兰世界一致反�
 ## 参考文献与进一步阅读
 
 1. Pormann, Peter E., and Emilie Savage-Smith. *Medieval Islamic Medicine*. Edinburgh: Edinburgh University Press, 2007.
-2. Cooper, Glen M. “Rational and Empirical Medicine in Ninth-Century Baghdad: Qusṭā ibn Lūqā’s Questions on the Critical Days in Acute Illnesses.” *Arabic Sciences and Philosophy* 24 (2014).
+2. Cooper, Glen M. “Rational and Empirical Medicine in Ninth-Century Baghdad: Qusṭā ibn Lūqā’s ‘Questions on the Critical Days in Acute Illnesses’.” *Arabic Sciences and Philosophy* 24, no. 1 (2014): 69–102. https://doi.org/10.1017/S095742391300009X.
 3. Pingree, David. “Astrology.” In *Religion, Learning and Science in the ‘Abbasid Period*, 290–300. Cambridge: Cambridge University Press, 1990. https://doi.org/10.1017/CHO9781139424912.018.
 4. Avicenna. *The Canon of Medicine*. Translated editions should be consulted alongside the Arabic text for the sections on crises and critical days.
-5. Saif, Liana. “Between Medicine and Religion: The Use of Astrology in Medieval Islam.” Consult the relevant scholarly edition and chapter metadata before citation in a critical bibliography.
+5. Pormann, Peter E. “The Physician and the Medical Marketplace.” In *Medieval Islamic Medicine*, by Peter E. Pormann and Emilie Savage-Smith. Edinburgh: Edinburgh University Press, 2007.
 
 ## 证据边界
 
