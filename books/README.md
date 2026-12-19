@@ -244,3 +244,5 @@
 - [Chapter 153 — 奥斯曼帝国首席占星师制度：宫廷历书、择时服务与国家知识行政](volume-01-foundations/chapter-153-ottoman-chief-astrologer-institution-calendar-politics.md)
 
 - [第154章　莫斯科罗斯的占星知识与政治论辩：卡尔波夫、马克西姆希腊人与宫廷数学家](volume-01-foundations/chapter-154-muscovite-astrology-fedor-karpov-court-knowledge.md)
+
+- [第155章　阿拉贡王权的星辰科学：佩雷三世、佩雷·恩吉尔贝特与达尔毛·塞斯普拉内斯](volume-01-foundations/chapter-155-crown-of-aragon-court-astrology-pere-engilbert-sesplanes.md)
