@@ -183,3 +183,4 @@
 - [第177章　约翰·阿布拉米奥斯与晚期拜占庭占星学：阿拉伯—希腊文本、手稿网络与知识迁移](volume-01-foundations/chapter-177-john-abramios-byzantine-arabic-greek-astrology.md)
 - [第178章　希腊化占星中的福点、灵点与命运点：计算规则、象征体系及文本传承](chapter-178-hellenistic-astrological-lots-fortune-spirit.md)
 - [第179章](volume-01-foundations/chapter-179-early-modern-english-horary-astrology-forman-napier.md)
+- [第180章　早期现代占星历书与大众印刷文化：年度预言、医疗知识和读者社会](volume-01-foundations/chapter-180-early-modern-almanacs-astrology-print-culture.md)
