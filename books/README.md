@@ -252,3 +252,5 @@
 - [第157章　温塞斯拉斯四世的星象书：布拉格宫廷、特尔齐斯科与图像化天文学](volume-01-foundations/chapter-157-wenceslas-iv-prague-astrological-manuscripts-terzysko.md)
 
 - [第158章　查理五世宫廷的占星争论：尼科尔·奥雷姆、王权知识与预言边界](volume-01-foundations/chapter-158-charles-v-french-court-astrology-oresme.md)
+
+- [第159章　萨法维王朝的宫廷星学：首席占星官、沙阿决策与波斯知识文化](volume-01-foundations/chapter-159-safavid-court-astrology-munajjim.md)
