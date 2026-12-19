@@ -240,3 +240,5 @@
 - [克拉科夫大学的占星预言：历书、社会职业与晚期中世纪日常生活](volume-01-foundations/chapter-151-krakow-astrological-prognostics-social-life.md)
 
 - [Chapter 152 — 马加什·科维努斯宫廷的占星政治：匈牙利文艺复兴、顾问网络与王权形象](volume-01-foundations/chapter-152-matthias-corvinus-court-astrology-hungary.md)
+
+- [Chapter 153 — 奥斯曼帝国首席占星师制度：宫廷历书、择时服务与国家知识行政](volume-01-foundations/chapter-153-ottoman-chief-astrologer-institution-calendar-politics.md)
