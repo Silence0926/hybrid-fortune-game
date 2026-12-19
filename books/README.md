@@ -214,3 +214,5 @@
 - [Chapter 138 — 教会历法改革与占星知识：格里高利历、复活节计算和罗马教廷的天文学政治](volume-01-foundations/chapter-138-astrology-gregorian-calendar-reform-papacy.md)
 
 - [Chapter 139 — 萨法维伊朗的宫廷占星师与时间专家：星命、历法换算和王权咨询](volume-01-foundations/chapter-139-safavid-munajjim-court-timekeeping.md)
+
+- [Chapter 140 — 莫卧儿帝国的王室星盘：出生占星、帝王合法性与波斯—梵文知识交流](volume-01-foundations/chapter-140-mughal-horoscopes-imperial-legitimacy.md)
