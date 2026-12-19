@@ -265,3 +265,4 @@
 
 - [第165章　耶稣会的占星知识：印刷文本、课堂手稿与早期现代数学教育]( volume-01-foundations/chapter-165-jesuit-astrology-print-manuscript.md )
 - [第166章　拜占庭占星学的阿拉伯—希腊重构：手稿汇编、翻译层次与知识再组织](volume-01-foundations/chapter-166-byzantine-arabo-greek-astrology-manuscripts.md)
+- [第167章　曼努埃尔一世与占星术的正当性：拜占庭宫廷、自然因果与神学边界](volume-01-foundations/chapter-167-manuel-i-komnenos-defense-astrology.md)
