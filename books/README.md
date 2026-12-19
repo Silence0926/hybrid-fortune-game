@@ -250,3 +250,5 @@
 - [第156章　阿方索天文表：卡斯蒂利亚宫廷、阿拉伯语知识与欧洲占星计算](volume-01-foundations/chapter-156-alfonsine-tables-castilian-astronomy-astrology.md)
 
 - [第157章　温塞斯拉斯四世的星象书：布拉格宫廷、特尔齐斯科与图像化天文学](volume-01-foundations/chapter-157-wenceslas-iv-prague-astrological-manuscripts-terzysko.md)
+
+- [第158章　查理五世宫廷的占星争论：尼科尔·奥雷姆、王权知识与预言边界](volume-01-foundations/chapter-158-charles-v-french-court-astrology-oresme.md)
