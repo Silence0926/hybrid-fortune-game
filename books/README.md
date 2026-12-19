@@ -264,3 +264,4 @@
 - [第164章　里斯本占星师曼努埃尔·罗德里格斯案：宗教裁判、知识权威与占星实践的边界]( volume-01-foundations/chapter-164-portuguese-inquisition-manuel-rodrigues-astrology.md )
 
 - [第165章　耶稣会的占星知识：印刷文本、课堂手稿与早期现代数学教育]( volume-01-foundations/chapter-165-jesuit-astrology-print-manuscript.md )
+- [第166章　拜占庭占星学的阿拉伯—希腊重构：手稿汇编、翻译层次与知识再组织](volume-01-foundations/chapter-166-byzantine-arabo-greek-astrology-manuscripts.md)
