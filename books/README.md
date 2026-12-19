@@ -256,3 +256,5 @@
 - [第159章　萨法维王朝的宫廷星学：首席占星官、沙阿决策与波斯知识文化](volume-01-foundations/chapter-159-safavid-court-astrology-munajjim.md)
 
 - [第160章　阿瑜陀耶王朝的宫廷占星与历史时间：纳莱王、首席占星官和《銮帕索特编年史》](volume-01-foundations/chapter-160-ayutthaya-court-astrology-narai-chronicle.md)
+
+- [第161章　亚美尼亚传统中的黄道人体图：历书、医学地理与跨文化图像传播](volume-01-foundations/chapter-161-armenian-zodiac-man-tomar-astrology.md)
