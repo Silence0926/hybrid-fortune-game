@@ -238,3 +238,5 @@
 - [十七世纪秘鲁的占星知识：自然哲学、医学实践与南半球天空](volume-01-foundations/chapter-150-astrology-seventeenth-century-peru-natural-medical-southern-skies.md)
 
 - [克拉科夫大学的占星预言：历书、社会职业与晚期中世纪日常生活](volume-01-foundations/chapter-151-krakow-astrological-prognostics-social-life.md)
+
+- [Chapter 152 — 马加什·科维努斯宫廷的占星政治：匈牙利文艺复兴、顾问网络与王权形象](volume-01-foundations/chapter-152-matthias-corvinus-court-astrology-hungary.md)
