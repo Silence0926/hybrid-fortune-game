@@ -220,3 +220,5 @@
 - [Chapter 141 — 奥斯曼帝国首席占星师制度：历书编纂、宫廷择时与知识权威](volume-01-foundations/chapter-141-ottoman-chief-astrologers-calendar-court.md)
 
 - [Chapter 142 — 星辰与婚姻协商：文艺复兴意大利的合婚占星、家族策略与自由意志](volume-01-foundations/chapter-142-astrology-marriage-matchmaking-renaissance-italy.md)
+
+- [Chapter 143 — 航海占星与早期全球化：远洋风险、择时出航和海上知识](volume-01-foundations/chapter-143-nautical-astrology-early-modern-voyages.md)
