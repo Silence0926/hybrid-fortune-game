@@ -228,3 +228,5 @@
 - [Chapter 145 — 新西班牙的占星与未来知识：殖民社会、日常占卜和宗教审查](volume-01-foundations/chapter-145-astrology-colonial-new-spain-prediction-inquisition.md)
 
 - [Chapter 146 — 威廉·莉莉与伦敦大火预言：占星、象征图像和政治审查](volume-01-foundations/chapter-146-william-lilly-great-fire-prophecy-1666.md)
+
+- [Chapter 147 — 开普勒的星盘档案与占星实践：从理论改革到咨询、记录和预测](volume-01-foundations/chapter-147-johannes-kepler-horoscope-collection-practice.md)
