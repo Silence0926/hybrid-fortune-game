@@ -224,3 +224,5 @@
 - [Chapter 143 — 航海占星与早期全球化：远洋风险、择时出航和海上知识](volume-01-foundations/chapter-143-nautical-astrology-early-modern-voyages.md)
 
 - [Chapter 144 — 十八世纪英国占星历书与大众出版：商业印刷、预测文化和知识阶层分化](volume-01-foundations/chapter-144-eighteenth-century-almanacs-popular-astrology.md)
+
+- [Chapter 145 — 新西班牙的占星与未来知识：殖民社会、日常占卜和宗教审查](volume-01-foundations/chapter-145-astrology-colonial-new-spain-prediction-inquisition.md)
