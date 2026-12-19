@@ -210,3 +210,5 @@
 - [Chapter 136 — 彗星、政治预言与宗派秩序：十六至十七世纪欧洲彗星话语的转型](volume-01-foundations/chapter-136-early-modern-cometary-omens-politics.md)
 
 - [Chapter 137 — 华尔街与占星预测：镀金时代至大萧条前后的金融投机、未来叙事与预测权威](volume-01-foundations/chapter-137-astrology-wall-street-financial-speculation.md)
+
+- [Chapter 138 — 教会历法改革与占星知识：格里高利历、复活节计算和罗马教廷的天文学政治](volume-01-foundations/chapter-138-astrology-gregorian-calendar-reform-papacy.md)
