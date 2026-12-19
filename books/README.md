@@ -272,3 +272,4 @@
 - [第171章　中世纪星盘仪与占星实践：天体测量、宫位计算和专业知识](volume-01-foundations/chapter-171-medieval-astrolabe-astrological-practice.md)
 
 - [第172章　中世纪气象占星：天体周期、天气预报与自然哲学的边界](volume-01-foundations/chapter-172-medieval-astrometeorology-weather-forecasting.md)
+- [第172章　中世纪气象占星：天体周期、天气预报与自然哲学的边界](volume-01-foundations/chapter-172-medieval-astrometeorology-weather-forecasting.md)
