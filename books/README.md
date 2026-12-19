@@ -248,3 +248,5 @@
 - [第155章　阿拉贡王权的星辰科学：佩雷三世、佩雷·恩吉尔贝特与达尔毛·塞斯普拉内斯](volume-01-foundations/chapter-155-crown-of-aragon-court-astrology-pere-engilbert-sesplanes.md)
 
 - [第156章　阿方索天文表：卡斯蒂利亚宫廷、阿拉伯语知识与欧洲占星计算](volume-01-foundations/chapter-156-alfonsine-tables-castilian-astronomy-astrology.md)
+
+- [第157章　温塞斯拉斯四世的星象书：布拉格宫廷、特尔齐斯科与图像化天文学](volume-01-foundations/chapter-157-wenceslas-iv-prague-astrological-manuscripts-terzysko.md)
