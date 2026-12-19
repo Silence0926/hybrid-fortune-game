@@ -184,3 +184,4 @@
 - [第178章　希腊化占星中的福点、灵点与命运点：计算规则、象征体系及文本传承](chapter-178-hellenistic-astrological-lots-fortune-spirit.md)
 - [第179章](volume-01-foundations/chapter-179-early-modern-english-horary-astrology-forman-napier.md)
 - [第180章　早期现代占星历书与大众印刷文化：年度预言、医疗知识和读者社会](volume-01-foundations/chapter-180-early-modern-almanacs-astrology-print-culture.md)
+- [第181章　莫卧儿印度的波斯—梵文星学交流：宫廷占星、数学天文学与知识翻译](volume-01-foundations/chapter-181-mughal-persian-sanskrit-astral-sciences.md)
