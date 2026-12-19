@@ -269,3 +269,4 @@
 - [第168章　拜占庭医学占星学：疾病预后、关键日与医疗择时](volume-01-foundations/chapter-168-byzantine-medical-astrology-iatromathematica.md)
 - [第169章　阿拔斯时代的医学占星：巴格达医师、疾病关键日与天体因果的争论](volume-01-foundations/chapter-169-abbasid-medical-astrology-critical-days-physicians.md)
 - [第170章　星辰能否支配人的命运？Saadia Gaon 与中世纪犹太思想中的占星争论](volume-01-foundations/chapter-170-saadia-gaon-jewish-astrology-critique.md)
+- [第171章　中世纪星盘仪与占星实践：天体测量、宫位计算和专业知识](volume-01-foundations/chapter-171-medieval-astrolabe-astrological-practice.md)
