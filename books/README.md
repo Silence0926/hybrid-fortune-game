@@ -242,3 +242,5 @@
 - [Chapter 152 — 马加什·科维努斯宫廷的占星政治：匈牙利文艺复兴、顾问网络与王权形象](volume-01-foundations/chapter-152-matthias-corvinus-court-astrology-hungary.md)
 
 - [Chapter 153 — 奥斯曼帝国首席占星师制度：宫廷历书、择时服务与国家知识行政](volume-01-foundations/chapter-153-ottoman-chief-astrologer-institution-calendar-politics.md)
+
+- [第154章　莫斯科罗斯的占星知识与政治论辩：卡尔波夫、马克西姆希腊人与宫廷数学家](volume-01-foundations/chapter-154-muscovite-astrology-fedor-karpov-court-knowledge.md)
