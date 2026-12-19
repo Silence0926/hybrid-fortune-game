@@ -246,3 +246,5 @@
 - [第154章　莫斯科罗斯的占星知识与政治论辩：卡尔波夫、马克西姆希腊人与宫廷数学家](volume-01-foundations/chapter-154-muscovite-astrology-fedor-karpov-court-knowledge.md)
 
 - [第155章　阿拉贡王权的星辰科学：佩雷三世、佩雷·恩吉尔贝特与达尔毛·塞斯普拉内斯](volume-01-foundations/chapter-155-crown-of-aragon-court-astrology-pere-engilbert-sesplanes.md)
+
+- [第156章　阿方索天文表：卡斯蒂利亚宫廷、阿拉伯语知识与欧洲占星计算](volume-01-foundations/chapter-156-alfonsine-tables-castilian-astronomy-astrology.md)
