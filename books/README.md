@@ -181,3 +181,4 @@
 - [第175章　马尔西利奥·费奇诺的文艺复兴星学医学：忧郁体质、天体生命与自然魔法](volume-01-foundations/chapter-175-ficino-renaissance-astrological-medicine-natural-magic.md)
 - [第176章　皮科对占星预言的批判：自由意志、自然因果与文艺复兴知识论](volume-01-foundations/chapter-176-pico-critique-of-judicial-astrology.md)
 - [第177章　约翰·阿布拉米奥斯与晚期拜占庭占星学：阿拉伯—希腊文本、手稿网络与知识迁移](volume-01-foundations/chapter-177-john-abramios-byzantine-arabic-greek-astrology.md)
+- [第178章　希腊化占星中的福点、灵点与命运点：计算规则、象征体系及文本传承](chapter-178-hellenistic-astrological-lots-fortune-spirit.md)
