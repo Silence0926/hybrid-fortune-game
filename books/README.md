@@ -262,3 +262,5 @@
 - [第163章　格鲁吉亚《时代征兆》雷书：雷电、日月食与早期近代占候知识](volume-01-foundations/chapter-163-georgian-brontologion-signs-of-times.md)
 
 - [第164章　里斯本占星师曼努埃尔·罗德里格斯案：宗教裁判、知识权威与占星实践的边界]( volume-01-foundations/chapter-164-portuguese-inquisition-manuel-rodrigues-astrology.md )
+
+- [第165章　耶稣会的占星知识：印刷文本、课堂手稿与早期现代数学教育]( volume-01-foundations/chapter-165-jesuit-astrology-print-manuscript.md )
