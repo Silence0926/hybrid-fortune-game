@@ -179,3 +179,4 @@
 - [第173章　中世纪择时占星：行动时机、阿拉伯文本传统与实践证据](volume-01-foundations/chapter-173-medieval-electional-astrology-practice.md)
 - [第174章　帖木儿宫廷的占星师家族：波斯手稿边注、星命文本与跨区域知识网络](volume-01-foundations/chapter-174-timurid-astrologer-families-manuscript-marginalia.md)
 - [第175章　马尔西利奥·费奇诺的文艺复兴星学医学：忧郁体质、天体生命与自然魔法](volume-01-foundations/chapter-175-ficino-renaissance-astrological-medicine-natural-magic.md)
+- [第176章　皮科对占星预言的批判：自由意志、自然因果与文艺复兴知识论](volume-01-foundations/chapter-176-pico-critique-of-judicial-astrology.md)
