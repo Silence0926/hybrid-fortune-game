@@ -222,3 +222,5 @@
 - [Chapter 142 — 星辰与婚姻协商：文艺复兴意大利的合婚占星、家族策略与自由意志](volume-01-foundations/chapter-142-astrology-marriage-matchmaking-renaissance-italy.md)
 
 - [Chapter 143 — 航海占星与早期全球化：远洋风险、择时出航和海上知识](volume-01-foundations/chapter-143-nautical-astrology-early-modern-voyages.md)
+
+- [Chapter 144 — 十八世纪英国占星历书与大众出版：商业印刷、预测文化和知识阶层分化](volume-01-foundations/chapter-144-eighteenth-century-almanacs-popular-astrology.md)
