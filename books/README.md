@@ -218,3 +218,5 @@
 - [Chapter 140 — 莫卧儿帝国的王室星盘：出生占星、帝王合法性与波斯—梵文知识交流](volume-01-foundations/chapter-140-mughal-horoscopes-imperial-legitimacy.md)
 
 - [Chapter 141 — 奥斯曼帝国首席占星师制度：历书编纂、宫廷择时与知识权威](volume-01-foundations/chapter-141-ottoman-chief-astrologers-calendar-court.md)
+
+- [Chapter 142 — 星辰与婚姻协商：文艺复兴意大利的合婚占星、家族策略与自由意志](volume-01-foundations/chapter-142-astrology-marriage-matchmaking-renaissance-italy.md)
