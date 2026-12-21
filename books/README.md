@@ -189,3 +189,4 @@
 - [第183章　中世纪大学中的占星学课程：数学、医学、自然哲学与知识制度](volume-01-foundations/chapter-183-medieval-university-astrology-curriculum.md)
 - [第184章　吉罗拉莫·卡尔达诺的占星实践：自我书写、生命预测与文艺复兴知识](volume-01-foundations/chapter-184-cardano-astrology-selfhood-and-prognostication.md)
 - [第185章　木星—土星大合相与历史占星学：萨珊传统、阿拔斯王朝及政治时间](volume-01-foundations/chapter-185-great-conjunctions-historical-astrology-abbasid-world.md)
+- [第186章　阿拉伯占星学进入拉丁欧洲：伊比利亚翻译网络、术语转换与知识重构](volume-01-foundations/chapter-186-arabic-latin-astrology-translation-iberia.md)
