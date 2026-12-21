@@ -190,3 +190,4 @@
 - [第184章　吉罗拉莫·卡尔达诺的占星实践：自我书写、生命预测与文艺复兴知识](volume-01-foundations/chapter-184-cardano-astrology-selfhood-and-prognostication.md)
 - [第185章　木星—土星大合相与历史占星学：萨珊传统、阿拔斯王朝及政治时间](volume-01-foundations/chapter-185-great-conjunctions-historical-astrology-abbasid-world.md)
 - [第186章　阿拉伯占星学进入拉丁欧洲：伊比利亚翻译网络、术语转换与知识重构](volume-01-foundations/chapter-186-arabic-latin-astrology-translation-iberia.md)
+- [第187章　现代西方占星学的重塑：神智学、艾伦·里奥与从事件预测到人格诠释](volume-01-foundations/chapter-187-modern-western-astrology-theosophy-alan-leo-personality.md)
