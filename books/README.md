@@ -187,3 +187,4 @@
 - [第181章　莫卧儿印度的波斯—梵文星学交流：宫廷占星、数学天文学与知识翻译](volume-01-foundations/chapter-181-mughal-persian-sanskrit-astral-sciences.md)
 - [第182章　奥斯曼宫廷占星与首席占星官：历书、政治预言及知识制度](volume-01-foundations/chapter-182-ottoman-court-astrology-munajjim-prognostication.md)
 - [第183章　中世纪大学中的占星学课程：数学、医学、自然哲学与知识制度](volume-01-foundations/chapter-183-medieval-university-astrology-curriculum.md)
+- [第184章　吉罗拉莫·卡尔达诺的占星实践：自我书写、生命预测与文艺复兴知识](volume-01-foundations/chapter-184-cardano-astrology-selfhood-and-prognostication.md)
