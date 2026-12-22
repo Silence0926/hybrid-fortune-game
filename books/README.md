@@ -194,3 +194,4 @@
 - [第188章　心理占星学的形成：荣格、原型理论与现代出生星盘的象征性解释](volume-01-foundations/chapter-188-psychological-astrology-jung-archetypes-natal-chart.md)
 - [第189章　占星学与心理咨询的边界：投射、巴纳姆效应、实证检验与伦理责任](volume-01-foundations/chapter-189-astrology-psychotherapy-barnum-effect-ethics.md)
 - [第190章　占星预测的可证伪性：统计检验、双盲设计与重复性问题](volume-01-foundations/chapter-190-astrology-falsifiability-statistical-replication.md)
+- [第191章　占星预测的历史案例：事前预言、事后解释与证据重建](volume-01-foundations/chapter-191-astrology-prediction-before-and-after-the-event.md)
