@@ -1,5 +1,7 @@
 # 第193章　1524年洪水预言的印刷传播：旧预测、文本重编与宗教回应
 
+**审查状态 / Review Status：** Under Review
+
 ## English Abstract
 
 This chapter examines the 1524 flood controversy as a history of printed prognostication rather than as a single, uniform prediction. It compares Jan van Doesborch’s Antwerp *Pronosticatie* of 1522, which appears to adapt an earlier German compilation covering 1518–1524, with the anti-astrological pamphlet attributed to Stephan Vigilius and with modern scholarship on the controversy. The case shows how forecasts could be reused, recalibrated, translated, and reframed for new audiences. It also demonstrates why the existence of a widely circulated “flood prophecy” does not prove that all astrologers made the same claim or that the public received a single unambiguous message.
