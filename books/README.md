@@ -193,3 +193,4 @@
 - [第187章　现代西方占星学的重塑：神智学、艾伦·里奥与从事件预测到人格诠释](volume-01-foundations/chapter-187-modern-western-astrology-theosophy-alan-leo-personality.md)
 - [第188章　心理占星学的形成：荣格、原型理论与现代出生星盘的象征性解释](volume-01-foundations/chapter-188-psychological-astrology-jung-archetypes-natal-chart.md)
 - [第189章　占星学与心理咨询的边界：投射、巴纳姆效应、实证检验与伦理责任](volume-01-foundations/chapter-189-astrology-psychotherapy-barnum-effect-ethics.md)
+- [第190章　占星预测的可证伪性：统计检验、双盲设计与重复性问题](volume-01-foundations/chapter-190-astrology-falsifiability-statistical-replication.md)
