@@ -195,3 +195,4 @@
 - [第189章　占星学与心理咨询的边界：投射、巴纳姆效应、实证检验与伦理责任](volume-01-foundations/chapter-189-astrology-psychotherapy-barnum-effect-ethics.md)
 - [第190章　占星预测的可证伪性：统计检验、双盲设计与重复性问题](volume-01-foundations/chapter-190-astrology-falsifiability-statistical-replication.md)
 - [第191章　占星预测的历史案例：事前预言、事后解释与证据重建](volume-01-foundations/chapter-191-astrology-prediction-before-and-after-the-event.md)
+- [第192章　占星预测的档案方法：历法、预言文本与历史结果的审计](volume-01-foundations/chapter-192-astrology-archival-methods-prediction-audit.md)
