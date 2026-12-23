@@ -200,4 +200,4 @@
 - [第194章　巴比伦个人出生占星：楔形文字星历、计算天文学与命运解释](chapter-194-babylonian-natal-horoscopes-and-scribal-astronomy.md)
 - [第195章　希腊化占星学的形成：巴比伦技术、埃及知识与希腊宇宙论的综合](volume-01-foundations/chapter-195-hellenistic-astrology-cultural-synthesis.md)
 - [第196章　希腊化出生星盘的技术语法：黄道、宫位、相位与行星尊贵](volume-01-foundations/chapter-196-hellenistic-horoscopic-grammar-zodiac-houses-aspects.md)
-- [第197章　Vettius Valens《占星选集》中的行星组合：古典判断的组合逻辑与文本方法]( volume-01-foundations/chapter-197-valens-planetary-combination-and-interpretive-logic.md )
+- [第197章　Vettius Valens《占星选集》中的行星组合：古典判断的组合逻辑与文本方法](volume-01-foundations/chapter-197-valens-planetary-combination-and-interpretive-logic.md)
