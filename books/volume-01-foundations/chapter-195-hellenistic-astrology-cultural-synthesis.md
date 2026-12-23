@@ -78,7 +78,7 @@ Ptolemy的《占星四书》是研究古典占星理论化的重要一手文献�
 4. Vettius Valens. *The Anthology*. Translated by Mark T. Riley, 2010. The translation and its manuscript basis should be consulted alongside the Greek edition.
 5. Manilius. *Astronomica*. Edited and translated by G. P. Goold. Cambridge, MA: Harvard University Press, 1977.
 6. Cooper, Glen M. “Astrology: The Science of Signs in the Heavens.” In *The Oxford Handbook of Science and Medicine in the Classical World*, 381–408. Oxford University Press, 2018. https://doi.org/10.1093/oxfordhb/9780199734146.013.18.
-7. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Classics*. Oxford University Press.
+7. Campion, Nicholas. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Classics* (2019). https://doi.org/10.1093/acrefore/9780190647926.013.46.
 
 ## 证据边界
 
