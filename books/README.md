@@ -198,3 +198,4 @@
 - [第192章　占星预测的档案方法：历法、预言文本与历史结果的审计](volume-01-foundations/chapter-192-astrology-archival-methods-prediction-audit.md)
 - [第193章　1524年洪水预言的印刷传播：旧预测、文本重编与宗教回应](volume-01-foundations/chapter-193-the-1524-flood-prophecy-print-and-recalibration.md)
 - [第194章　巴比伦个人出生占星：楔形文字星历、计算天文学与命运解释](chapter-194-babylonian-natal-horoscopes-and-scribal-astronomy.md)
+- [第195章　希腊化占星学的形成：巴比伦技术、埃及知识与希腊宇宙论的综合](volume-01-foundations/chapter-195-hellenistic-astrology-cultural-synthesis.md)
