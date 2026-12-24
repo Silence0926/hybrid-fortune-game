@@ -6,6 +6,7 @@
 - [正式验收规范 / Acceptance Standard](../ACCEPTANCE_STANDARD.md)
 - [研究方法与证据政策 / Research Methodology](../RESEARCH_METHODOLOGY.md)
 - [研究覆盖矩阵 / Research Coverage Matrix](../RESEARCH_COVERAGE.md)
+- [章节索引审计 / Chapter Index Audit](../CHAPTER_INDEX_AUDIT.md)
 
 ## 第一卷：西方占星的历史基础
 1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
