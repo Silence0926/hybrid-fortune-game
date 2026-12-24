@@ -1,6 +1,12 @@
 # Hybrid Fortune Research Books｜命理与占星研究书系
 
 本目录是面向读者的正式书籍正文。研究档案、原始文献登记与规则审计继续保留在 `research/`，用于支撑章节论述；读者应优先从本目录按卷、章连续阅读。
+
+## 研究治理文件 / Research Governance
+- [正式验收规范 / Acceptance Standard](../ACCEPTANCE_STANDARD.md)
+- [研究方法与证据政策 / Research Methodology](../RESEARCH_METHODOLOGY.md)
+- [研究覆盖矩阵 / Research Coverage Matrix](../RESEARCH_COVERAGE.md)
+
 ## 第一卷：西方占星的历史基础
 1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
 2. [第二章　黄道、时间与天球坐标：星盘如何把天空转化为可计算的结构](volume-01-foundations/chapter-02-zodiac-time-and-coordinate-systems.md)
