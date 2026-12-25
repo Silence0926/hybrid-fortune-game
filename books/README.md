@@ -9,6 +9,9 @@
 - [章节索引审计 / Chapter Index Audit](../CHAPTER_INDEX_AUDIT.md)
 - [章节关系审计 / Chapter Relationship Audit](../CHAPTER_RELATIONSHIP_AUDIT.md)
 
+- [参考文献数据库 / Bibliography Register](../BIBLIOGRAPHY.md)
+- [核心术语表 / Core Glossary](../GLOSSARY.md)
+
 ## 第一卷：西方占星的历史基础
 1. [第一章　希腊化占星术如何形成：巴比伦观测、埃及传统与希腊知识体系的交汇](volume-01-foundations/chapter-01-the-making-of-hellenistic-astrology.md)
 2. [第二章　黄道、时间与天球坐标：星盘如何把天空转化为可计算的结构](volume-01-foundations/chapter-02-zodiac-time-and-coordinate-systems.md)
