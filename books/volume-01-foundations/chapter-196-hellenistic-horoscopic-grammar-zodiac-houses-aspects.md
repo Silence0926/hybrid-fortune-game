@@ -66,8 +66,9 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 
 1. Manilius. *Astronomica*. Translated by G. P. Goold. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1977.
 2. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library 435. Cambridge, MA: Harvard University Press, 1940.
-3. Vettius Valens. *The Anthology*. Translated by Mark T. Riley, 2010. 译本及在线文本须与希腊文版本互校。
-4. Dorotheus of Sidon. *Dorothei Sidonii Carmen astrologicum: interpretationem Arabicam in linguam Anglicam versam una cum Dorothei fragmentis et Graecis et Latinis*. Edited by David Pingree. Leipzig: BSB Teubner, 1976. xx + 444 pp. (Polyglot edition centered on the Arabic transmission with Greek and Latin fragments).
+3. Vettius Valens. *Vettii Valentis Antiocheni anthologiarum libri novem*. Edited by David Pingree. Leipzig: B. G. Teubner, 1986. xxi + 583 pp. Greek text. https://doi.org/10.1515/9783110958225.
+4. Vettius Valens. *The Anthology*. Translated by Mark T. Riley, 2010. Preliminary/unperfected working translation; use with Pingree's Greek edition.
+5. Dorotheus of Sidon. *Dorothei Sidonii Carmen astrologicum: interpretationem Arabicam in linguam Anglicam versam una cum Dorothei fragmentis et Graecis et Latinis*. Edited by David Pingree. Leipzig: BSB Teubner, 1976. xx + 444 pp. (Polyglot edition centered on the Arabic transmission with Greek and Latin fragments).
 
 ### 现代研究
 
@@ -77,6 +78,13 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 8. Rochberg, Francesca. *Babylonian Horoscopes*. *Transactions of the American Philosophical Society* 88, part 1. Philadelphia: American Philosophical Society, 1998. xi + 164 pp. (Bibliography: 149–154). ISBN 0-87169-881-1.
 9. Ptolemy. *Almagest*. Translated by G. J. Toomer. London: Duckworth, 1984.
 
+## 九、原始文本定位：从概念概述转向可复核引文
+
+为避免把现代教材中的系统化术语直接投射到古代文本，本章所述Ptolemy材料应优先按《四书》卷一的具体章节定位：季节与四角见I.10；黄道符号类别见I.11–12；符号之间的几何关系见I.13–15；行星守护、三分性、擢升与界见I.20–23。以上是Ptolemy本人的理论结构，不可据此推定Valens、Dorotheus或所有希腊化作者采用完全相同的分类和优先级。
+
+Valens的希腊文底本应以David Pingree编校的1986年Teubner版为主要定位依据。该版全书为九卷；各卷具有独立页码区间。Mark Riley英译本可辅助阅读，但其发布说明明确标注为未完成的初步译稿，引用时应同时记录Pingree版页码，必要时回查希腊文。现阶段本章仍未为每一条Valens规则补齐卷、章、节，因此相关概括暂保持Under Review。
+
+本节提供的是原始材料定位框架，不等于已完成逐句校勘；尤其是“宫位”“相位”和“尊贵”三类概念，必须分别核对不同作者的术语和语境。
 ## 证据边界与研究限制
 
 - 古代希腊文占星著作的现存抄本通常晚于原作年代，存在抄写错误、插入、删节和翻译歧义。
