@@ -83,3 +83,18 @@ The 1986 Greek edition is now bibliographically anchored as *Vettii Valentis Ant
 - The current chapter does not yet cite the relevant Valens book/chapter/section for each statement about places, aspects and planetary conditions; this mapping remains open.
 - The Ptolemy map above is a locator framework, not evidence that every sentence has been checked against the Greek text.
 - No chapter-level acceptance is implied.
+
+
+## Round 216 — Translation reliability and locator discipline
+
+A direct review of the Skyscript page hosting Mark T. Riley's Valens translation confirms that the translator's accompanying notice describes it as a preliminary, unfinished translation, not perfected against the Syriac and Arabic witnesses, and explicitly disclaims guarantees of accuracy. The page also explains that Riley used both Kroll (1908) and Pingree (1986), with edition-specific page references. This is stronger evidence for the translation's status than simply calling it an “online translation.”
+
+- Riley translation status and editorial note: https://www.skyscript.co.uk/valens_riley.html
+- Pingree 1986 remains the primary Greek-edition locator. A translation citation must record the Riley section/book and the corresponding Pingree page where recoverable; it must not treat Riley's English as a critical edition.
+
+### Round 216 disposition
+
+- No unsupported Valens chapter/page references have been added. The current chapter 196 still lacks claim-by-claim book/chapter/page mapping for Valens and Dorotheus.
+- Ptolemy's Book I locator table remains a navigation aid; chapter sentences still require direct text-level verification.
+- The next admissible step is to map each concrete rule in chapter 196 and chapter 197 to the Greek edition, rather than infer references from broad topic labels.
+- No chapter-level acceptance is implied.
