@@ -1,6 +1,6 @@
 # 章节参考文献审计 / Chapter Bibliography Audit
 
-**Round:** 213  
+**Round:** 214  
 **审计对象：** 第一卷第196章《希腊化出生星盘的技术语法：黄道、宫位、相位与行星尊贵》。  
 **状态：** Sample audit completed; chapter-level argument-to-source tracing remains in progress.
 
@@ -36,3 +36,18 @@
 4. 对1998年 Rochberg 条目补齐完整出版项；若无法确认，应从正式引用清单移至“待查书目”。
 
 **验收判断：** Bibliographic metadata partially verified. Chapter is not accepted by this audit alone.
+
+
+## Round 214 — 补充书目核验与版本定位
+
+- Rochberg, Francesca. *Babylonian Horoscopes*. *Transactions of the American Philosophical Society* 88, part 1. Philadelphia: American Philosophical Society, 1998. xi + 164 pp.; bibliography pp. 149–154. ISBN 0-87169-881-1. The Penn Press and Wellcome Collection catalogue records corroborate the series, part, publication year, extent, and bibliography pages. This resolves the incomplete 1998 citation at the metadata level; chapter-specific cuneiform tablet/page references still require direct collation.
+- Dorotheus: Pingree's 1976 Teubner edition is *Dorothei Sidonii Carmen astrologicum: interpretationem Arabicam in linguam Anglicam versam una cum Dorothei fragmentis et Graecis et Latinis*, Leipzig: BSB Teubner, first edition, xx + 444 pp. The work is a polyglot edition centered on the Arabic transmission with Greek and Latin fragments; it must not be described as a direct complete Greek text. Catalogue record: Perseus Catalog, https://catalog.perseus.org/catalog/urn:cts:greekLit:tlg1337.tlg001.opp-ara1.
+- Toomer's *Ptolemy's Almagest* (London: Duckworth, 1984) metadata corroborated by Wellcome Collection: ix + 693 pp.; ISBN 0715615882. This is an astronomy translation and supports computational/historical astronomy, not astrological interpretation by itself.
+- Ptolemy's *Tetrabiblos* online chapter index was checked as a navigation aid. Future argument tracing should cite Book and chapter (and edition/page where used), not merely the title: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/.
+
+### 本轮仍未完成
+
+- Manilius/Goold Loeb edition metadata and exact passage mapping remain unverified.
+- Valens rules still require book/chapter-level mapping to the chosen Greek edition and explicit identification of the Riley translation's preliminary status.
+- Rochberg (1998) metadata is now complete, but no specific claim is accepted solely from the catalogue record; tablet edition and page/entry references must be matched claim by claim.
+- No chapter-level acceptance is implied by these bibliographic corrections.
