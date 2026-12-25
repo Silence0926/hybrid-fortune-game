@@ -8,6 +8,7 @@
 - [研究覆盖矩阵 / Research Coverage Matrix](../RESEARCH_COVERAGE.md)
 - [章节索引审计 / Chapter Index Audit](../CHAPTER_INDEX_AUDIT.md)
 - [章节关系审计 / Chapter Relationship Audit](../CHAPTER_RELATIONSHIP_AUDIT.md)
+- [章节参考文献审计 / Chapter Bibliography Audit](../CHAPTER_BIBLIOGRAPHY_AUDIT.md)
 
 - [参考文献数据库 / Bibliography Register](../BIBLIOGRAPHY.md)
 - [核心术语表 / Core Glossary](../GLOSSARY.md)
