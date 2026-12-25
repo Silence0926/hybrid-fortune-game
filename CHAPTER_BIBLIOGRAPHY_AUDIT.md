@@ -1,6 +1,6 @@
 # 章节参考文献审计 / Chapter Bibliography Audit
 
-**Round:** 214  
+**Round:** 215  
 **审计对象：** 第一卷第196章《希腊化出生星盘的技术语法：黄道、宫位、相位与行星尊贵》。  
 **状态：** Sample audit completed; chapter-level argument-to-source tracing remains in progress.
 
@@ -51,3 +51,35 @@
 - Valens rules still require book/chapter-level mapping to the chosen Greek edition and explicit identification of the Riley translation's preliminary status.
 - Rochberg (1998) metadata is now complete, but no specific claim is accepted solely from the catalogue record; tablet edition and page/entry references must be matched claim by claim.
 - No chapter-level acceptance is implied by these bibliographic corrections.
+
+
+## Round 215 — Primary-text locator map
+
+### Ptolemy, *Tetrabiblos* (Robbins, Loeb 1940)
+
+The University of Chicago/LacusCurtius transcription identifies its base text as Robbins's 1940 Loeb Greek-English edition and supplies a Book/chapter table of contents. This permits a first-pass locator map:
+
+| Chapter claim | Primary-text locator | Audit limitation |
+|---|---|---|
+| Seasonal/tropical framework and zodiacal classes | Book I, chs. 10–12 | These chapters support Ptolemy's own framework, not a universal statement about every Hellenistic author. |
+| Sign configurations and geometrical relations | Book I, chs. 13–15 | Ptolemy's terminology and rationale must be distinguished from modern aspect doctrine. |
+| Planetary domiciles, triplicities, exaltations and terms | Book I, chs. 20–23 | These are Ptolemy's presentation; do not assume identical tables or priorities in Valens/Dorotheus. |
+| Four angles and seasonal relation | Book I, ch. 10 | The chapter must distinguish the angles from the twelve topical places. |
+
+Text locator: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/ . The chapter's present prose still needs individual sentence-level citations to these locations.
+
+### Valens, *Anthologies* (Pingree, Teubner 1986)
+
+The 1986 Greek edition is now bibliographically anchored as *Vettii Valentis Antiocheni anthologiarum libri novem*, ed. David Pingree, Leipzig: B. G. Teubner, 1986, xxi + 583 pp. The online publisher's chapter records expose book-level pagination (e.g., Book I, pp. 1–53; Book II, pp. 54–124; Book III, pp. 125–149; Book IV, pp. 150–197). This is the preferred Greek-text locator system. Riley's English translation remains preliminary/unperfected and should be cited as a working translation, with Pingree page references retained.
+
+- Pingree edition catalogue: https://wellcomecollection.org/works/cadzdvdm
+- Publisher Book I: https://doi.org/10.1515/9783110958225.1
+- Publisher Book II: https://doi.org/10.1515/9783110958225.54
+- Publisher Book III: https://doi.org/10.1515/9783110958225.125
+- Publisher Book IV: https://doi.org/10.1515/9783110958225.150
+
+### Remaining
+
+- The current chapter does not yet cite the relevant Valens book/chapter/section for each statement about places, aspects and planetary conditions; this mapping remains open.
+- The Ptolemy map above is a locator framework, not evidence that every sentence has been checked against the Greek text.
+- No chapter-level acceptance is implied.
