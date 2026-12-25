@@ -67,14 +67,14 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 1. Manilius. *Astronomica*. Translated by G. P. Goold. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1977.
 2. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library 435. Cambridge, MA: Harvard University Press, 1940.
 3. Vettius Valens. *The Anthology*. Translated by Mark T. Riley, 2010. 译本及在线文本须与希腊文版本互校。
-4. Dorotheus of Sidon. *Carmen Astrologicum*. Translated by David Pingree. Leipzig: B. G. Teubner, 1976.
+4. Dorotheus of Sidon. *Dorothei Sidonii Carmen astrologicum: interpretationem Arabicam in linguam Anglicam versam una cum Dorothei fragmentis et Graecis et Latinis*. Edited by David Pingree. Leipzig: BSB Teubner, 1976. xx + 444 pp. (Polyglot edition centered on the Arabic transmission with Greek and Latin fragments).
 
 ### 现代研究
 
-5. Campion, Nicholas. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Classics*. Oxford University Press, 2019. https://doi.org/10.1093/acrefore/9780190647926.013.46.
+5. Campion, Nicholas. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Planetary Science*. Oxford University Press, 2019. https://doi.org/10.1093/acrefore/9780190647926.013.46.
 6. Pilloni, Alessia. “The Astrological Schemes Behind bīt niṣirtu and KI in the Babylonian Horoscopes.” *Journal of Ancient Near Eastern History* 11, no. 1 (2024): 1–26. https://doi.org/10.1515/janeh-2023-0014.
 7. Rochberg, Francesca. *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge: Cambridge University Press, 2004. https://doi.org/10.1017/CBO9780511617409.
-8. Rochberg, Francesca. “Babylonian Horoscopes.” *Transactions of the American Philosophical Society* 88, no. 1 (1998).
+8. Rochberg, Francesca. *Babylonian Horoscopes*. *Transactions of the American Philosophical Society* 88, part 1. Philadelphia: American Philosophical Society, 1998. xi + 164 pp. (Bibliography: 149–154). ISBN 0-87169-881-1.
 9. Ptolemy. *Almagest*. Translated by G. J. Toomer. London: Duckworth, 1984.
 
 ## 证据边界与研究限制
