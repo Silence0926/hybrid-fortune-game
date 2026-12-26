@@ -176,3 +176,17 @@ Sources:
 - Pingree Greek edition catalogue record: https://wellcomecollection.org/works/cadzdvdm
 
 Disposition: Book II chapter/page locators refined; Greek-page concordance is partial and must be verified passage by passage. No chapter-level acceptance is implied.
+
+
+### Round 221 — Valens/Dorotheus claim-level citation gate
+
+A fresh check reconfirmed that the 2022 Riley English edition and Pingree's 1986 Greek edition serve different roles: Riley is the published readable translation; Pingree remains the Greek critical-text control. The accessible Riley-derived locator material distinguishes Book II, chapters 11–15 (place discussions), II.16 (trine, sextile and opposition configurations), and II.17 (Lot of Fortune as Ascendant). This agrees with the corrected chapter-196 wording. However, the currently accessible annotated PDF is a third-party reformatting, not an independently inspected copy of the 2022 printed edition or Pingree's Greek pages. It is therefore retained only as a navigation aid, not as proof of a Greek-page concordance.
+
+Dorotheus remains a stricter unresolved item. The 1976 Pingree edition is polyglot: Arabic text/English translation and surviving Greek/Latin fragments are distinct textual components. Catalogue page ranges do not establish which Dorothean passage supports a particular rule. Until each rule is mapped to book/chapter and the relevant language/witness, chapter 196 must present Dorotheus as comparative context rather than as a fully verified rule-level citation.
+
+Sources checked:
+- Riley-derived locator/transcription project (third-party reformatting explicitly identified as such): https://github.com/janegca/latex-valens
+- Pingree Greek edition DOI: https://doi.org/10.1515/9783110958225
+- Pingree, *Carmen astrologicum* catalogue component records: https://catalog.perseus.tufts.edu/catalog/urn:cts/greekLit:tlg1337.tlg001.opp-ara1 and https://catalog.perseus.tufts.edu/catalog/urn:cts/greekLit:tlg1337.tlg001.opp-ara2
+
+Disposition: chapter-196's Book II scope correction is retained; exact Pingree page concordance and Dorotheus rule-by-rule mapping remain open. No chapter-level acceptance is implied.
