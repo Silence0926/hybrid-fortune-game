@@ -96,7 +96,7 @@ Ptolemy《四书》卷一的定位必须按目录逐项区分，不能把所有�
 
 以上章节定位来自Robbins 1940英译本目录。它们是Ptolemy自己的论述，不可推定Valens、Dorotheus或所有希腊化作者采用完全相同的术语、分类和优先级。I.13–15的“符号关系”也不应未经论证就等同于现代基于固定容许度的相位体系。
 
-Valens方面，Mark T. Riley的英译现有2022年正式出版版 *The Anthology*（Amor Fati Publications），包含九卷并经过编辑校对；其前言说明部分文字曾回查Pingree希腊文版，但翻译工程并未以中世纪阿拉伯语残篇完成全面校订。因此本章以Pingree 1986希腊文版作为文本控制，以Riley 2022版作为可读英译。可复核的初步定位包括：Book I, ch. 2（十二黄道符号）；Book II, chs. 11–16（各宫位及宫位名称）；Book II, ch. 17（三分、六分与对分关系）。这些是英译版的卷章定位，不能冒充已完成的Pingree希腊文逐页校勘。
+Valens方面，Mark T. Riley的英译现有2022年正式出版版 *The Anthology*（Amor Fati Publications），包含九卷并经过编辑校对；其前言说明部分文字曾回查Pingree希腊文版，但翻译工程并未以中世纪阿拉伯语残篇完成全面校订。因此本章以Pingree 1986希腊文版作为文本控制，以Riley 2022版作为可读英译。可复核的初步定位包括：Book I, ch. 2（十二黄道符号）；Book II, chs. 11–15（具体宫位主题与名称）；Book II, ch. 16（三分、六分与对分配置）；Book II, ch. 17（福点作为上升点）。这些定位应按各自论点分别引用，不能将II.11–16笼统写成全部宫位内容，也不能冒充已完成的Pingree希腊文逐页校勘。
 
 本节提供的是经过修正的原始材料定位框架，不等于已完成逐句校勘。Valens的具体规则仍须补充Pingree版页码；Dorotheus的相关规则仍须按Pingree 1976版逐项核对。
 ## 证据边界与研究限制
@@ -106,3 +106,8 @@ Valens方面，Mark T. Riley的英译现有2022年正式出版版 *The Anthology
 - 巴比伦材料与希腊化技术之间存在可比较的连续性，但每一项规则是否直接传递，必须逐项证明。
 - 古代文本中的相位和尊贵规则属于历史性的解释体系，不等同于现代天文学事实。
 - 本章讨论历史结构，不构成对占星预测能力的科学背书。
+
+
+### Round 220 — Valens Book II claim-to-chapter correction
+
+Chapter 196's Valens locator sentence has been corrected to separate Book II, chapters 11–15 (place-related discussions), chapter 16 (configurations), and chapter 17 (Lot of Fortune as Ascendant). The distinction prevents the Lot of Fortune material from being mislabeled as an aspect discussion and prevents the entire II.11–16 range from being treated as one generic treatment of all twelve places. These are translation-level chapter locators; Pingree Greek page concordance remains incomplete. Dorotheus is still cited as a comparative primary source without claim-level mapping, so the chapter remains Under Review.
