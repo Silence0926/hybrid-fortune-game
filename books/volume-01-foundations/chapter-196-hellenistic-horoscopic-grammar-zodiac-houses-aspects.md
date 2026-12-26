@@ -18,7 +18,7 @@ This chapter reconstructs the technical grammar of Hellenistic horoscopic astrol
 
 巴比伦天文学对黄道带和十二等分的形成提供了重要先例。希腊化作者继承并重组这一坐标传统，同时发展出不同的解释体系。Ptolemy在《四书》中采用以春分点为起点的回归黄道，将季节点作为黄道坐标的基准；其他作者对黄道起点、恒星背景和岁差问题的处理并不完全相同。现代研究因此不能把所有古代占星家都描述为使用同一套现代意义上的“回归黄道”。
 
-这里尤其需要避免一个常见误读：黄道分区与恒星背景之间发生相对位移，并不意味着古代作者完全没有意识到天文坐标问题。Ptolemy在其天文学著作中讨论岁差，并将其理论用于黄道坐标；但这不代表所有同时代占星家都接受他的处理，也不代表古代占星实践因此统一。Valens的材料反映出实践者之间存在多种技术传统，部分规则无法直接归入Ptolemy的体系（Ptolemy, *Tetrabiblos*; Valens, *Anthologies*; Campion 2019）。
+这里尤其需要避免一个常见误读：黄道分区与恒星背景之间发生相对位移，并不意味着古代作者完全没有意识到天文坐标问题。Ptolemy在其天文学著作中讨论岁差，并将其理论用于黄道坐标；但这不代表所有同时代占星家都接受他的处理，也不代表古代占星实践因此统一。Valens的材料反映出实践者之间存在多种技术传统，部分规则无法直接归入Ptolemy的体系（Ptolemy, *Tetrabiblos* I.10–12; Valens, *Anthologies* I.2; Campion 2019）。
 
 ## 三、十二宫位：从地平线关系到生活领域
 
@@ -67,7 +67,7 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 1. Manilius. *Astronomica*. Translated by G. P. Goold. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1977.
 2. Ptolemy. *Tetrabiblos*. Translated by F. E. Robbins. Loeb Classical Library 435. Cambridge, MA: Harvard University Press, 1940.
 3. Vettius Valens. *Vettii Valentis Antiocheni anthologiarum libri novem*. Edited by David Pingree. Leipzig: B. G. Teubner, 1986. xxi + 583 pp. Greek text. https://doi.org/10.1515/9783110958225.
-4. Vettius Valens. *The Anthology*. Translated by Mark T. Riley, 2010. Preliminary/unperfected working translation; use with Pingree's Greek edition.
+4. Vettius Valens. *The Anthology*. Translated by Mark T. Riley. First edition, with a foreword by Chris Brennan. Denver: Amor Fati Publications, 2022. ISBN 978-0-9985889-1-9. The published edition includes all nine surviving books and editorial proofreading; it is an English translation, not a replacement for Pingree's Greek critical edition.
 5. Dorotheus of Sidon. *Dorothei Sidonii Carmen astrologicum: interpretationem Arabicam in linguam Anglicam versam una cum Dorothei fragmentis et Graecis et Latinis*. Edited by David Pingree. Leipzig: BSB Teubner, 1976. xx + 444 pp. (Polyglot edition centered on the Arabic transmission with Greek and Latin fragments).
 
 ### 现代研究
@@ -80,11 +80,25 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 
 ## 九、原始文本定位：从概念概述转向可复核引文
 
-为避免把现代教材中的系统化术语直接投射到古代文本，本章所述Ptolemy材料应优先按《四书》卷一的具体章节定位：季节与四角见I.10；黄道符号类别见I.11–12；符号之间的几何关系见I.13–15；行星守护、三分性、擢升与界见I.20–23。以上是Ptolemy本人的理论结构，不可据此推定Valens、Dorotheus或所有希腊化作者采用完全相同的分类和优先级。
+Ptolemy《四书》卷一的定位必须按目录逐项区分，不能把所有尊贵规则笼统归入I.20–23：
 
-Valens的希腊文底本应以David Pingree编校的1986年Teubner版为主要定位依据。该版全书为九卷；各卷具有独立页码区间。Mark Riley英译本可辅助阅读，但其发布说明明确标注为未完成的初步译稿，引用时应同时记录Pingree版页码，必要时回查希腊文。现阶段本章仍未为每一条Valens规则补齐卷、章、节，因此相关概括暂保持Under Review。
+| 本章主题 | Ptolemy《四书》卷一 | 定位说明 |
+|---|---|---|
+| 季节与四角 | I.10 | Seasons and four angles |
+| 黄道符号类别 | I.11–12 | Solstitial/equinoctial/solid/bicorporeal; masculine/feminine |
+| 符号几何关系 | I.13–15 | Aspects; commanding/obeying; beholding/equal power |
+| 行星守护/宫主 | I.17 | Houses of the several planets |
+| 三分性 | I.18 | Triangles |
+| 擢升 | I.19 | Exaltations |
+| 界/界主 | I.20–21 | Disposition of terms; Chaldaean arrangement |
+| 宫位与度数 | I.22 | Places and degrees |
+| 面、战车及相关状态 | I.23 | Faces, chariots and related conditions |
 
-本节提供的是原始材料定位框架，不等于已完成逐句校勘；尤其是“宫位”“相位”和“尊贵”三类概念，必须分别核对不同作者的术语和语境。
+以上章节定位来自Robbins 1940英译本目录。它们是Ptolemy自己的论述，不可推定Valens、Dorotheus或所有希腊化作者采用完全相同的术语、分类和优先级。I.13–15的“符号关系”也不应未经论证就等同于现代基于固定容许度的相位体系。
+
+Valens方面，Mark T. Riley的英译现有2022年正式出版版 *The Anthology*（Amor Fati Publications），包含九卷并经过编辑校对；其前言说明部分文字曾回查Pingree希腊文版，但翻译工程并未以中世纪阿拉伯语残篇完成全面校订。因此本章以Pingree 1986希腊文版作为文本控制，以Riley 2022版作为可读英译。可复核的初步定位包括：Book I, ch. 2（十二黄道符号）；Book II, chs. 11–16（各宫位及宫位名称）；Book II, ch. 17（三分、六分与对分关系）。这些是英译版的卷章定位，不能冒充已完成的Pingree希腊文逐页校勘。
+
+本节提供的是经过修正的原始材料定位框架，不等于已完成逐句校勘。Valens的具体规则仍须补充Pingree版页码；Dorotheus的相关规则仍须按Pingree 1976版逐项核对。
 ## 证据边界与研究限制
 
 - 古代希腊文占星著作的现存抄本通常晚于原作年代，存在抄写错误、插入、删节和翻译歧义。
