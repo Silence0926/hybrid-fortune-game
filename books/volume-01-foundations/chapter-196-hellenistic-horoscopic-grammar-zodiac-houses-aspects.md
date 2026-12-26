@@ -111,3 +111,14 @@ Valens方面，Mark T. Riley的英译现有2022年正式出版版 *The Anthology
 ### Round 220 — Valens Book II claim-to-chapter correction
 
 Chapter 196's Valens locator sentence has been corrected to separate Book II, chapters 11–15 (place-related discussions), chapter 16 (configurations), and chapter 17 (Lot of Fortune as Ascendant). The distinction prevents the Lot of Fortune material from being mislabeled as an aspect discussion and prevents the entire II.11–16 range from being treated as one generic treatment of all twelve places. These are translation-level chapter locators; Pingree Greek page concordance remains incomplete. Dorotheus is still cited as a comparative primary source without claim-level mapping, so the chapter remains Under Review.
+
+
+## 十、Valens定位的文本层级与引用纪律（Round 222）
+
+本章对Valens的引用采用双层定位：首先给出Riley英译本中的Book/chapter，以便读者检索具体论述；其次，在能够确认时，记录该译文所标示的Pingree希腊文校勘本定位。二者不能互相替代。现有可访问的Riley衍生文本在Book II, ch. 16处标示Pingree定位17P，在ch. 17处标示18P；但该电子文本的版式与注释由第三方整理，不能把第三方的页边注释当作Riley本人或Valens原文，也不能仅凭章节号推定完整希腊文页码。
+
+因此，本章目前只把Book II, ch. 16作为三分、六分和对分配置的英译检索入口，把ch. 17作为福点与上升点关系的检索入口。任何进一步的规则性论断，仍须回到Pingree 1986希腊文版核对对应段落，并记录其页码或文本定位；如果尚未完成该步骤，应明确标为英译本层级的定位，而非已完成希腊文校勘。
+
+Dorotheus的情况更需谨慎。Pingree 1976年版《Carmen astrologicum》包含阿拉伯语传承文本及英译，并收录希腊、拉丁残篇。引用某一规则时，必须说明所依据的是阿拉伯语传承文本、英译，还是希腊/拉丁残篇；不得把全书描述成连续保存的希腊文原本。现阶段本章不以Dorotheus单独支撑未经逐条定位的技术规则。
+
+本节是引用方法和证据层级说明，不代表已完成Valens逐句希腊文校勘或Dorotheus规则目录。相关具体规则在取得可直接核对的原文定位前，继续保持Under Review。
