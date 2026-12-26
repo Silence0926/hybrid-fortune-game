@@ -30,7 +30,7 @@ Ptolemy对宫位及其主题作出系统讨论，但Valens保存了大量具体�
 
 ## 四、相位与几何关系：角距离如何成为解释规则
 
-古代占星术把行星之间的角距离组织成具有解释意义的关系。常见的主要关系包括六分相、四分相、三分相和对分相；它们分别涉及六十度、一百二十度、九十度和一百八十度附近的几何关系。相位不是肉眼可见的物理连接，而是把黄道位置转换成几何关系后建立的解释分类。
+古代占星文本把黄道符号之间的几何配置组织成具有解释意义的关系。常见的关系包括六分、四分、三分和对分；在十二等分黄道框架中，它们对应符号之间约六十度、九十度、一百二十度和一百八十度的关系。必须区分符号层级的整宫配置与行星精确度数之间的角距离：古代作者对可见性、容许范围和度数精度的处理并非完全一致，不能把现代相位容许度规则直接投射到所有古代文本。相位不是肉眼可见的物理连接，而是把黄道位置转换成几何关系后建立的解释分类。
 
 这些规则与古希腊数学和数论传统存在联系。三分关系常被赋予和谐意义，四分与对分则常被视为紧张或不利。但必须指出，古代作者并未在所有细节上保持一致。某些体系强调相位之间的可见性、星座之间的关系或行星是否能够互相“看见”；另一些作者则将相位与行星性质、宫位和其他状态共同考虑。现代流行占星对相位的心理化解释，不应被当作古代规则的原义。
 
@@ -72,11 +72,11 @@ Ptolemy对相位的论证带有明显的自然哲学色彩，尝试以几何比�
 
 ### 现代研究
 
-5. Campion, Nicholas. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Planetary Science*. Oxford University Press, 2019. https://doi.org/10.1093/acrefore/9780190647926.013.46.
-6. Pilloni, Alessia. “The Astrological Schemes Behind bīt niṣirtu and KI in the Babylonian Horoscopes.” *Journal of Ancient Near Eastern History* 11, no. 1 (2024): 1–26. https://doi.org/10.1515/janeh-2023-0014.
-7. Rochberg, Francesca. *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge: Cambridge University Press, 2004. https://doi.org/10.1017/CBO9780511617409.
-8. Rochberg, Francesca. *Babylonian Horoscopes*. *Transactions of the American Philosophical Society* 88, part 1. Philadelphia: American Philosophical Society, 1998. xi + 164 pp. (Bibliography: 149–154). ISBN 0-87169-881-1.
-9. Ptolemy. *Almagest*. Translated by G. J. Toomer. London: Duckworth, 1984.
+6. Campion, Nicholas. “Astrology in Ancient Greek and Roman Culture.” *Oxford Research Encyclopedia of Planetary Science*. Oxford University Press, 2019. https://doi.org/10.1093/acrefore/9780190647926.013.46.
+7. Pilloni, Alessia. “The Astrological Schemes Behind bīt niṣirtu and KI in the Babylonian Horoscopes.” *Journal of Ancient Near Eastern History* 11, no. 1 (2024): 1–26. https://doi.org/10.1515/janeh-2023-0014.
+8. Rochberg, Francesca. *The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture*. Cambridge: Cambridge University Press, 2004. https://doi.org/10.1017/CBO9780511617409.
+9. Rochberg, Francesca. *Babylonian Horoscopes*. *Transactions of the American Philosophical Society* 88, part 1. Philadelphia: American Philosophical Society, 1998. xi + 164 pp. (Bibliography: 149–154). ISBN 0-87169-881-1.
+10. Ptolemy. *Almagest*. Translated by G. J. Toomer. London: Duckworth, 1984.
 
 ## 九、原始文本定位：从概念概述转向可复核引文
 
