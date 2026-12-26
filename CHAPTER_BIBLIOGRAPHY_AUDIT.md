@@ -98,3 +98,52 @@ A direct review of the Skyscript page hosting Mark T. Riley's Valens translation
 - Ptolemy's Book I locator table remains a navigation aid; chapter sentences still require direct text-level verification.
 - The next admissible step is to map each concrete rule in chapter 196 and chapter 197 to the Greek edition, rather than infer references from broad topic labels.
 - No chapter-level acceptance is implied.
+
+
+## Round 217 — Correction of Ptolemy locators and Riley translation edition
+
+**Important correction to Round 215:** the earlier locator row grouping Ptolemy's domiciles, triplicities, exaltations and terms under *Tetrabiblos* I.20–23 was inaccurate. The University of Chicago/LacusCurtius contents list and Robbins translation give the following chapter structure:
+
+| Topic | Correct locator | Audit note |
+|---|---|---|
+| Seasons and four angles | I.10 | Ptolemy's seasonal/angle framework. |
+| Sign qualities | I.11–12 | Solstitial/equinoctial/solid/bicorporeal and masculine/feminine classifications. |
+| Sign configurations | I.13–15 | Aspects of signs, commanding/obeying signs, and signs beholding one another/equal power. Do not reduce all three chapters to modern orb-based aspects. |
+| Planetary houses/domiciles | I.17 | Explicitly titled “Houses of the Several Planets.” |
+| Triplicities | I.18 | “Of the Triangles.” |
+| Exaltations | I.19 | Explicitly titled “Of Exaltations.” |
+| Terms/bounds | I.20–21 | I.20 discusses the disposition of terms; I.21 gives the Chaldean arrangement. |
+| Places and degrees | I.22 | Distinct from planetary domiciles. |
+| Faces, chariots and related conditions | I.23 | Do not collapse these into the term system. |
+
+The correction supersedes the Round 215 grouping. The accessible Robbins translation is a complete English translation with a chapter table of contents; its online transcription is not a substitute for checking the Greek text when a claim turns on a disputed technical term.
+
+- Ptolemy, *Tetrabiblos*, Book I contents and Robbins 1940 translation: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/home.html
+- Book I, chapters 4–24: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html
+
+### Valens: distinguish the 2010 web draft from the 2022 published edition
+
+The prior chapter bibliography described Riley's English translation only as a 2010 preliminary/unperfected working translation. This is now incomplete. A first printed edition appeared in 2022:
+
+Riley, Mark T., trans. *The Anthology*. By Vettius Valens. First edition. Foreword by Chris Brennan. Denver: Amor Fati Publications, 2022. ISBN 978-0-9985889-1-9.
+
+The 2022 foreword states that the edition contains all nine surviving books, adds chart illustrations, and incorporates proofreading/corrections, sometimes by consulting Pingree's Greek critical edition. It also states that the underlying translation project had not been completed against the surviving Arabic fragments. Therefore:
+- cite the 2022 published edition for the English translation, not the superseded 2010 web PDF as if it were the only version;
+- retain Pingree 1986 as the Greek critical-edition reference;
+- do not call the 2022 English edition a new Greek critical edition or claim that it resolves all Arabic transmission issues.
+
+Useful locators in the 2022 edition:
+- Book I, ch. 2: “The Nature of the Twelve Zodiacal Signs”;
+- Book II, chs. 11–16: individual place/topic discussions and the names of the places;
+- Book II, ch. 17: trine, sextile and opposition configurations.
+The edition's contents place Book I at p. 1 and Book II at p. 49; the chapter labels above are directly visible in the published translation. These English locators do not yet establish exact corresponding Pingree Greek pages.
+
+- 2022 edition and foreword: https://hellenisticastrology.com/valens-anthology-2022-ebook.pdf
+- Pingree Greek edition: https://doi.org/10.1515/9783110958225
+
+### Round 217 disposition
+
+- The incorrect Ptolemy locator grouping is explicitly corrected here and in chapter 196.
+- The English Valens bibliography is updated to the 2022 published edition; Pingree remains the Greek-text control.
+- Valens locators are now narrower for signs, places and configurations, but exact Greek-page concordance and Dorotheus claim-by-claim mapping remain open.
+- No chapter-level acceptance is implied.
