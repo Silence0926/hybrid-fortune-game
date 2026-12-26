@@ -147,3 +147,17 @@ The edition's contents place Book I at p. 1 and Book II at p. 49; the chapter la
 - The English Valens bibliography is updated to the 2022 published edition; Pingree remains the Greek-text control.
 - Valens locators are now narrower for signs, places and configurations, but exact Greek-page concordance and Dorotheus claim-by-claim mapping remain open.
 - No chapter-level acceptance is implied.
+
+
+### Round 218 — Dorotheus edition structure and locator boundary
+
+A catalogue-level pagination check adds a reliable structural locator for Pingree's 1976 *Carmen astrologicum*: the Arabic-text/English-translation component is catalogued at pp. 1–157, while the Greek fragments are at pp. 323–330 and 332–427. The Perseus catalogue identifies the editor, Teubner 1976 edition, and the component page ranges; the Wellcome and ARCE catalogues independently confirm the polyglot nature and full bibliographic description.
+
+**Important limitation:** these are component-level page ranges, not a claim-by-claim concordance for every Dorothean rule discussed in Chapter 196. The chapter currently cites Dorotheus as a comparative primary source but does not yet map individual statements to book/chapter/page. The next textual pass must distinguish Arabic transmission, English translation, and surviving Greek/Latin fragments instead of citing the edition as if it were a continuous Greek text.
+
+Sources:
+- Perseus catalogue, Arabic component pp. 1–157: https://catalog.perseus.tufts.edu/catalog/urn:cts:greekLit:tlg1337.tlg001.opp-ara1
+- Perseus catalogue, Greek fragments pp. 323–330 and 332–427: https://catalog.perseus.tufts.edu/catalog/urn:cts:greekLit:tlg1337.tlg001.opp-ara2
+- Wellcome Collection bibliographic record: https://wellcomecollection.org/works/ed6qj79x
+
+Disposition: bibliographic structure verified; claim-level Dorotheus mapping remains open. No chapter-level acceptance is implied.
