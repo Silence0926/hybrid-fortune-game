@@ -161,3 +161,18 @@ Sources:
 - Wellcome Collection bibliographic record: https://wellcomecollection.org/works/ed6qj79x
 
 Disposition: bibliographic structure verified; claim-level Dorotheus mapping remains open. No chapter-level acceptance is implied.
+
+
+### Round 219 — Valens Book II locator correction and page concordance
+
+A line-level check of the Riley annotated translation's contents and chapter text permits more precise locators for the Book II material used in Chapter 196. The contents place II.11, “The V Place,” at translation p.106; II.15, “Nine Names of the Places,” at p.112; II.16, the configurations of trine, sextile and opposition, at p.113; and II.17, the Lot of Fortune as Ascendant, at p.124. The text itself labels the start of II.16 with Pingree locator 17P and II.17 with 18P. This is a navigation aid to Pingree's 1986 Greek edition embedded in Riley's translation, not a substitute for checking the Greek text.
+
+**Correction to scope:** the previous shorthand “Books II, chapters 11–16: the twelve places and configurations” was too broad. II.11–15 are specific place-related chapters; II.16 treats configurations; II.17 moves to the Lot of Fortune. Chapter 196 must cite the relevant individual chapter, not cite II.11–16 as a single undifferentiated discussion of all twelve places.
+
+The PDF explicitly identifies itself as Riley's translation reformatted and annotated by a third party, retaining Riley's references to Kroll and Pingree. It is useful as a locator and concordance aid, but the third-party annotations/layout must not be attributed to Riley or Valens. Riley's 2022 published edition remains the preferred published English edition; Pingree 1986 remains the Greek-text control.
+
+Sources:
+- Riley translation, contents and II.16–17 text with Pingree locators: https://raw.githubusercontent.com/janegca/latex-valens/main/Valens-Anthologies-Annotated.pdf
+- Pingree Greek edition catalogue record: https://wellcomecollection.org/works/cadzdvdm
+
+Disposition: Book II chapter/page locators refined; Greek-page concordance is partial and must be verified passage by passage. No chapter-level acceptance is implied.
