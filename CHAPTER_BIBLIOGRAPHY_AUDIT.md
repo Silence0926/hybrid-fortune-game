@@ -190,3 +190,10 @@ Sources checked:
 - Pingree, *Carmen astrologicum* catalogue component records: https://catalog.perseus.tufts.edu/catalog/urn:cts/greekLit:tlg1337.tlg001.opp-ara1 and https://catalog.perseus.tufts.edu/catalog/urn:cts/greekLit:tlg1337.tlg001.opp-ara2
 
 Disposition: chapter-196's Book II scope correction is retained; exact Pingree page concordance and Dorotheus rule-by-rule mapping remain open. No chapter-level acceptance is implied.
+
+
+### Round 222 — Chapter-level citation hierarchy added
+
+Chapter 196 now states the practical two-layer citation rule for Valens: Riley English Book/chapter as the reader-facing locator, with Pingree Greek references only where the correspondence is confirmed. The accessible Riley-derived transcription's 17P/18P markers are treated as navigation aids, not proof of a completed Greek-page concordance. The chapter also distinguishes Dorotheus's Arabic transmission/English translation from surviving Greek and Latin fragments and avoids using an unlocated Dorothean rule as sole support for a technical claim.
+
+The chapter text was updated to make these limits visible to readers rather than leaving them only in the bibliography audit. Exact rule-by-rule Dorotheus mapping and direct Pingree page verification remain outstanding. No chapter-level acceptance is implied.
